@@ -6910,5 +6910,521 @@
     "target": "dekooning",
     "type": "influence",
     "note": "室内と孤独の描写を敬い、しばしば称えた"
+  },
+  {
+    "source": "richter",
+    "target": "polke",
+    "type": "exchange",
+    "note": "1963年、デュッセルドルフの店舗でともに自主展を開き、「資本主義リアリズム」を掲げた。"
+  },
+  {
+    "source": "beuys",
+    "target": "polke",
+    "type": "influence",
+    "note": "デュッセルドルフの美術アカデミーに在学中、同校で教えていたボイスから強い影響を受けた。"
+  },
+  {
+    "source": "munch",
+    "target": "dumas",
+    "type": "influence",
+    "note": "1981年にムンク美術館で版画連作「アルファとオメガ」に出会い、2018年に自作とムンクを並べる展覧会を企画した。"
+  },
+  {
+    "source": "ensor",
+    "target": "tuymans",
+    "type": "influence",
+    "note": "自らの絵の形成に深く影響した画家としてアンソールを挙げ、ゆかりのオーステンデを個展の場に選んだ。"
+  },
+  {
+    "source": "munch",
+    "target": "doig",
+    "type": "influence",
+    "note": "美術史を広く参照するドイグの風景画の源の一つに、ムンクが挙げられる。"
+  },
+  {
+    "source": "monet",
+    "target": "doig",
+    "type": "influence",
+    "note": "水面や雪の描写など、絵画史を参照する制作の源の一つにモネが挙げられる。"
+  },
+  {
+    "source": "friedrich",
+    "target": "doig",
+    "type": "influence",
+    "note": "風景に小さな人物を置く画面など、参照した画家の一人にフリードリヒが挙げられる。"
+  },
+  {
+    "source": "chirico",
+    "target": "rauch",
+    "type": "influence",
+    "note": "つじつまの合わない空間と人物の配置は、デ・キリコに負うところがあるとされる。"
+  },
+  {
+    "source": "magritte",
+    "target": "rauch",
+    "type": "influence",
+    "note": "謎めいた場面の組み立ては、マグリットに負うところがあるとされる。"
+  },
+  {
+    "source": "holbein",
+    "target": "kjmarshall",
+    "type": "influence",
+    "note": "「美の学校、文化の学校」で、「大使たち」のゆがんだ頭蓋骨を金髪の女性の顔に置き換えた。"
+  },
+  {
+    "source": "velazquez",
+    "target": "kjmarshall",
+    "type": "influence",
+    "note": "「美の学校、文化の学校」の鏡に映る閃光は、「ラス・メニーナス」の鏡を踏まえている。"
+  },
+  {
+    "source": "twombly",
+    "target": "mehretu",
+    "type": "influence",
+    "note": "影響を受けた作家を語ったインタビューで、トゥオンブリーが取り上げられた。"
+  },
+  {
+    "source": "karawalker",
+    "target": "mehretu",
+    "type": "influence",
+    "note": "影響を受けた同時代の作家として、ウォーカーを挙げている。"
+  },
+  {
+    "source": "dekooning",
+    "target": "cecilybrown",
+    "type": "influence",
+    "note": "絵具の身ぶりと身体が溶け合う画面に、デ・クーニングの影響が見られる。"
+  },
+  {
+    "source": "bacon",
+    "target": "cecilybrown",
+    "type": "influence",
+    "note": "肉体を絵具で描く表現に、ベーコンの影響が見られる。"
+  },
+  {
+    "source": "rubens",
+    "target": "cecilybrown",
+    "type": "influence",
+    "note": "群像のうねる構図など、ルーベンスをはじめとする巨匠の絵を制作の源にした。"
+  },
+  {
+    "source": "albers",
+    "target": "serra",
+    "type": "influence",
+    "note": "イェール大学を出た後、アルバースの著書『色彩の相互作用』の校正を手伝い、その教えに触れた。"
+  },
+  {
+    "source": "glass",
+    "target": "serra",
+    "type": "exchange",
+    "note": "1964年にパリで親しくなり、互いの仕事に影響を与え合った。グラスは後にセラの助手も務めた。"
+  },
+  {
+    "source": "brancusi",
+    "target": "serra",
+    "type": "influence",
+    "note": "パリ留学中、再現されたブランクーシのアトリエに通い、彫刻へ向かうきっかけを得た。"
+  },
+  {
+    "source": "johns",
+    "target": "serra",
+    "type": "exchange",
+    "note": "1969年、ジョーンズの依頼で、そのスタジオに溶かした鉛を投げつける作品をつくった。"
+  },
+  {
+    "source": "smithson",
+    "target": "serra",
+    "type": "exchange",
+    "note": "親しい友人で、スミッソンの事故死の後、遺作「アマリロ・ランプ」の完成に加わった。"
+  },
+  {
+    "source": "tatlin",
+    "target": "flavin",
+    "type": "influence",
+    "note": "蛍光灯の連作「モニュメント」を、「第三インターナショナル記念塔」の作者タトリンに捧げた。"
+  },
+  {
+    "source": "brancusi",
+    "target": "flavin",
+    "type": "influence",
+    "note": "蛍光灯1本による最初の作品を、「無限柱」の作者ブランクーシに捧げた。"
+  },
+  {
+    "source": "judd",
+    "target": "flavin",
+    "type": "exchange",
+    "note": "親しい仲間として作品を交換し、フレイヴィンは息子にジャッドの名をつけた。"
+  },
+  {
+    "source": "lewitt",
+    "target": "flavin",
+    "type": "exchange",
+    "note": "ニューヨーク近代美術館の職員として同じ時期に働き、知り合った。"
+  },
+  {
+    "source": "stella",
+    "target": "andre",
+    "type": "exchange",
+    "note": "1950年代末にスタジオを共有し、ステラとの対話から木材に手を加えない方向へ進んだ。"
+  },
+  {
+    "source": "brancusi",
+    "target": "andre",
+    "type": "influence",
+    "note": "初期の木彫の着想源としてブランクーシを挙げ、「無限柱」を床に寝かせると語った。"
+  },
+  {
+    "source": "hesse",
+    "target": "lewitt",
+    "type": "exchange",
+    "note": "生涯の親友。制作に悩むヘスに、考えずに「やれ」と励ます手紙を送った。"
+  },
+  {
+    "source": "muybridge",
+    "target": "lewitt",
+    "type": "influence",
+    "note": "動きを連続して並べたマイブリッジの写真から、連作の考え方を得た。"
+  },
+  {
+    "source": "albers",
+    "target": "hesse",
+    "type": "teacher",
+    "note": "イェール大学でアルバースに色彩を学んだ。"
+  },
+  {
+    "source": "kusama",
+    "target": "hesse",
+    "type": "exchange",
+    "note": "1960年代のニューヨークで親しく交わった作家仲間だった。"
+  },
+  {
+    "source": "cage",
+    "target": "nauman",
+    "type": "influence",
+    "note": "偶然や日常の行為を作品とするケージの考えに影響を受け、後年の映像作品の題にもその名を入れた。"
+  },
+  {
+    "source": "reich",
+    "target": "nauman",
+    "type": "exchange",
+    "note": "1969年、ホイットニー美術館でライヒの「振り子の音楽」の演奏に加わった。"
+  },
+  {
+    "source": "nauman",
+    "target": "whiteread",
+    "type": "influence",
+    "note": "椅子の下の空間を型取りしたナウマンの作品を受け継ぎ、部屋や家へと広げた。"
+  },
+  {
+    "source": "hirst",
+    "target": "whiteread",
+    "type": "exchange",
+    "note": "ヤング・ブリティッシュ・アーティストの一員として、1997年の「センセーション」展にともに出品した。"
+  },
+  {
+    "source": "beuys",
+    "target": "salcedo",
+    "type": "influence",
+    "note": "ニューヨーク留学中にボイスの「社会彫刻」を知り、芸術で社会に形を与える可能性を見いだした。"
+  },
+  {
+    "source": "duchamp",
+    "target": "kosuth",
+    "type": "influence",
+    "note": "デュシャン以後の芸術家の価値は、芸術の本質をどれだけ問うたかで決まると論じた。"
+  },
+  {
+    "source": "kawara",
+    "target": "kosuth",
+    "type": "exchange",
+    "note": "コスースが1967年に共同で開いた展示空間で、河原の作品がいち早く紹介された。"
+  },
+  {
+    "source": "paik",
+    "target": "haacke",
+    "type": "exchange",
+    "note": "1993年のヴェネツィア・ビエンナーレでドイツ館をともに担い、金獅子賞を受けた。"
+  },
+  {
+    "source": "bourgeois",
+    "target": "holzer",
+    "type": "influence",
+    "note": "ブルジョワの作品を収集し、2022年にはバーゼルでその文章に焦点を当てた展覧会を企画した。"
+  },
+  {
+    "source": "arbus",
+    "target": "kruger",
+    "type": "teacher",
+    "note": "パーソンズ・スクール・オブ・デザインで、アーバスに学んだ。"
+  },
+  {
+    "source": "beuys",
+    "target": "cattelan",
+    "type": "influence",
+    "note": "フェルトのスーツを着た自分の人形を吊るし、「誰もが芸術家」というボイスの言葉をからかった。"
+  },
+  {
+    "source": "duchamp",
+    "target": "cattelan",
+    "type": "influence",
+    "note": "既製品と挑発で芸術の約束事を突く姿勢は、デュシャンの系譜にあるとされる。"
+  },
+  {
+    "source": "picasso",
+    "target": "calle",
+    "type": "influence",
+    "note": "2023年、没後50年のピカソ美術館を舞台に、ピカソの不在に自作で応える個展を開いた。"
+  },
+  {
+    "source": "munch",
+    "target": "emin",
+    "type": "influence",
+    "note": "最も影響を受けた画家の一人で、ムンクと並べる展覧会も開いた。"
+  },
+  {
+    "source": "schiele",
+    "target": "emin",
+    "type": "influence",
+    "note": "裸体の線描と自己をさらす表現で、影響を受けた作家に挙げている。"
+  },
+  {
+    "source": "bourgeois",
+    "target": "emin",
+    "type": "exchange",
+    "note": "晩年のブルジョワが描いた水彩にエミンが言葉と線を加え、共作「ドゥ・ノット・アバンドン・ミー」を発表した。"
+  },
+  {
+    "source": "bowie",
+    "target": "emin",
+    "type": "exchange",
+    "note": "少女時代から憧れたボウイと、後に友人になった。"
+  },
+  {
+    "source": "shostakovich",
+    "target": "kentridge",
+    "type": "influence",
+    "note": "オペラ「鼻」を演出し、舞台映像と版画の連作へ展開した。"
+  },
+  {
+    "source": "berg",
+    "target": "kentridge",
+    "type": "influence",
+    "note": "オペラ「ルル」と「ヴォツェック」を、ドローイングの投影を用いて演出した。"
+  },
+  {
+    "source": "hogarth",
+    "target": "kentridge",
+    "type": "influence",
+    "note": "ホガースの版画「勤勉と怠惰」を下敷きに、南アフリカを舞台にした連作版画をつくった。"
+  },
+  {
+    "source": "lennon",
+    "target": "rist",
+    "type": "influence",
+    "note": "ビートルズの「ハピネス・イズ・ア・ウォーム・ガン」の歌詞を変えて歌う映像で注目を集めた。"
+  },
+  {
+    "source": "ono",
+    "target": "rist",
+    "type": "influence",
+    "note": "若い頃からオノの熱心なファンで、音楽と行為を結ぶ表現に親しんだ。"
+  },
+  {
+    "source": "serra",
+    "target": "barney",
+    "type": "exchange",
+    "note": "映画「クレマスター3」にセラが建築家役で出演し、溶かしたワセリンを投げる場面を演じた。"
+  },
+  {
+    "source": "glass",
+    "target": "neshat",
+    "type": "exchange",
+    "note": "2001年の映像作品「パッセージ」で、グラスが音楽を担当した。"
+  },
+  {
+    "source": "warhol",
+    "target": "stevemcqueen",
+    "type": "influence",
+    "note": "初期の白黒の無声映像について、ウォーホルの映画の影響を挙げている。"
+  },
+  {
+    "source": "corbusier",
+    "target": "huyghe",
+    "type": "influence",
+    "note": "ル・コルビュジエがハーヴァード大学の建物を設計した経緯を、自分の制作と重ねて人形劇にした。"
+  },
+  {
+    "source": "beuys",
+    "target": "huyghe",
+    "type": "influence",
+    "note": "ドクメンタ13の「アンティルド」に、ボイスの「7000本の樫の木」の一本を組み入れた。"
+  },
+  {
+    "source": "tiravanija",
+    "target": "huyghe",
+    "type": "exchange",
+    "note": "ユイグらが権利を買い取ったアニメの人物「アン・リー」の企画に、ティラヴァーニャも作品を寄せた。"
+  },
+  {
+    "source": "araki",
+    "target": "goldin",
+    "type": "exchange",
+    "note": "1994年、東京の若者を撮った写真を荒木の写真と組み合わせ、『TOKYO LOVE』を刊行した。"
+  },
+  {
+    "source": "gursky",
+    "target": "ruff",
+    "type": "exchange",
+    "note": "デュッセルドルフの美術アカデミーのベッヒャー教室でともに学び、スタジオも共有した。"
+  },
+  {
+    "source": "richter",
+    "target": "tillmans",
+    "type": "influence",
+    "note": "10代の頃、ケルンやデュッセルドルフの美術館でリヒターの作品に触れ、写真に基づく美術を知った。"
+  },
+  {
+    "source": "polke",
+    "target": "tillmans",
+    "type": "influence",
+    "note": "10代の頃に美術館で見たポルケの作品を、早い時期に受けた影響の一つに挙げる。"
+  },
+  {
+    "source": "warhol",
+    "target": "tillmans",
+    "type": "influence",
+    "note": "写真を使うウォーホルの作品を、早い時期に受けた影響の一つに挙げる。"
+  },
+  {
+    "source": "kounellis",
+    "target": "pistoletto",
+    "type": "exchange",
+    "note": "批評家チェラントが唱えたアルテ・ポーヴェラの中心として、1960年代末から活動をともにした。"
+  },
+  {
+    "source": "mariomerz",
+    "target": "pistoletto",
+    "type": "exchange",
+    "note": "同じトリノを拠点とし、アルテ・ポーヴェラの作家として活動した。"
+  },
+  {
+    "source": "kounellis",
+    "target": "mariomerz",
+    "type": "exchange",
+    "note": "アルテ・ポーヴェラを代表する作家どうしで、素材の力を前面に出す展示にともに加わった。"
+  },
+  {
+    "source": "mariomerz",
+    "target": "penone",
+    "type": "exchange",
+    "note": "年の離れた仲間として、トリノのアルテ・ポーヴェラでともに活動した。"
+  },
+  {
+    "source": "andre",
+    "target": "mendieta",
+    "type": "exchange",
+    "note": "1979年に出会い、共作も試みた。1985年に結婚した。"
+  },
+  {
+    "source": "warhol",
+    "target": "karawalker",
+    "type": "influence",
+    "note": "子どもの頃に憧れた作家として、ウォーホルの名を挙げている。"
+  },
+  {
+    "source": "fragonard",
+    "target": "shonibare",
+    "type": "influence",
+    "note": "「ぶらんこ」の女性を、ろうけつ染めの衣装を着た頭部のない人形の立体に置き換えた。"
+  },
+  {
+    "source": "hogarth",
+    "target": "shonibare",
+    "type": "influence",
+    "note": "「放蕩一代記」を下敷きに、自ら黒人の伊達男を演じる写真連作をつくった。"
+  },
+  {
+    "source": "aiweiwei",
+    "target": "xubing",
+    "type": "exchange",
+    "note": "1990年代初めのニューヨークで親交を結び、艾未未の撮った写真にも登場する。"
+  },
+  {
+    "source": "sakamoto",
+    "target": "apichatpong",
+    "type": "exchange",
+    "note": "2017年の短編「async - first light」と、2022年のVR作品「太陽との対話」で協働した。"
+  },
+  {
+    "source": "lewitt",
+    "target": "haegueyang",
+    "type": "influence",
+    "note": "ルウィットの立方体の構造を、白いブラインドで拡大して逆さに吊るす連作をつくった。"
+  },
+  {
+    "source": "gonzaleztorres",
+    "target": "haegueyang",
+    "type": "influence",
+    "note": "美と政治の関係を考えるうえで、ゴンザレス＝トレスの言葉を引いている。"
+  },
+  {
+    "source": "ikeda",
+    "target": "furuhashi",
+    "type": "exchange",
+    "note": "池田は1990年代半ばにダムタイプに加わり、古橋らと舞台の音楽を手がけた。"
+  },
+  {
+    "source": "foujita",
+    "target": "ozawatsuyoshi",
+    "type": "influence",
+    "note": "藤田をモデルにした架空の画家の生涯を、「帰って来たペインターF」で描いた。"
+  },
+  {
+    "source": "aida",
+    "target": "ozawatsuyoshi",
+    "type": "exchange",
+    "note": "同じ1965年生まれの作家による「昭和40年会」で、ともに活動してきた。"
+  },
+  {
+    "source": "bacon",
+    "target": "katoizumi",
+    "type": "influence",
+    "note": "人の形を描くうえで着想を得た画家に、ベーコンが挙げられる。"
+  },
+  {
+    "source": "vangogh",
+    "target": "katoizumi",
+    "type": "influence",
+    "note": "着想を得た画家の一人に、ゴッホが挙げられる。"
+  },
+  {
+    "source": "jakuchu",
+    "target": "katoizumi",
+    "type": "influence",
+    "note": "着想を得た画家の一人に、若冲が挙げられる。"
+  },
+  {
+    "source": "aida",
+    "target": "tanakakoki",
+    "type": "exchange",
+    "note": "2002年、東京のギャラリーで二人展を開いた。"
+  },
+  {
+    "source": "toyoito",
+    "target": "hatakeyama",
+    "type": "exchange",
+    "note": "伊東が率いた2012年のヴェネツィア・ビエンナーレ建築展日本館に、陸前高田の写真で参加した。"
+  },
+  {
+    "source": "duchamp",
+    "target": "mohri",
+    "type": "influence",
+    "note": "「大ガラス」を引用して水の循環を作品にし、その立体化にも取り組んだ。"
+  },
+  {
+    "source": "satie",
+    "target": "mohri",
+    "type": "influence",
+    "note": "同じ旋律を繰り返すサティの「ヴェクサシオン」をもとに、初期の作品をつくった。"
   }
 ]

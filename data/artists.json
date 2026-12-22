@@ -7140,7 +7140,8 @@
       "media"
     ],
     "movements": [
-      "fluxus"
+      "fluxus",
+      "mediaart"
     ],
     "summary": "テレビを楽器やキャンバスのように扱い、ビデオ・アートを切り開いた。",
     "works": [
@@ -7309,7 +7310,8 @@
       "painting"
     ],
     "movements": [
-      "contemporary"
+      "contemporary",
+      "contpainting"
     ],
     "summary": "写真をぼかして写した絵と、スキージで絵具を削る抽象を並行し、絵画の可能性を問い続けた。",
     "works": [
@@ -7344,7 +7346,8 @@
       "sculpture"
     ],
     "movements": [
-      "contemporary"
+      "contemporary",
+      "contpainting"
     ],
     "summary": "鉛、藁、灰を塗り込めた巨大な画面で、ドイツの歴史と神話に向き合った。",
     "works": [
@@ -7413,7 +7416,8 @@
       "painting"
     ],
     "movements": [
-      "contemporary"
+      "contemporary",
+      "contpainting"
     ],
     "summary": "文字、骸骨、王冠を荒々しく重ね、人種と歴史と名声を問うた。",
     "works": [
@@ -10610,7 +10614,8 @@
       "music"
     ],
     "movements": [
-      "jpcontemporary"
+      "jpcontemporary",
+      "mediaart"
     ],
     "summary": "データと極限の音と光を用い、知覚の境界を探る音楽家、美術家。",
     "works": [
@@ -15798,7 +15803,8 @@
       "media"
     ],
     "movements": [
-      "contemporary"
+      "contemporary",
+      "mediaart"
     ],
     "summary": "超低速の映像で水、火、誕生、死を描き、宗教画のような瞑想の時間をつくった。",
     "works": [
@@ -19785,7 +19791,8 @@
       "media"
     ],
     "movements": [
-      "jpcontemporary"
+      "jpcontemporary",
+      "mediaart"
     ],
     "summary": "浮世絵を思わせる色の手描きアニメーションで、日本社会の不安と身体の違和を映す。",
     "works": [
@@ -20387,6 +20394,2101 @@
       {
         "label": "Google Arts & Culture",
         "url": "https://artsandculture.google.com/entity/lesser-ury/m0czbml"
+      }
+    ]
+  },
+  {
+    "id": "polke",
+    "name": "ジグマー・ポルケ",
+    "nameEn": "Sigmar Polke",
+    "region": "intl",
+    "country": "ドイツ",
+    "born": 1941,
+    "died": 2010,
+    "disciplines": [
+      "painting",
+      "photo"
+    ],
+    "movements": [
+      "contpainting"
+    ],
+    "summary": "印刷の網点や既製の布地、化学薬品まで絵画に持ち込み、消費社会のイメージを皮肉と実験でかき乱した。",
+    "works": [
+      "バニーズ",
+      "物見やぐら"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%B0%E3%83%9E%E3%83%BC%E3%83%BB%E3%83%9D%E3%83%AB%E3%82%B1"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Sigmar_Polke"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Sigmar%20Polke"
+      }
+    ]
+  },
+  {
+    "id": "dumas",
+    "name": "マルレーネ・デュマス",
+    "nameEn": "Marlene Dumas",
+    "region": "intl",
+    "country": "南アフリカ／オランダ",
+    "born": 1953,
+    "died": null,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "contpainting"
+    ],
+    "summary": "報道写真や私的な写真をもとに、にじむ絵具で顔や裸体を描き、欲望、死、人種をめぐる見方を揺さぶる。",
+    "works": [
+      "ザ・ペインター"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%83%AC%E3%83%BC%E3%83%8D%E3%83%BB%E3%83%87%E3%83%A5%E3%83%9E%E3%82%B9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Marlene_Dumas"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Marlene%20Dumas"
+      }
+    ]
+  },
+  {
+    "id": "tuymans",
+    "name": "リュック・タイマンス",
+    "nameEn": "Luc Tuymans",
+    "region": "intl",
+    "country": "ベルギー",
+    "born": 1958,
+    "died": null,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "contpainting"
+    ],
+    "summary": "色あせた写真のような淡い画面で、ホロコーストや植民地支配の記憶と、イメージの頼りなさを描く。",
+    "works": [
+      "ガス室",
+      "国務長官"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%A5%E3%83%83%E3%82%AF%E3%83%BB%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%B3%E3%82%B9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Luc_Tuymans"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Luc%20Tuymans"
+      }
+    ]
+  },
+  {
+    "id": "doig",
+    "name": "ピーター・ドイグ",
+    "nameEn": "Peter Doig",
+    "region": "intl",
+    "country": "イギリス",
+    "born": 1959,
+    "died": null,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "contpainting"
+    ],
+    "summary": "写真や映画、絵画史の記憶を重ね、カナダの雪景色やトリニダードの海辺を夢のような風景に変える。",
+    "works": [
+      "のまれる",
+      "ラペイルーズの壁"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%89%E3%82%A4%E3%82%B0"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Peter_Doig"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Peter%20Doig"
+      }
+    ]
+  },
+  {
+    "id": "rauch",
+    "name": "ネオ・ラオホ",
+    "nameEn": "Neo Rauch",
+    "region": "intl",
+    "country": "ドイツ",
+    "born": 1960,
+    "died": null,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "contpainting"
+    ],
+    "summary": "旧東独ライプツィヒで学び、社会主義の図像と夢の場面が混ざる、筋の読めない物語画を描く。",
+    "works": [
+      "フーガ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Neo_Rauch"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Neo%20Rauch"
+      }
+    ]
+  },
+  {
+    "id": "kjmarshall",
+    "name": "ケリー・ジェームズ・マーシャル",
+    "nameEn": "Kerry James Marshall",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1955,
+    "died": null,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "contpainting"
+    ],
+    "summary": "漆黒の肌の人物を歴史画の大きさで描き、西洋絵画史に欠けていた黒人の日常と美を書き加える。",
+    "works": [
+      "スタイル",
+      "美の学校、文化の学校"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Kerry_James_Marshall"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Kerry%20James%20Marshall"
+      }
+    ]
+  },
+  {
+    "id": "mehretu",
+    "name": "ジュリー・メーレトゥ",
+    "nameEn": "Julie Mehretu",
+    "region": "intl",
+    "country": "アメリカ（エチオピア出身）",
+    "born": 1970,
+    "died": null,
+    "disciplines": [
+      "painting",
+      "print"
+    ],
+    "movements": [
+      "contpainting"
+    ],
+    "summary": "建築図面や報道写真の上に無数の線と身ぶりを重ね、都市と移動、紛争の力を巨大な抽象画にする。",
+    "works": [
+      "ムガンマ",
+      "ハウル、イーオン（I、II）"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Julie_Mehretu"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Julie%20Mehretu"
+      }
+    ]
+  },
+  {
+    "id": "cecilybrown",
+    "name": "セシリー・ブラウン",
+    "nameEn": "Cecily Brown",
+    "region": "intl",
+    "country": "イギリス",
+    "born": 1969,
+    "died": null,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "contpainting"
+    ],
+    "summary": "巨匠の構図と激しい筆触を混ぜ合わせ、身体が現れては絵具に溶ける、官能的な画面をつくる。",
+    "works": [
+      "去年の夏突然に"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Cecily_Brown"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Cecily%20Brown"
+      }
+    ]
+  },
+  {
+    "id": "serra",
+    "name": "リチャード・セラ",
+    "nameEn": "Richard Serra",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1938,
+    "died": 2024,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "minimal"
+    ],
+    "summary": "巨大な鋼板を曲げ、傾け、歩く人の身体感覚と場所の見え方を変える彫刻をつくった。",
+    "works": [
+      "傾いた弧",
+      "時間の問題"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%89%E3%83%BB%E3%82%BB%E3%83%A9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Richard_Serra"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Richard%20Serra"
+      }
+    ]
+  },
+  {
+    "id": "flavin",
+    "name": "ダン・フレイヴィン",
+    "nameEn": "Dan Flavin",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1933,
+    "died": 1996,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "minimal"
+    ],
+    "summary": "市販の蛍光灯だけを使い、光の色で部屋そのものを作品に変えた。",
+    "works": [
+      "1963年5月25日の対角線",
+      "V・タトリンのための「モニュメント」"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%B3%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%B3"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Dan_Flavin"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Dan%20Flavin"
+      }
+    ]
+  },
+  {
+    "id": "andre",
+    "name": "カール・アンドレ",
+    "nameEn": "Carl Andre",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1935,
+    "died": 2024,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "minimal"
+    ],
+    "summary": "れんがや金属板を加工せず床に並べ、彫刻を立つものから踏み入る場所へと変えた。",
+    "works": [
+      "等価VIII"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AC"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Carl_Andre"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Carl%20Andre"
+      }
+    ]
+  },
+  {
+    "id": "lewitt",
+    "name": "ソル・ルウィット",
+    "nameEn": "Sol LeWitt",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1928,
+    "died": 2007,
+    "disciplines": [
+      "sculpture",
+      "painting"
+    ],
+    "movements": [
+      "minimal",
+      "conceptual"
+    ],
+    "summary": "作品の核は考えにあるとし、指示書をもとに他人が描く壁画や、規則に従う立方体の構造を残した。",
+    "works": [
+      "ウォール・ドローイング",
+      "連作プロジェクトI（ABCD）"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AB%E3%83%BB%E3%83%AB%E3%82%A6%E3%82%A3%E3%83%83%E3%83%88"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Sol_LeWitt"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Sol%20LeWitt"
+      }
+    ]
+  },
+  {
+    "id": "hesse",
+    "name": "エヴァ・ヘス",
+    "nameEn": "Eva Hesse",
+    "region": "intl",
+    "country": "アメリカ（ドイツ出身）",
+    "born": 1936,
+    "died": 1970,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "minimal"
+    ],
+    "summary": "ラテックスや繊維を垂らし、からませ、ミニマルな反復に、もろさと身体の気配を持ち込んだ。",
+    "works": [
+      "ハング・アップ",
+      "アクセッションII"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B4%E3%82%A1%E3%83%BB%E3%83%98%E3%82%B9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Eva_Hesse"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Eva%20Hesse"
+      }
+    ]
+  },
+  {
+    "id": "nauman",
+    "name": "ブルース・ナウマン",
+    "nameEn": "Bruce Nauman",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1941,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "media"
+    ],
+    "movements": [
+      "conceptual",
+      "mediaart"
+    ],
+    "summary": "自分の身体や言葉、ネオン、監視カメラを使い、見る人を落ち着かない状況に置いて人間の行動を問う。",
+    "works": [
+      "100生きて死ね",
+      "ライヴ・テープト・ヴィデオ・コリドー"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B9%E3%83%BB%E3%83%8A%E3%82%A6%E3%83%9E%E3%83%B3"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Nauman"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Bruce%20Nauman"
+      }
+    ]
+  },
+  {
+    "id": "gonzaleztorres",
+    "name": "フェリックス・ゴンザレス＝トレス",
+    "nameEn": "Félix González-Torres",
+    "region": "intl",
+    "country": "アメリカ（キューバ出身）",
+    "born": 1957,
+    "died": 1996,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "観客が持ち帰れる飴や紙の山を通して、愛する人の喪失と、分かち合うことを静かに形にした。",
+    "works": [
+      "無題（ロスの肖像、LAにて）",
+      "無題（完璧な恋人たち）"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%B4%E3%83%B3%E3%82%B6%E3%83%AC%E3%82%B9%EF%BC%9D%E3%83%88%E3%83%AC%E3%82%B9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Gonz%C3%A1lez-Torres"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=F%C3%A9lix%20Gonz%C3%A1lez-Torres"
+      }
+    ]
+  },
+  {
+    "id": "whiteread",
+    "name": "レイチェル・ホワイトリード",
+    "nameEn": "Rachel Whiteread",
+    "region": "intl",
+    "country": "イギリス",
+    "born": 1963,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "家具の下や部屋の内側など、何もない空間を型取りし、暮らしの記憶を量塊に変える。",
+    "works": [
+      "ハウス",
+      "ホロコースト記念碑"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%A4%E3%83%81%E3%82%A7%E3%83%AB%E3%83%BB%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%AA%E3%83%BC%E3%83%89"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Rachel_Whiteread"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Rachel%20Whiteread"
+      }
+    ]
+  },
+  {
+    "id": "salcedo",
+    "name": "ドリス・サルセド",
+    "nameEn": "Doris Salcedo",
+    "region": "intl",
+    "country": "コロンビア",
+    "born": 1958,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "家具や衣服、床の亀裂を用い、コロンビアの政治暴力で失われた人々への追悼をつくる。",
+    "works": [
+      "シボレス",
+      "アトラビリアリオス"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Doris_Salcedo"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Doris%20Salcedo"
+      }
+    ]
+  },
+  {
+    "id": "hatoum",
+    "name": "モナ・ハトゥム",
+    "nameEn": "Mona Hatoum",
+    "region": "intl",
+    "country": "イギリス（レバノン出身）",
+    "born": 1952,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "media"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "見慣れた家具や台所用品を危険な物に変え、離散と監視、安らげない家を体で感じさせる。",
+    "works": [
+      "ホームバウンド",
+      "ホット・スポット"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8A%E3%83%BB%E3%83%8F%E3%83%88%E3%82%A5%E3%83%A0"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Mona_Hatoum"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Mona%20Hatoum"
+      }
+    ]
+  },
+  {
+    "id": "kosuth",
+    "name": "ジョセフ・コスース",
+    "nameEn": "Joseph Kosuth",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1945,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "conceptual"
+    ],
+    "summary": "実物、写真、辞書の定義を並べ、芸術とは形ではなく、芸術の意味を問うことだと主張した。",
+    "works": [
+      "1つと3つの椅子"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%82%BB%E3%83%95%E3%83%BB%E3%82%B3%E3%82%B9%E3%83%BC%E3%82%B9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Kosuth"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Joseph%20Kosuth"
+      }
+    ]
+  },
+  {
+    "id": "haacke",
+    "name": "ハンス・ハーケ",
+    "nameEn": "Hans Haacke",
+    "region": "intl",
+    "country": "ドイツ／アメリカ",
+    "born": 1936,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "conceptual"
+    ],
+    "summary": "不動産や企業の出資を調べて展示し、美術館と政治、資本の結びつきを作品として明るみに出した。",
+    "works": [
+      "シャポルスキーほか、マンハッタンの不動産所有",
+      "ゲルマニア"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%82%B9%E3%83%BB%E3%83%8F%E3%83%BC%E3%82%B1"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Hans_Haacke"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Hans%20Haacke"
+      }
+    ]
+  },
+  {
+    "id": "holzer",
+    "name": "ジェニー・ホルツァー",
+    "nameEn": "Jenny Holzer",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1950,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "media"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "短い警句をポスターや電光掲示板で街に流し、権力や暴力の言葉を公共の場で読ませる。",
+    "works": [
+      "トゥルーイズム"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%9B%E3%83%AB%E3%83%84%E3%82%A1%E3%83%BC"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Jenny_Holzer"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Jenny%20Holzer"
+      }
+    ]
+  },
+  {
+    "id": "kruger",
+    "name": "バーバラ・クルーガー",
+    "nameEn": "Barbara Kruger",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1945,
+    "died": null,
+    "disciplines": [
+      "print",
+      "photo"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "白黒写真に赤い帯と短い言葉を重ね、広告の手法で性や消費、権力の思い込みを突く。",
+    "works": [
+      "無題（あなたの身体は戦場だ）",
+      "無題（我買う、ゆえに我あり）"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%83%90%E3%83%A9%E3%83%BB%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%AC%E3%83%BC"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Barbara_Kruger"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Barbara%20Kruger"
+      }
+    ]
+  },
+  {
+    "id": "cattelan",
+    "name": "マウリツィオ・カテラン",
+    "nameEn": "Maurizio Cattelan",
+    "region": "intl",
+    "country": "イタリア",
+    "born": 1960,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "隕石に倒れる教皇や壁に貼ったバナナなど、笑いと不謹慎さで権威と美術市場をからかう。",
+    "works": [
+      "ラ・ノナ・オラ",
+      "コメディアン"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A6%E3%83%AA%E3%83%84%E3%82%A3%E3%82%AA%E3%83%BB%E3%82%AB%E3%83%86%E3%83%A9%E3%83%B3"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Maurizio_Cattelan"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Maurizio%20Cattelan"
+      }
+    ]
+  },
+  {
+    "id": "calle",
+    "name": "ソフィ・カル",
+    "nameEn": "Sophie Calle",
+    "region": "intl",
+    "country": "フランス",
+    "born": 1953,
+    "died": null,
+    "disciplines": [
+      "photo",
+      "media"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "尾行や聞き取り、自らの失恋を写真と文章に仕立て、私生活と虚構の境目を探る。",
+    "works": [
+      "眠る人々",
+      "限局性激痛"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BB%E3%82%AB%E3%83%AB"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Sophie_Calle"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Sophie%20Calle"
+      }
+    ]
+  },
+  {
+    "id": "emin",
+    "name": "トレイシー・エミン",
+    "nameEn": "Tracey Emin",
+    "region": "intl",
+    "country": "イギリス",
+    "born": 1963,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "painting"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "自分のベッドや縫い取り、ネオンの言葉で、愛や傷を包み隠さず語る告白的な表現を切り開いた。",
+    "works": [
+      "マイ・ベッド"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AC%E3%82%A4%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%A8%E3%83%9F%E3%83%B3"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Tracey_Emin"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Tracey%20Emin"
+      }
+    ]
+  },
+  {
+    "id": "tiravanija",
+    "name": "リクリット・ティラヴァーニャ",
+    "nameEn": "Rirkrit Tiravanija",
+    "region": "intl",
+    "country": "タイ",
+    "born": 1961,
+    "died": null,
+    "disciplines": [
+      "media",
+      "sculpture"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "画廊でカレーをふるまうなど、人が集まり過ごす時間そのものを作品にした。",
+    "works": [
+      "無題（フリー）",
+      "ザ・ランド"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AA%E3%83%83%E3%83%88%E3%83%BB%E3%83%86%E3%82%A3%E3%83%BC%E3%83%A9%E3%83%AF%E3%83%8B%E3%83%83%E3%83%88"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Rirkrit_Tiravanija"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Rirkrit%20Tiravanija"
+      }
+    ]
+  },
+  {
+    "id": "kentridge",
+    "name": "ウィリアム・ケントリッジ",
+    "nameEn": "William Kentridge",
+    "region": "intl",
+    "country": "南アフリカ",
+    "born": 1955,
+    "died": null,
+    "disciplines": [
+      "media",
+      "print"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "木炭画を描いては消して撮る動画で、アパルトヘイトの記憶と時間の跡を残す。舞台演出も手がける。",
+    "works": [
+      "プロジェクションのための9つのドローイング",
+      "時間の抵抗"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%B1%E3%83%B3%E3%83%88%E3%83%AA%E3%83%83%E3%82%B8"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/William_Kentridge"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=William%20Kentridge"
+      }
+    ]
+  },
+  {
+    "id": "rist",
+    "name": "ピピロッティ・リスト",
+    "nameEn": "Pipilotti Rist",
+    "region": "intl",
+    "country": "スイス",
+    "born": 1962,
+    "died": null,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "鮮やかな色と音楽、大きな投影で、身体と自然に包まれるような映像空間をつくる。",
+    "works": [
+      "エヴァー・イズ・オーヴァー・オール",
+      "わたしの草地に分け入って"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%94%E3%83%AD%E3%83%83%E3%83%86%E3%82%A3%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Pipilotti_Rist"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Pipilotti%20Rist"
+      }
+    ]
+  },
+  {
+    "id": "barney",
+    "name": "マシュー・バーニー",
+    "nameEn": "Matthew Barney",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1967,
+    "died": null,
+    "disciplines": [
+      "media",
+      "sculpture"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "運動や神話、生物学を混ぜた壮大な映像と彫刻で、身体が形になる過程を独自の世界に描く。",
+    "works": [
+      "クレマスター・サイクル",
+      "拘束のドローイング"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%8B%E3%83%BC"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Matthew_Barney"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Matthew%20Barney"
+      }
+    ]
+  },
+  {
+    "id": "neshat",
+    "name": "シリン・ネシャット",
+    "nameEn": "Shirin Neshat",
+    "region": "intl",
+    "country": "イラン／アメリカ",
+    "born": 1957,
+    "died": null,
+    "disciplines": [
+      "media",
+      "photo"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "文字を書き込んだ女性の肖像や二面の映像で、イスラム社会の男女と、故国を離れた者の視線を描く。",
+    "works": [
+      "アラーの女たち",
+      "タービュラント"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Shirin_Neshat"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Shirin%20Neshat"
+      }
+    ]
+  },
+  {
+    "id": "stevemcqueen",
+    "name": "スティーヴ・マックイーン",
+    "nameEn": "Steve McQueen",
+    "region": "intl",
+    "country": "イギリス",
+    "born": 1969,
+    "died": null,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "長回しと身体への凝視で知られる映像作家。美術館の作品と劇映画の両方で、歴史の暴力を見つめる。",
+    "works": [
+      "ベアー",
+      "それでも夜は明ける"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B4%E3%83%BB%E3%83%9E%E3%83%83%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3_(%E6%98%A0%E7%94%BB%E7%9B%A3%E7%9D%A3)"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Steve_McQueen_(director)"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Steve%20McQueen"
+      }
+    ]
+  },
+  {
+    "id": "steyerl",
+    "name": "ヒト・シュタイエル",
+    "nameEn": "Hito Steyerl",
+    "region": "intl",
+    "country": "ドイツ",
+    "born": 1966,
+    "died": null,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "映像と講演、論考を行き来し、粗い画像の流通や監視、軍事と美術の関係を皮肉を交えて分析する。",
+    "works": [
+      "見られないための方法",
+      "太陽の工場"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%88%E3%83%BB%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%82%A8%E3%83%AB"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Hito_Steyerl"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Hito%20Steyerl"
+      }
+    ]
+  },
+  {
+    "id": "huyghe",
+    "name": "ピエール・ユイグ",
+    "nameEn": "Pierre Huyghe",
+    "region": "intl",
+    "country": "フランス",
+    "born": 1962,
+    "died": null,
+    "disciplines": [
+      "media",
+      "sculpture"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "映画や人形劇から、蜂や犬、植物が暮らす環境まで、作者の手を離れて変化する状況をつくる。",
+    "works": [
+      "アンティルド",
+      "ディス・イズ・ノット・ア・タイム・フォー・ドリーミング"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Pierre_Huyghe"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Pierre%20Huyghe"
+      }
+    ]
+  },
+  {
+    "id": "goldin",
+    "name": "ナン・ゴールディン",
+    "nameEn": "Nan Goldin",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1953,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "友人や恋人との日々を親密な写真で撮り、音楽つきのスライドで見せた。薬害への抗議活動でも知られる。",
+    "works": [
+      "性的依存のバラード"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%B3%E3%83%BB%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Nan_Goldin"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Nan%20Goldin"
+      }
+    ]
+  },
+  {
+    "id": "ruff",
+    "name": "トーマス・ルフ",
+    "nameEn": "Thomas Ruff",
+    "region": "intl",
+    "country": "ドイツ",
+    "born": 1958,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "無表情な巨大肖像から、ネット画像や天体写真の加工まで、写真が何を写すのかを疑い続ける。",
+    "works": [
+      "ポートレート",
+      "jpeg"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E3%83%BB%E3%83%AB%E3%83%95"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Ruff"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Thomas%20Ruff"
+      }
+    ]
+  },
+  {
+    "id": "tillmans",
+    "name": "ヴォルフガング・ティルマンス",
+    "nameEn": "Wolfgang Tillmans",
+    "region": "intl",
+    "country": "ドイツ",
+    "born": 1968,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "友人、夜の街、空、抽象的な印画を大小混ぜて壁に貼り、世界の見方を等しく並べる。",
+    "works": [
+      "コンコルド",
+      "フライシュヴィマー"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%95%E3%82%AC%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%86%E3%82%A3%E3%83%AB%E3%83%9E%E3%83%B3%E3%82%B9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Wolfgang_Tillmans"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Wolfgang%20Tillmans"
+      }
+    ]
+  },
+  {
+    "id": "kounellis",
+    "name": "ヤニス・クネリス",
+    "nameEn": "Jannis Kounellis",
+    "region": "intl",
+    "country": "イタリア（ギリシャ出身）",
+    "born": 1936,
+    "died": 2017,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "artepovera"
+    ],
+    "summary": "生きた馬や炎、石炭、麻袋を展示空間に持ち込み、絵画の枠を出て物質と生命の力を示した。",
+    "works": [
+      "無題（12頭の馬）"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%8B%E3%82%B9%E3%83%BB%E3%82%AF%E3%83%8D%E3%83%AA%E3%82%B9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Jannis_Kounellis"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Jannis%20Kounellis"
+      }
+    ]
+  },
+  {
+    "id": "pistoletto",
+    "name": "ミケランジェロ・ピストレット",
+    "nameEn": "Michelangelo Pistoletto",
+    "region": "intl",
+    "country": "イタリア",
+    "born": 1933,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "painting"
+    ],
+    "movements": [
+      "artepovera"
+    ],
+    "summary": "磨いた鋼板に人物を貼る「鏡絵画」で、見る人と周囲の時間を作品の中に取り込んだ。",
+    "works": [
+      "鏡絵画",
+      "ぼろ布のヴィーナス"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Michelangelo_Pistoletto"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Michelangelo%20Pistoletto"
+      }
+    ]
+  },
+  {
+    "id": "mariomerz",
+    "name": "マリオ・メルツ",
+    "nameEn": "Mario Merz",
+    "region": "intl",
+    "country": "イタリア",
+    "born": 1925,
+    "died": 2003,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "artepovera"
+    ],
+    "summary": "ガラスや土で覆うイグルーと、ネオンのフィボナッチ数列で、住まいと自然の成長を表した。",
+    "works": [
+      "イグルー"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Mario_Merz"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Mario%20Merz"
+      }
+    ]
+  },
+  {
+    "id": "penone",
+    "name": "ジュゼッペ・ペノーネ",
+    "nameEn": "Giuseppe Penone",
+    "region": "intl",
+    "country": "イタリア",
+    "born": 1947,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "artepovera"
+    ],
+    "summary": "角材を年輪に沿って彫り、中に眠る若木を現すなど、人の手と樹木の時間を触れ合わせる。",
+    "works": [
+      "12メートルの木"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Giuseppe_Penone"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Giuseppe%20Penone"
+      }
+    ]
+  },
+  {
+    "id": "mendieta",
+    "name": "アナ・メンディエタ",
+    "nameEn": "Ana Mendieta",
+    "region": "intl",
+    "country": "アメリカ（キューバ出身）",
+    "born": 1948,
+    "died": 1985,
+    "disciplines": [
+      "media",
+      "sculpture"
+    ],
+    "movements": [
+      "conceptual"
+    ],
+    "summary": "土や草、火で自分の体の輪郭を大地に残し、故郷を離れた身体と自然との結びつきを探った。",
+    "works": [
+      "シルエタ・シリーズ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8A%E3%83%BB%E3%83%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%82%A8%E3%82%BF"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Ana_Mendieta"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Ana%20Mendieta"
+      }
+    ]
+  },
+  {
+    "id": "karawalker",
+    "name": "カラ・ウォーカー",
+    "nameEn": "Kara Walker",
+    "region": "intl",
+    "country": "アメリカ",
+    "born": 1969,
+    "died": null,
+    "disciplines": [
+      "print",
+      "sculpture"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "優美な切り絵の影絵で奴隷制時代の暴力と性を描き、人種の物語がつくられる仕組みを突きつける。",
+    "works": [
+      "ア・サトルティ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A9%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AB%E3%83%BC"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Kara_Walker"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Kara%20Walker"
+      }
+    ]
+  },
+  {
+    "id": "shonibare",
+    "name": "インカ・ショニバレ",
+    "nameEn": "Yinka Shonibare",
+    "region": "intl",
+    "country": "イギリス",
+    "born": 1962,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "photo"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "アフリカ風とされるろうけつ染めの布で西洋の衣装を仕立て、植民地主義と文化の混ざり合いを問う。",
+    "works": [
+      "ブランコ（フラゴナールによる）",
+      "瓶の中のネルソンの船"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BB%E3%82%B7%E3%83%A7%E3%83%8B%E3%83%90%E3%83%AC"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yinka_Shonibare"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yinka%20Shonibare"
+      }
+    ]
+  },
+  {
+    "id": "xubing",
+    "name": "徐冰",
+    "nameEn": "Xu Bing",
+    "region": "intl",
+    "country": "中国",
+    "born": 1955,
+    "died": null,
+    "disciplines": [
+      "print",
+      "sculpture"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "読めない漢字を彫って刷った大部の書物など、文字と版画の伝統を使い、意味が伝わる条件を問う。",
+    "works": [
+      "天書",
+      "鳳凰"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BE%90%E6%B0%B7"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Xu_Bing"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Xu%20Bing"
+      }
+    ]
+  },
+  {
+    "id": "caofei",
+    "name": "曹斐",
+    "nameEn": "Cao Fei",
+    "region": "intl",
+    "country": "中国",
+    "born": 1978,
+    "died": null,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "工場の労働者やコスプレ、仮想都市を題材に、急変する中国の暮らしと夢を映像に描く。",
+    "works": [
+      "誰のユートピア",
+      "RMBシティ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Cao_Fei"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Cao%20Fei"
+      }
+    ]
+  },
+  {
+    "id": "apichatpong",
+    "name": "アピチャッポン・ウィーラセタクン",
+    "nameEn": "Apichatpong Weerasethakul",
+    "region": "intl",
+    "country": "タイ",
+    "born": 1970,
+    "died": null,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "森や眠り、前世の記憶をゆったりとつなぐ映画と映像展示で、東北タイの歴史と見えないものを描く。",
+    "works": [
+      "ブンミおじさんの森",
+      "プリミティブ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%94%E3%83%81%E3%83%A3%E3%83%BC%E3%83%88%E3%83%9D%E3%83%B3%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%A9%E3%82%BB%E3%83%BC%E3%82%BF%E3%82%AF%E3%83%B3"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Apichatpong_Weerasethakul"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Apichatpong%20Weerasethakul"
+      }
+    ]
+  },
+  {
+    "id": "haegueyang",
+    "name": "ヤン・ヘギュ",
+    "nameEn": "Haegue Yang",
+    "region": "intl",
+    "country": "韓国",
+    "born": 1971,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "ブラインドや物干し、鈴などの日用品を組み、移動と境界、抽象の歴史を感覚的な空間にする。",
+    "works": [
+      "ソル・ルウィット・アップサイド・ダウン"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%B3%E3%83%BB%E3%83%98%E3%82%AE%E3%83%A5"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Haegue_Yang"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Haegue%20Yang"
+      }
+    ]
+  },
+  {
+    "id": "kawamata",
+    "name": "川俣正",
+    "nameEn": "Tadashi Kawamata",
+    "region": "jp",
+    "country": "日本",
+    "born": 1953,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "architecture"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "廃材を組み上げて建物や街を覆い、地域の人々との制作の過程まで含めて作品とする。",
+    "works": [
+      "コールマイン田川"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%BF%A3%E6%AD%A3"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Tadashi_Kawamata"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Tadashi%20Kawamata"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B7%9D%E4%BF%A3%E6%AD%A3"
+      }
+    ]
+  },
+  {
+    "id": "endotoshikatsu",
+    "name": "遠藤利克",
+    "nameEn": "Toshikatsu Endo",
+    "region": "jp",
+    "country": "日本",
+    "born": 1950,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "焼いて炭化させた木や水、土による巨大な筒や舟の形で、もの派の先に、死や供犠の気配を探る。",
+    "works": [
+      "空洞説"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Toshikatsu_End%C5%8D"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Toshikatsu%20Endo"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%81%A0%E8%97%A4%E5%88%A9%E5%85%8B"
+      }
+    ]
+  },
+  {
+    "id": "furuhashi",
+    "name": "古橋悌二",
+    "nameEn": "Teiji Furuhashi",
+    "region": "jp",
+    "country": "日本",
+    "born": 1960,
+    "died": 1995,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "mediaart",
+      "jpcontemporary"
+    ],
+    "summary": "ダムタイプの中心として、映像と身体、音を融合した舞台をつくり、性や生と死、愛を正面から問うた。",
+    "works": [
+      "S/N",
+      "LOVERS 永遠の恋人たち"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%A9%8B%E6%82%8C%E4%BA%8C"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Teiji%20Furuhashi"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%8F%A4%E6%A9%8B%E6%82%8C%E4%BA%8C"
+      }
+    ]
+  },
+  {
+    "id": "morimariko",
+    "name": "森万里子",
+    "nameEn": "Mariko Mori",
+    "region": "jp",
+    "country": "日本",
+    "born": 1967,
+    "died": null,
+    "disciplines": [
+      "media",
+      "photo"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "未来的な扮装の写真から始まり、先端技術と仏教や古代の祈りを結ぶ、瞑想的な立体と空間へ進んだ。",
+    "works": [
+      "Wave UFO",
+      "巫女の祈り"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E4%B8%87%E9%87%8C%E5%AD%90"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Mariko_Mori"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Mariko%20Mori"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%A3%AE%E4%B8%87%E9%87%8C%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "ozawatsuyoshi",
+    "name": "小沢剛",
+    "nameEn": "Tsuyoshi Ozawa",
+    "region": "jp",
+    "country": "日本",
+    "born": 1965,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "painting"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "牛乳箱の画廊や醤油で描く名画など、ユーモアで美術の制度と日本近代の歴史をずらして見せる。",
+    "works": [
+      "なすび画廊",
+      "醤油画資料館",
+      "帰って来たペインターF"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B2%A2%E5%89%9B"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Tsuyoshi%20Ozawa"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B0%8F%E6%B2%A2%E5%89%9B"
+      }
+    ]
+  },
+  {
+    "id": "konoike",
+    "name": "鴻池朋子",
+    "nameEn": "Tomoko Konoike",
+    "region": "jp",
+    "country": "日本",
+    "born": 1960,
+    "died": null,
+    "disciplines": [
+      "painting",
+      "sculpture"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "狼や子ども、皮や糸を用いた大きな物語空間で、人間と動物、文明と自然の境を問い直す。",
+    "works": [
+      "インタートラベラー"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B4%BB%E6%B1%A0%E6%9C%8B%E5%AD%90"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Tomoko_Konoike"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Tomoko%20Konoike"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%B4%BB%E6%B1%A0%E6%9C%8B%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "katoizumi",
+    "name": "加藤泉",
+    "nameEn": "Izumi Kato",
+    "region": "jp",
+    "country": "日本",
+    "born": 1969,
+    "died": null,
+    "disciplines": [
+      "painting",
+      "sculpture"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "手で絵具をのばして描く胎児や精霊のような人の形を、絵画、木彫、石や布へと広げる。",
+    "works": [
+      "無題"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E6%B3%89"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Izumi_Kat%C5%8D_(artist)"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Izumi%20Kato"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%8A%A0%E8%97%A4%E6%B3%89"
+      }
+    ]
+  },
+  {
+    "id": "tanakakoki",
+    "name": "田中功起",
+    "nameEn": "Koki Tanaka",
+    "region": "jp",
+    "country": "日本",
+    "born": 1975,
+    "died": null,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "jpcontemporary",
+      "mediaart"
+    ],
+    "summary": "初対面の人々に一つの作業を共にさせ、協力や対立が生まれる過程を映像に記録する。",
+    "works": [
+      "ひとつの陶器を五人の陶芸家が作る（沈黙による試み）",
+      "抽象・家族"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%8A%9F%E8%B5%B7"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Koki%20Tanaka"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%94%B0%E4%B8%AD%E5%8A%9F%E8%B5%B7"
+      }
+    ]
+  },
+  {
+    "id": "hatakeyama",
+    "name": "畠山直哉",
+    "nameEn": "Naoya Hatakeyama",
+    "region": "jp",
+    "country": "日本",
+    "born": 1958,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto",
+      "jpcontemporary"
+    ],
+    "summary": "石灰石鉱山や発破、都市の地下を撮り、自然と人の営みを見つめる。震災後は故郷の陸前高田を記録する。",
+    "works": [
+      "ライム・ワークス",
+      "ブラスト",
+      "気仙川"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%95%A0%E5%B1%B1%E7%9B%B4%E5%93%89"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Naoya_Hatakeyama"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Naoya%20Hatakeyama"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%95%A0%E5%B1%B1%E7%9B%B4%E5%93%89"
+      }
+    ]
+  },
+  {
+    "id": "yoneda",
+    "name": "米田知子",
+    "nameEn": "Tomoko Yoneda",
+    "region": "jp",
+    "country": "日本",
+    "born": 1965,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto",
+      "jpcontemporary"
+    ],
+    "summary": "静かな風景や室内、知識人の眼鏡越しの文字を撮り、場所に潜む戦争や近代の記憶を浮かび上がらせる。",
+    "works": [
+      "見えるものと見えないもののあいだ",
+      "シーン"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E7%94%B0%E7%9F%A5%E5%AD%90"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Tomoko%20Yoneda"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%B1%B3%E7%94%B0%E7%9F%A5%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "shigalieko",
+    "name": "志賀理江子",
+    "nameEn": "Lieko Shiga",
+    "region": "jp",
+    "country": "日本",
+    "born": 1980,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto",
+      "jpcontemporary"
+    ],
+    "summary": "宮城の集落に移り住み、住民と演じるように撮った写真で、土地の記憶と生死の感覚を呼び起こす。",
+    "works": [
+      "螺旋海岸",
+      "カナリア"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E8%B3%80%E7%90%86%E6%B1%9F%E5%AD%90"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Lieko_Shiga"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Lieko%20Shiga"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%BF%97%E8%B3%80%E7%90%86%E6%B1%9F%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "mohri",
+    "name": "毛利悠子",
+    "nameEn": "Yuko Mohri",
+    "region": "jp",
+    "country": "日本",
+    "born": 1980,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "media"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "磁力や水、空気の動きで日用品や楽器を鳴らし、見えない力の循環を即興のように立ち上げる。",
+    "works": [
+      "モレモレ：与えられた落水",
+      "I/O"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E5%88%A9%E6%82%A0%E5%AD%90"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yuko%20Mohri"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%AF%9B%E5%88%A9%E6%82%A0%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "kazama",
+    "name": "風間サチコ",
+    "nameEn": "Sachiko Kazama",
+    "region": "jp",
+    "country": "日本",
+    "born": 1972,
+    "died": null,
+    "disciplines": [
+      "print"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "黒一色の漫画風の木版画に歴史の資料を詰め込み、国家や開発の過去と現在を風刺する。",
+    "works": [
+      "ディスリンピック2680"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "美術手帖の作家紹介",
+        "url": "https://bijutsutecho.com/exhibitions/4022"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Sachiko%20Kazama"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%A2%A8%E9%96%93%E3%82%B5%E3%83%81%E3%82%B3"
       }
     ]
   }

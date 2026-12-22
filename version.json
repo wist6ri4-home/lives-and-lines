@@ -1,11 +1,11 @@
 {
-  "version": "20261222-d43cb964",
+  "version": "20261222-dbb2a299",
   "files": {
     "css/style.css": "ddbc730a513c708c",
-    "data/artists.json": "5b054fae337f245c",
+    "data/artists.json": "98c0c888b496d0c5",
     "data/categories.json": "5e5fab27b3a54dc2",
-    "data/movements.json": "7c66863405211351",
-    "data/relations.json": "7c9e699dc545c41d",
+    "data/movements.json": "a085a2c6d47e6733",
+    "data/relations.json": "59a3d0fae51af12b",
     "js/app.js": "09853149ed1fb93d",
     "js/data.js": "d3c5ea647135e53f",
     "js/detail.js": "1be3f5c1166709d4",

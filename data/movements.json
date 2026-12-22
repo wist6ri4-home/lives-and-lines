@@ -914,5 +914,43 @@
     "from": [
       "bauhaus"
     ]
+  },
+  {
+    "id": "artepovera",
+    "name": "アルテ・ポーヴェラ",
+    "nameEn": "Arte Povera",
+    "start": 1967,
+    "end": 1980,
+    "region": "intl",
+    "summary": "「貧しい芸術」の意。土や布、火、動植物などをそのまま用い、工業社会と美術市場に距離を置いたイタリアの動向。",
+    "from": [
+      "postwarfig"
+    ]
+  },
+  {
+    "id": "contpainting",
+    "name": "現代の絵画",
+    "nameEn": "Contemporary painting",
+    "start": 1980,
+    "end": 2025,
+    "region": "intl",
+    "summary": "写真や映像があふれる時代に、絵画で何を描けるかを問い直す動き。歴史の記憶、身体、美術史の書き換えが主題となる。",
+    "from": [
+      "abex",
+      "pop"
+    ]
+  },
+  {
+    "id": "mediaart",
+    "name": "映像・メディアアート",
+    "nameEn": "Video and media art",
+    "start": 1965,
+    "end": 2025,
+    "region": "both",
+    "summary": "ビデオの普及とともに生まれ、投影、映画、デジタル技術へ広がった。時間や身体、情報社会のあり方を扱う。",
+    "from": [
+      "fluxus",
+      "conceptual"
+    ]
   }
 ]
