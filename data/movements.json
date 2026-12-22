@@ -673,7 +673,8 @@
     "region": "jp",
     "summary": "報道的リアリズムから、「アレ・ブレ・ボケ」の荒れた画面、私的な記録、時間をめぐる思索まで。",
     "from": [
-      "modernphoto"
+      "modernphoto",
+      "jpmodernphoto"
     ]
   },
   {
@@ -951,6 +952,43 @@
     "from": [
       "fluxus",
       "conceptual"
+    ]
+  },
+  {
+    "id": "jpmodernphoto",
+    "name": "近代日本の写真",
+    "nameEn": "Modern Japanese photography",
+    "start": 1910,
+    "end": 1945,
+    "region": "jp",
+    "summary": "絵画に近づこうとした芸術写真から、カメラの機能と都市の感覚を生かす新興写真へ。アマチュアの倶楽部と写真誌が舞台になった。",
+    "from": [
+      "modernphoto"
+    ]
+  },
+  {
+    "id": "jppostwarpainting",
+    "name": "戦後日本の洋画",
+    "nameEn": "Postwar Japanese oil painting",
+    "start": 1945,
+    "end": 1990,
+    "region": "jp",
+    "summary": "戦争と抑留の記憶、人間の孤独、海外で得た抽象の言葉。前衛の運動とは別に、画家それぞれが油彩の可能性を掘り下げた。",
+    "from": [
+      "taishoshowa"
+    ]
+  },
+  {
+    "id": "jppostwarsculpture",
+    "name": "戦後日本の彫刻",
+    "nameEn": "Postwar Japanese sculpture",
+    "start": 1950,
+    "end": 2000,
+    "region": "jp",
+    "summary": "具象の人体から、鉄やステンレスの抽象、風や光で動く造形まで。野外彫刻展と都市の広場が新しい発表の場になった。",
+    "from": [
+      "jpsculpture",
+      "abstract"
     ]
   }
 ]

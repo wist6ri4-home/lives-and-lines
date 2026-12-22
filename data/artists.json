@@ -22491,5 +22491,2416 @@
         "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%A2%A8%E9%96%93%E3%82%B5%E3%83%81%E3%82%B3"
       }
     ]
+  },
+  {
+    "id": "hosui",
+    "name": "山本芳翠",
+    "nameEn": "Yamamoto Hōsui",
+    "region": "jp",
+    "country": "日本",
+    "born": 1850,
+    "died": 1906,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "yoga"
+    ],
+    "summary": "パリに約十年学び、西洋の技法で裸婦も浦島の物語も描いた。帰国後は画塾を開いて後進を育てた。",
+    "works": [
+      "裸婦",
+      "浦島"
+    ],
+    "images": [
+      {
+        "title": "裸婦",
+        "wikidata": "Q110701717"
+      },
+      {
+        "title": "浦島",
+        "wikidata": "Q113758702"
+      }
+    ],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E8%8A%B3%E7%BF%A0"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yamamoto_H%C5%8Dsui"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yamamoto%20H%C5%8Dsui"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B1%B1%E6%9C%AC%E8%8A%B3%E7%BF%A0"
+      }
+    ]
+  },
+  {
+    "id": "haradanaojiro",
+    "name": "原田直次郎",
+    "nameEn": "Harada Naojirō",
+    "region": "jp",
+    "country": "日本",
+    "born": 1863,
+    "died": 1899,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "yoga"
+    ],
+    "summary": "ミュンヘンで堅実な写実を学び、観音のような日本の主題を油彩で描こうとした。森鷗外の友人で、小説のモデルにもなった。",
+    "works": [
+      "騎龍観音",
+      "靴屋の親爺"
+    ],
+    "images": [
+      {
+        "title": "騎龍観音",
+        "wikidata": "Q15910626"
+      },
+      {
+        "title": "靴屋の親爺",
+        "wikidata": "Q123376637"
+      }
+    ],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%94%B0%E7%9B%B4%E6%AC%A1%E9%83%8E"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Harada_Naojir%C5%8D"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Harada%20Naojir%C5%8D"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%8E%9F%E7%94%B0%E7%9B%B4%E6%AC%A1%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "okadasaburosuke",
+    "name": "岡田三郎助",
+    "nameEn": "Okada Saburōsuke",
+    "region": "jp",
+    "country": "日本",
+    "born": 1869,
+    "died": 1939,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "yoga"
+    ],
+    "summary": "着物の質感と女性の肌を柔らかな色で描いた。美術学校と画塾で教え、女性画家も多く育てた。",
+    "works": [
+      "あやめの衣",
+      "矢調べ",
+      "婦人像"
+    ],
+    "images": [
+      {
+        "title": "婦人像",
+        "wikidata": "Q18688254"
+      },
+      {
+        "title": "矢調べ",
+        "wikidata": "Q113463089"
+      }
+    ],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E7%94%B0%E4%B8%89%E9%83%8E%E5%8A%A9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Okada_Sabur%C5%8Dsuke"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Okada%20Sabur%C5%8Dsuke"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B2%A1%E7%94%B0%E4%B8%89%E9%83%8E%E5%8A%A9"
+      }
+    ]
+  },
+  {
+    "id": "shiko",
+    "name": "今村紫紅",
+    "nameEn": "Shikō Imamura",
+    "region": "jp",
+    "country": "日本",
+    "born": 1880,
+    "died": 1916,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "nihonga"
+    ],
+    "summary": "点描風の筆と明るい色で日本画の約束事を破り、35歳で没するまで若い画家たちを刺激し続けた。",
+    "works": [
+      "熱国之巻",
+      "近江八景"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%9D%91%E7%B4%AB%E7%B4%85"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Shik%C5%8D_Imamura"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Shik%C5%8D%20Imamura"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%BB%8A%E6%9D%91%E7%B4%AB%E7%B4%85"
+      }
+    ]
+  },
+  {
+    "id": "kainosho",
+    "name": "甲斐庄楠音",
+    "nameEn": "Tadaoto Kainosho",
+    "region": "jp",
+    "country": "日本",
+    "born": 1894,
+    "died": 1978,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "nihonga"
+    ],
+    "summary": "美しさと生々しさが同居する女性像で大正の画壇を驚かせた。のちに映画界へ移り、時代劇の衣裳や風俗考証を手がけた。",
+    "works": [
+      "横櫛",
+      "幻覚（踊る女）"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E6%96%90%E5%BA%84%E6%A5%A0%E9%9F%B3"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Tadaoto_Kainosho"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Tadaoto%20Kainosho"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%94%B2%E6%96%90%E5%BA%84%E6%A5%A0%E9%9F%B3"
+      }
+    ]
+  },
+  {
+    "id": "fukudaheihachiro",
+    "name": "福田平八郎",
+    "nameEn": "Heihachirō Fukuda",
+    "region": "jp",
+    "country": "日本",
+    "born": 1892,
+    "died": 1974,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "nihonga"
+    ],
+    "summary": "水面や瓦に落ちる雨など身近な自然を見つめ、大胆に省略した明快な形と色の画面に仕立てた。",
+    "works": [
+      "漣",
+      "雨"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%B0%E5%B9%B3%E5%85%AB%E9%83%8E"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Heihachir%C5%8D_Fukuda"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Heihachir%C5%8D%20Fukuda"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%A6%8F%E7%94%B0%E5%B9%B3%E5%85%AB%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "sudakunitaro",
+    "name": "須田国太郎",
+    "nameEn": "Kunitaro Suda",
+    "region": "jp",
+    "country": "日本",
+    "born": 1891,
+    "died": 1961,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "taishoshowa"
+    ],
+    "summary": "美術史の研究者としてスペインで古典技法を学び、41歳で初個展を開いた。逆光の暗い画面から対象を浮かび上がらせた。",
+    "works": [
+      "犬",
+      "鵜",
+      "窪八幡"
+    ],
+    "images": [
+      {
+        "title": "窪八幡",
+        "wikidata": "Q112042286"
+      }
+    ],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E7%94%B0%E5%9B%BD%E5%A4%AA%E9%83%8E"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Kunitaro%20Suda"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%A0%88%E7%94%B0%E5%9B%BD%E5%A4%AA%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "fukuzawaichiro",
+    "name": "福沢一郎",
+    "nameEn": "Ichiro Fukuzawa",
+    "region": "jp",
+    "country": "日本",
+    "born": 1898,
+    "died": 1992,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "taishoshowa",
+      "surrealism"
+    ],
+    "summary": "パリからシュルレアリスムを持ち帰り、日本に広めた。戦後も群像に社会への風刺を込めた。",
+    "works": [
+      "他人の恋",
+      "牛",
+      "敗戦群像"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E6%B2%A2%E4%B8%80%E9%83%8E"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Ichiro_Fukuzawa"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Ichiro%20Fukuzawa"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%A6%8F%E6%B2%A2%E4%B8%80%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "migishikotaro",
+    "name": "三岸好太郎",
+    "nameEn": "Migishi Kōtarō",
+    "region": "jp",
+    "country": "日本",
+    "born": 1903,
+    "died": 1934,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "taishoshowa"
+    ],
+    "summary": "道化の連作から、線を引っかいた画面、蝶と貝殻の幻想へと短い間に作風を変え、31歳で急逝した。",
+    "works": [
+      "オーケストラ",
+      "海と射光",
+      "道化役者"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B2%B8%E5%A5%BD%E5%A4%AA%E9%83%8E"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Migishi_K%C5%8Dtar%C5%8D"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Migishi%20K%C5%8Dtar%C5%8D"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%B8%89%E5%B2%B8%E5%A5%BD%E5%A4%AA%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "inokuma",
+    "name": "猪熊弦一郎",
+    "nameEn": "Gen'ichirō Inokuma",
+    "region": "jp",
+    "country": "日本",
+    "born": 1902,
+    "died": 1993,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "jppostwarpainting",
+      "taishoshowa"
+    ],
+    "summary": "具象から出発し、ニューヨークで抽象へ転じた。駅や庁舎の壁画も手がけ、顔や鳥や猫を軽やかに並べた。",
+    "works": [
+      "自由（上野駅壁画）",
+      "顔80"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%8C%AA%E7%86%8A%E5%BC%A6%E4%B8%80%E9%83%8E"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Gen'ichir%C5%8D_Inokuma"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Gen'ichir%C5%8D%20Inokuma"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%8C%AA%E7%86%8A%E5%BC%A6%E4%B8%80%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "kazuki",
+    "name": "香月泰男",
+    "nameEn": "Yasuo Kazuki",
+    "region": "jp",
+    "country": "日本",
+    "born": 1911,
+    "died": 1974,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "jppostwarpainting"
+    ],
+    "summary": "シベリア抑留の体験を、黒と黄土色の重い絵肌で57点の連作に刻んだ。故郷の三隅を離れず描き続けた。",
+    "works": [
+      "シベリア・シリーズ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E6%9C%88%E6%B3%B0%E7%94%B7"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yasuo_Kazuki"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yasuo%20Kazuki"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%A6%99%E6%9C%88%E6%B3%B0%E7%94%B7"
+      }
+    ]
+  },
+  {
+    "id": "katsurayuki",
+    "name": "桂ゆき",
+    "nameEn": "Yuki Katsura",
+    "region": "jp",
+    "country": "日本",
+    "born": 1913,
+    "died": 1991,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "postwarjp"
+    ],
+    "summary": "戦前からコルクや布のコラージュを独自に試み、動物や道具を交えたユーモアで社会を風刺した。",
+    "works": [
+      "ゴンベとカラス"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A1%82%E3%82%86%E3%81%8D"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yuki_Katsura"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yuki%20Katsura"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%A1%82%E3%82%86%E3%81%8D"
+      }
+    ]
+  },
+  {
+    "id": "sugai",
+    "name": "菅井汲",
+    "nameEn": "Kumi Sugai",
+    "region": "jp",
+    "country": "日本",
+    "born": 1919,
+    "died": 1996,
+    "disciplines": [
+      "painting",
+      "print"
+    ],
+    "movements": [
+      "jppostwarpainting"
+    ],
+    "summary": "パリで活動し、書のような形の抽象から、高速道路や標識を思わせる明快な円と直線の画面へ進んだ。",
+    "works": [
+      "朝のオートルート",
+      "まるい森"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E4%BA%95%E6%B1%B2"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Kumi_Sugai"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Kumi%20Sugai"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E8%8F%85%E4%BA%95%E6%B1%B2"
+      }
+    ]
+  },
+  {
+    "id": "yamashitakikuji",
+    "name": "山下菊二",
+    "nameEn": "Kikuji Yamashita",
+    "region": "jp",
+    "country": "日本",
+    "born": 1919,
+    "died": 1986,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "postwarjp"
+    ],
+    "summary": "戦場の体験と社会事件をもとに、超現実的な怪物や動物の姿で権力と差別を告発した。",
+    "works": [
+      "あけぼの村物語"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%8B%E8%8F%8A%E4%BA%8C"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Kikuji_Yamashita"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Kikuji%20Yamashita"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B1%B1%E4%B8%8B%E8%8F%8A%E4%BA%8C"
+      }
+    ]
+  },
+  {
+    "id": "kamoi",
+    "name": "鴨居玲",
+    "nameEn": "Rei Kamoi",
+    "region": "jp",
+    "country": "日本",
+    "born": 1928,
+    "died": 1985,
+    "bornNote": "circa",
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "jppostwarpainting"
+    ],
+    "summary": "酔漢や老人、道化に自分を重ね、暗い画面に人間の弱さと孤独を描いた。スペインで暮らした時期に作風を深めた。",
+    "works": [
+      "静止した刻",
+      "1982年 私"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E5%B1%85%E7%8E%B2"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Rei%20Kamoi"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%B4%A8%E5%B1%85%E7%8E%B2"
+      }
+    ]
+  },
+  {
+    "id": "tatsuno",
+    "name": "辰野登恵子",
+    "nameEn": "Toeko Tatsuno",
+    "region": "jp",
+    "country": "日本",
+    "born": 1950,
+    "died": 2014,
+    "disciplines": [
+      "painting",
+      "print"
+    ],
+    "movements": [
+      "jpcontemporary",
+      "contpainting"
+    ],
+    "summary": "格子や罫線の版画から出発し、うねる形と深い色が響き合う大画面の抽象画を切り開いた。",
+    "works": [
+      "WORK 84-P-1",
+      "UNTITLED 95-9"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%BE%B0%E9%87%8E%E7%99%BB%E6%81%B5%E5%AD%90"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Toeko_Tatsuno"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Toeko%20Tatsuno"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E8%BE%B0%E9%87%8E%E7%99%BB%E6%81%B5%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "shinkai",
+    "name": "新海竹太郎",
+    "nameEn": "Taketaro Shinkai",
+    "region": "jp",
+    "country": "日本",
+    "born": 1868,
+    "died": 1927,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jpsculpture"
+    ],
+    "summary": "ベルリンで学んだ堅実な写実で記念像をつくる一方、日本女性の自然な姿を裸婦像にした。",
+    "works": [
+      "ゆあみ",
+      "九代目市川團十郎像"
+    ],
+    "images": [
+      {
+        "title": "九代目市川團十郎像",
+        "wikidata": "Q106258819"
+      }
+    ],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%B5%B7%E7%AB%B9%E5%A4%AA%E9%83%8E"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Taketaro%20Shinkai"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%96%B0%E6%B5%B7%E7%AB%B9%E5%A4%AA%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "nakaharateijiro",
+    "name": "中原悌二郎",
+    "nameEn": "Teijiro Nakahara",
+    "region": "jp",
+    "country": "日本",
+    "born": 1888,
+    "died": 1921,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jpsculpture"
+    ],
+    "summary": "ロダンに導かれ、内からみなぎる生命感を小さな頭像に込めた。32歳で没し、残る作品はわずかである。",
+    "works": [
+      "若きカフカス人",
+      "憩える女"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%8E%9F%E6%82%8C%E4%BA%8C%E9%83%8E"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Teijiro%20Nakahara"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%B8%AD%E5%8E%9F%E6%82%8C%E4%BA%8C%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "gengen",
+    "name": "佐藤玄々（朝山）",
+    "nameEn": "Gengen Sato",
+    "region": "jp",
+    "country": "日本",
+    "born": 1888,
+    "died": 1963,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jpsculpture"
+    ],
+    "summary": "宮彫りの技にブールデルのもとで得た構成力を加えた木彫家。晩年は極彩色の巨大な天女像に打ち込んだ。",
+    "works": [
+      "天女（まごころ）像",
+      "和気清麻呂像"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%8E%84%E3%80%85"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Gengen%20Sato"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%BD%90%E8%97%A4%E7%8E%84%E3%80%85"
+      }
+    ]
+  },
+  {
+    "id": "hashimotoheihachi",
+    "name": "橋本平八",
+    "nameEn": "Heihachi Hashimoto",
+    "region": "jp",
+    "country": "日本",
+    "born": 1897,
+    "died": 1935,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jpsculpture"
+    ],
+    "summary": "石をそのまま木で彫り写すなど、存在の神秘に迫る木彫を追求した。詩人の北園克衛は弟。",
+    "works": [
+      "石に就て",
+      "花園に遊ぶ天女"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E6%9C%AC%E5%B9%B3%E5%85%AB"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Heihachi%20Hashimoto"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%A9%8B%E6%9C%AC%E5%B9%B3%E5%85%AB"
+      }
+    ]
+  },
+  {
+    "id": "funakoshiyasutake",
+    "name": "舟越保武",
+    "nameEn": "Yasutake Funakoshi",
+    "region": "jp",
+    "country": "日本",
+    "born": 1912,
+    "died": 2002,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture"
+    ],
+    "summary": "石を直接彫る技法を独学で究め、キリスト教の信仰に根ざした静かで気品ある人物像を残した。",
+    "works": [
+      "長崎26殉教者記念像",
+      "原の城",
+      "ダミアン神父"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%88%9F%E8%B6%8A%E4%BF%9D%E6%AD%A6"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yasutake_Funakoshi"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yasutake%20Funakoshi"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E8%88%9F%E8%B6%8A%E4%BF%9D%E6%AD%A6"
+      }
+    ]
+  },
+  {
+    "id": "yanagihara",
+    "name": "柳原義達",
+    "nameEn": "Yoshitatsu Yanagihara",
+    "region": "jp",
+    "country": "日本",
+    "born": 1910,
+    "died": 2004,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture"
+    ],
+    "summary": "戦後のフランスで具象を学び直し、鳩や鴉、立つ女に、荒い肉付けで生命の力を込めた。",
+    "works": [
+      "犬の唄",
+      "道標・鳩"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E5%8E%9F%E7%BE%A9%E9%81%94"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yoshitatsu%20Yanagihara"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%9F%B3%E5%8E%9F%E7%BE%A9%E9%81%94"
+      }
+    ]
+  },
+  {
+    "id": "horiuchi",
+    "name": "堀内正和",
+    "nameEn": "Masakazu Horiuchi",
+    "region": "jp",
+    "country": "日本",
+    "born": 1911,
+    "died": 2001,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture"
+    ],
+    "summary": "鉄の線や板、立方体の切断から、理知的でどこかおかしい形を導いた抽象彫刻の先駆者。",
+    "works": [
+      "海の風",
+      "立方体の二等分"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%86%85%E6%AD%A3%E5%92%8C"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Masakazu%20Horiuchi"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%A0%80%E5%86%85%E6%AD%A3%E5%92%8C"
+      }
+    ]
+  },
+  {
+    "id": "tada",
+    "name": "多田美波",
+    "nameEn": "Minami Tada",
+    "region": "jp",
+    "country": "日本",
+    "born": 1924,
+    "died": 2014,
+    "disciplines": [
+      "sculpture",
+      "architecture"
+    ],
+    "movements": [
+      "jppostwarsculpture",
+      "kinetic"
+    ],
+    "summary": "ステンレスやアクリル、ガラスに光と風景を映し込む彫刻をつくり、建築の照明や壁面も数多く手がけた。",
+    "works": [
+      "周波数",
+      "Phase-Space",
+      "極"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%94%B0%E7%BE%8E%E6%B3%A2"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Minami%20Tada"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%A4%9A%E7%94%B0%E7%BE%8E%E6%B3%A2"
+      }
+    ]
+  },
+  {
+    "id": "kyubey",
+    "name": "清水九兵衞",
+    "nameEn": "Kyubey Kiyomizu",
+    "region": "jp",
+    "country": "日本",
+    "born": 1922,
+    "died": 2006,
+    "disciplines": [
+      "sculpture",
+      "architecture"
+    ],
+    "movements": [
+      "jppostwarsculpture",
+      "jpcraft"
+    ],
+    "summary": "京焼の名家を継ぐ陶芸家でもあり、艶を消したアルミの有機的な形を周囲の環境になじませた。",
+    "works": [
+      "AFFINITY",
+      "朱甲面"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E4%B9%9D%E5%85%B5%E8%A1%9B"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Kyubey%20Kiyomizu"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%B8%85%E6%B0%B4%E4%B9%9D%E5%85%B5%E8%A1%9E"
+      }
+    ]
+  },
+  {
+    "id": "nagare",
+    "name": "流政之",
+    "nameEn": "Masayuki Nagare",
+    "region": "jp",
+    "country": "日本",
+    "born": 1923,
+    "died": 2018,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture"
+    ],
+    "summary": "全国を放浪しながら独学で石を彫り、割れ肌と磨いた面を対比させた。庭園も手がけ、海外でも大作を残した。",
+    "works": [
+      "受",
+      "雲の砦",
+      "サキモリ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%81%E6%94%BF%E4%B9%8B"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Masayuki_Nagare"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Masayuki%20Nagare"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%B5%81%E6%94%BF%E4%B9%8B"
+      }
+    ]
+  },
+  {
+    "id": "iidayoshikuni",
+    "name": "飯田善國",
+    "nameEn": "Yoshikuni Iida",
+    "region": "jp",
+    "country": "日本",
+    "born": 1923,
+    "died": 2006,
+    "disciplines": [
+      "sculpture",
+      "print"
+    ],
+    "movements": [
+      "jppostwarsculpture",
+      "kinetic"
+    ],
+    "summary": "画家から彫刻へ転じ、風で回る鏡のようなステンレスに風景を溶け込ませた。詩人として言葉と色も結びつけた。",
+    "works": [
+      "クロマトポイエマ",
+      "SCREEN-CANYON"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%94%B0%E5%96%84%E5%9B%BD"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yoshikuni%20Iida"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%A3%AF%E7%94%B0%E5%96%84%E5%9C%8B"
+      }
+    ]
+  },
+  {
+    "id": "miyawakiaiko",
+    "name": "宮脇愛子",
+    "nameEn": "Aiko Miyawaki",
+    "region": "jp",
+    "country": "日本",
+    "born": 1929,
+    "died": 2014,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture"
+    ],
+    "summary": "真鍮の管やガラスを重ねて光を捉え、のちにワイヤーが空に弧を描く《うつろひ》を世界各地に立てた。",
+    "works": [
+      "うつろひ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E8%84%87%E6%84%9B%E5%AD%90"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Aiko_Miyawaki"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Aiko%20Miyawaki"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%AE%AE%E8%84%87%E6%84%9B%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "bikky",
+    "name": "砂澤ビッキ",
+    "nameEn": "Bikky Sunazawa",
+    "region": "jp",
+    "country": "日本",
+    "born": 1931,
+    "died": 1989,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture"
+    ],
+    "summary": "旭川のアイヌの家に生まれ、音威子府の森で巨木と向き合った。風雪に朽ちていくことも作品の一部とした。",
+    "works": [
+      "四つの風",
+      "TOH"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BE%A4%E3%83%93%E3%83%83%E3%82%AD"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Bikki_Sunazawa"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Bikky%20Sunazawa"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%A0%82%E6%BE%A4%E3%83%93%E3%83%83%E3%82%AD"
+      }
+    ]
+  },
+  {
+    "id": "wakabayashi",
+    "name": "若林奮",
+    "nameEn": "Isamu Wakabayashi",
+    "region": "jp",
+    "country": "日本",
+    "born": 1936,
+    "died": 2003,
+    "disciplines": [
+      "sculpture",
+      "print"
+    ],
+    "movements": [
+      "jppostwarsculpture"
+    ],
+    "summary": "鉄や銅、鉛を用い、自分と自然の間の距離や空気、時間を測るような彫刻をつくった。",
+    "works": [
+      "振動尺",
+      "Valleys"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9E%97%E5%A5%AE"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Isamu%20Wakabayashi"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E8%8B%A5%E6%9E%97%E5%A5%AE"
+      }
+    ]
+  },
+  {
+    "id": "mikitomio",
+    "name": "三木富雄",
+    "nameEn": "Tomio Miki",
+    "region": "jp",
+    "country": "日本",
+    "born": 1937,
+    "died": 1978,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture",
+      "postwarjp"
+    ],
+    "summary": "アルミで鋳造した人間の耳だけを、大きさや数を変えて執拗につくり続けた。41歳で急逝した。",
+    "works": [
+      "耳（EAR）"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9C%A8%E5%AF%8C%E9%9B%84"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Tomio%20Miki"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%B8%89%E6%9C%A8%E5%AF%8C%E9%9B%84"
+      }
+    ]
+  },
+  {
+    "id": "shingu",
+    "name": "新宮晋",
+    "nameEn": "Susumu Shingu",
+    "region": "jp",
+    "country": "日本",
+    "born": 1937,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture",
+      "kinetic"
+    ],
+    "summary": "風や水の力で動く彫刻を世界各地に置き、目に見えない自然のリズムを形にしてきた。絵本や舞台も手がける。",
+    "works": [
+      "はてしない空",
+      "雲の牧場"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%AE%E6%99%8B"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Susumu_Shingu"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Susumu%20Shingu"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%96%B0%E5%AE%AE%E6%99%8B"
+      }
+    ]
+  },
+  {
+    "id": "itotakamichi",
+    "name": "伊藤隆道",
+    "nameEn": "Takamichi Ito",
+    "region": "jp",
+    "country": "日本",
+    "born": 1939,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture",
+      "kinetic"
+    ],
+    "summary": "磨いたステンレスの曲線をモーターでゆっくり回し、光の軌跡を見せる動く彫刻の第一人者。",
+    "works": [
+      "廻る曲線のリング"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E9%9A%86%E9%81%93"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Takamichi%20Ito"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%BC%8A%E8%97%A4%E9%9A%86%E9%81%93"
+      }
+    ]
+  },
+  {
+    "id": "toya",
+    "name": "戸谷成雄",
+    "nameEn": "Shigeo Toya",
+    "region": "jp",
+    "country": "日本",
+    "born": 1947,
+    "died": 2026,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jppostwarsculpture",
+      "jpcontemporary"
+    ],
+    "summary": "もの派の後に「彫る」ことを問い直し、チェーンソーで刻んだ木の柱が林立する「森」を生んだ。",
+    "works": [
+      "森",
+      "ミニマルバロック"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E8%B0%B7%E6%88%90%E9%9B%84"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Shigeo%20Toya"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%88%B8%E8%B0%B7%E6%88%90%E9%9B%84"
+      }
+    ]
+  },
+  {
+    "id": "fukuhara",
+    "name": "福原信三",
+    "nameEn": "Shinzō Fukuhara",
+    "region": "jp",
+    "country": "日本",
+    "born": 1883,
+    "died": 1948,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpmodernphoto"
+    ],
+    "summary": "資生堂の初代社長を務めながら、淡い光の調子で風景を捉える芸術写真を唱え、多くの写真家を導いた。",
+    "works": [
+      "巴里とセイヌ",
+      "光と其諧調"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%8E%9F%E4%BF%A1%E4%B8%89"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Shinz%C5%8D_Fukuhara"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Shinz%C5%8D%20Fukuhara"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%A6%8F%E5%8E%9F%E4%BF%A1%E4%B8%89"
+      }
+    ]
+  },
+  {
+    "id": "nojima",
+    "name": "野島康三",
+    "nameEn": "Yasuzō Nojima",
+    "region": "jp",
+    "country": "日本",
+    "born": 1889,
+    "died": 1964,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpmodernphoto"
+    ],
+    "summary": "重厚な肖像と裸婦を撮り、写真誌『光画』を支えた。画廊を開き、画家や陶芸家の後援者でもあった。",
+    "works": [
+      "樹による女"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%B3%B6%E5%BA%B7%E4%B8%89"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yasuz%C5%8D_Nojima"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yasuz%C5%8D%20Nojima"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%87%8E%E5%B3%B6%E5%BA%B7%E4%B8%89"
+      }
+    ]
+  },
+  {
+    "id": "nakayamaiwata",
+    "name": "中山岩太",
+    "nameEn": "Iwata Nakayama",
+    "region": "jp",
+    "country": "日本",
+    "born": 1895,
+    "died": 1949,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpmodernphoto"
+    ],
+    "summary": "ニューヨークとパリで活動した後に芦屋へ移り、多重露光やフォトグラムで妖しく洗練された幻想をつくった。",
+    "works": [
+      "福助足袋",
+      "上海から来た女"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B2%A9%E5%A4%AA"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Iwata_Nakayama"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Iwata%20Nakayama"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%B8%AD%E5%B1%B1%E5%B2%A9%E5%A4%AA"
+      }
+    ]
+  },
+  {
+    "id": "yasuinakaji",
+    "name": "安井仲治",
+    "nameEn": "Nakaji Yasui",
+    "region": "jp",
+    "country": "日本",
+    "born": 1903,
+    "died": 1942,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpmodernphoto"
+    ],
+    "summary": "関西のアマチュア倶楽部で、芸術写真から街頭の記録、モンタージュまで試み、弱い立場の人にも目を向けた。",
+    "works": [
+      "山根曲馬団",
+      "流氓ユダヤ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E4%BA%95%E4%BB%B2%E6%B2%BB"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Nakaji_Yasui"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Nakaji%20Yasui"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%AE%89%E4%BA%95%E4%BB%B2%E6%B2%BB"
+      }
+    ]
+  },
+  {
+    "id": "hamaya",
+    "name": "濱谷浩",
+    "nameEn": "Hiroshi Hamaya",
+    "region": "jp",
+    "country": "日本",
+    "born": 1915,
+    "died": 1999,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto"
+    ],
+    "summary": "雪国の小正月や日本海沿岸の暮らしを長く記録した。日本人で初めてマグナム・フォトに加わった。",
+    "works": [
+      "雪国",
+      "裏日本"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%BF%B1%E8%B0%B7%E6%B5%A9"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Hiroshi_Hamaya"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Hiroshi%20Hamaya"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%BF%B1%E8%B0%B7%E6%B5%A9"
+      }
+    ]
+  },
+  {
+    "id": "ishimoto",
+    "name": "石元泰博",
+    "nameEn": "Yasuhiro Ishimoto",
+    "region": "jp",
+    "country": "日本",
+    "born": 1921,
+    "died": 2012,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto"
+    ],
+    "summary": "シカゴで身につけた厳密な造形感覚で、都市の人々と桂離宮の構成美を撮った。",
+    "works": [
+      "桂",
+      "シカゴ、シカゴ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%85%83%E6%B3%B0%E5%8D%9A"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yasuhiro_Ishimoto"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yasuhiro%20Ishimoto"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%9F%B3%E5%85%83%E6%B3%B0%E5%8D%9A"
+      }
+    ]
+  },
+  {
+    "id": "narahara",
+    "name": "奈良原一高",
+    "nameEn": "Ikkō Narahara",
+    "region": "jp",
+    "country": "日本",
+    "born": 1931,
+    "died": 2020,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto"
+    ],
+    "summary": "火口の島や炭鉱の島、修道院や刑務所など、閉ざされた場所に生きる人を象徴的に写した。",
+    "works": [
+      "人間の土地",
+      "王国",
+      "消滅した時間"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E5%8E%9F%E4%B8%80%E9%AB%98"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Ikk%C5%8D_Narahara"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Ikk%C5%8D%20Narahara"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%A5%88%E8%89%AF%E5%8E%9F%E4%B8%80%E9%AB%98"
+      }
+    ]
+  },
+  {
+    "id": "kawadakikuji",
+    "name": "川田喜久治",
+    "nameEn": "Kikuji Kawada",
+    "region": "jp",
+    "country": "日本",
+    "born": 1933,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto"
+    ],
+    "summary": "原爆ドームの壁のしみと戦争の遺物を重ねた写真集で、敗戦の記憶を寓意に変えた。",
+    "works": [
+      "地図",
+      "ラスト・コスモロジー"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%94%B0%E5%96%9C%E4%B9%85%E6%B2%BB"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Kikuji_Kawada"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Kikuji%20Kawada"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B7%9D%E7%94%B0%E5%96%9C%E4%B9%85%E6%B2%BB"
+      }
+    ]
+  },
+  {
+    "id": "fukase",
+    "name": "深瀬昌久",
+    "nameEn": "Masahisa Fukase",
+    "region": "jp",
+    "country": "日本",
+    "born": 1934,
+    "died": 2012,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto"
+    ],
+    "summary": "妻や家族、猫、鴉を撮りながら、執拗に自分自身を見つめ続けた。鴉の連作は孤独の象徴として知られる。",
+    "works": [
+      "鴉",
+      "洋子",
+      "家族"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E7%80%AC%E6%98%8C%E4%B9%85"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Masahisa_Fukase"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Masahisa%20Fukase"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%B7%B1%E7%80%AC%E6%98%8C%E4%B9%85"
+      }
+    ]
+  },
+  {
+    "id": "nakahira",
+    "name": "中平卓馬",
+    "nameEn": "Takuma Nakahira",
+    "region": "jp",
+    "country": "日本",
+    "born": 1938,
+    "died": 2015,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto"
+    ],
+    "summary": "『プロヴォーク』で荒れた写真を打ち出した後に自らそれを否定し、事物を図鑑のように直視する道を探った。",
+    "works": [
+      "来たるべき言葉のために",
+      "サーキュレーション"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B9%B3%E5%8D%93%E9%A6%AC"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Takuma_Nakahira"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Takuma%20Nakahira"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%B8%AD%E5%B9%B3%E5%8D%93%E9%A6%AC"
+      }
+    ]
+  },
+  {
+    "id": "sudaissei",
+    "name": "須田一政",
+    "nameEn": "Issei Suda",
+    "region": "jp",
+    "country": "日本",
+    "born": 1940,
+    "died": 2019,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto"
+    ],
+    "summary": "祭りや街角で出会う人を正方形の画面に収め、日常にふと口を開ける妖しさを写した。",
+    "works": [
+      "風姿花伝",
+      "人間の記憶"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E7%94%B0%E4%B8%80%E6%94%BF"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Issei_Suda"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Issei%20Suda"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%A0%88%E7%94%B0%E4%B8%80%E6%94%BF"
+      }
+    ]
+  },
+  {
+    "id": "shibatatoshio",
+    "name": "柴田敏雄",
+    "nameEn": "Toshio Shibata",
+    "region": "jp",
+    "country": "日本",
+    "born": 1949,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto",
+      "jpcontemporary"
+    ],
+    "summary": "山の斜面を覆うコンクリートやダムを大型カメラで撮り、土木の風景を抽象画のような構成に変える。",
+    "works": [
+      "日本典型"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E6%95%8F%E9%9B%84"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Toshio_Shibata"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Toshio%20Shibata"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%9F%B4%E7%94%B0%E6%95%8F%E9%9B%84"
+      }
+    ]
+  },
+  {
+    "id": "homma",
+    "name": "ホンマタカシ",
+    "nameEn": "Takashi Homma",
+    "region": "jp",
+    "country": "日本",
+    "born": 1962,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto",
+      "jpcontemporary"
+    ],
+    "summary": "郊外の住宅地や子どもを感情を抑えた明るい色調で写し、写真とは何かを問う制作や著述も続ける。",
+    "works": [
+      "TOKYO SUBURBIA 東京郊外"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%B3%E3%83%9E%E3%82%BF%E3%82%AB%E3%82%B7"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Takashi%20Homma"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E3%83%9B%E3%83%B3%E3%83%9E%E3%82%BF%E3%82%AB%E3%82%B7"
+      }
+    ]
+  },
+  {
+    "id": "nagashima",
+    "name": "長島有里枝",
+    "nameEn": "Yurie Nagashima",
+    "region": "jp",
+    "country": "日本",
+    "born": 1973,
+    "died": null,
+    "disciplines": [
+      "photo"
+    ],
+    "movements": [
+      "jpphoto",
+      "jpcontemporary"
+    ],
+    "summary": "家族とともに裸で写った作品で登場し、家族や女性への決まった見方を、自分の側から撮り直してきた。",
+    "works": [
+      "PASTIME PARADISE"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B3%B6%E6%9C%89%E9%87%8C%E6%9E%9D"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yurie_Nagashima"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yurie%20Nagashima"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E9%95%B7%E5%B3%B6%E6%9C%89%E9%87%8C%E6%9E%9D"
+      }
+    ]
+  },
+  {
+    "id": "matsuzawa",
+    "name": "松澤宥",
+    "nameEn": "Yutaka Matsuzawa",
+    "region": "jp",
+    "country": "日本",
+    "born": 1922,
+    "died": 2006,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "conceptual",
+      "postwarjp"
+    ],
+    "summary": "「オブジェを消せ」という啓示を受け、文字や儀式だけの作品へ向かった、日本の概念芸術の先駆者。",
+    "works": [
+      "プサイの死体遺体",
+      "人類よ消滅しよう行こう行こう"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%BE%A4%E5%AE%A5"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yutaka_Matsuzawa"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yutaka%20Matsuzawa"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%9D%BE%E6%BE%A4%E5%AE%A5"
+      }
+    ]
+  },
+  {
+    "id": "kikuhata",
+    "name": "菊畑茂久馬",
+    "nameEn": "Mokuma Kikuhata",
+    "region": "jp",
+    "country": "日本",
+    "born": 1935,
+    "died": 2020,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "postwarjp"
+    ],
+    "summary": "福岡の「九州派」で頭角を現し、炭鉱画家や戦争画を論じた。長い沈黙の後、重厚な抽象画に戻った。",
+    "works": [
+      "奴隷系図",
+      "ルーレット",
+      "天動説"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E7%95%91%E8%8C%82%E4%B9%85%E9%A6%AC"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Mokuma%20Kikuhata"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E8%8F%8A%E7%95%91%E8%8C%82%E4%B9%85%E9%A6%AC"
+      }
+    ]
+  },
+  {
+    "id": "nakanishi",
+    "name": "中西夏之",
+    "nameEn": "Natsuyuki Nakanishi",
+    "region": "jp",
+    "country": "日本",
+    "born": 1935,
+    "died": 2016,
+    "disciplines": [
+      "painting",
+      "sculpture"
+    ],
+    "movements": [
+      "postwarjp"
+    ],
+    "summary": "ハイレッド・センターで街頭の行為を仕掛け、のちに紫や白の点が揺らぐ、絵の成り立ちを問う絵画を続けた。",
+    "works": [
+      "洗濯バサミは攪拌行動を主張する",
+      "コンパクト・オブジェ"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%A5%BF%E5%A4%8F%E4%B9%8B"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Natsuyuki_Nakanishi"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Natsuyuki%20Nakanishi"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%B8%AD%E8%A5%BF%E5%A4%8F%E4%B9%8B"
+      }
+    ]
+  },
+  {
+    "id": "enokura",
+    "name": "榎倉康二",
+    "nameEn": "Koji Enokura",
+    "region": "jp",
+    "country": "日本",
+    "born": 1942,
+    "died": 1995,
+    "disciplines": [
+      "painting",
+      "sculpture",
+      "photo"
+    ],
+    "movements": [
+      "monoha"
+    ],
+    "summary": "油のしみや壁に触れる身体を通じ、ものと自分の間に生まれる緊張を、布や床、写真に表した。",
+    "works": [
+      "壁",
+      "干渉"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A6%8E%E5%80%89%E5%BA%B7%E4%BA%8C"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Koji_Enokura"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Koji%20Enokura"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%A6%8E%E5%80%89%E5%BA%B7%E4%BA%8C"
+      }
+    ]
+  },
+  {
+    "id": "koshimizu",
+    "name": "小清水漸",
+    "nameEn": "Susumu Koshimizu",
+    "region": "jp",
+    "country": "日本",
+    "born": 1944,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "monoha"
+    ],
+    "summary": "石を割って巨大な紙袋に入れるなど、素材の存在をあらわにした。のちに木の「作業台」の連作へ進んだ。",
+    "works": [
+      "かみ",
+      "表面から表面へ",
+      "作業台"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B8%85%E6%B0%B4%E6%BC%B8"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Susumu_Koshimizu"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Susumu%20Koshimizu"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B0%8F%E6%B8%85%E6%B0%B4%E6%BC%B8"
+      }
+    ]
+  },
+  {
+    "id": "haraguchi",
+    "name": "原口典之",
+    "nameEn": "Noriyuki Haraguchi",
+    "region": "jp",
+    "country": "日本",
+    "born": 1946,
+    "died": 2020,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "monoha"
+    ],
+    "summary": "軍用機の実物大の部分や、廃油を満たした鉄の水槽で、産業社会の物質そのものを突きつけた。",
+    "works": [
+      "オイル・プール",
+      "A-4E スカイホーク"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%8F%A3%E5%85%B8%E4%B9%8B"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Noriyuki_Haraguchi"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Noriyuki%20Haraguchi"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%8E%9F%E5%8F%A3%E5%85%B8%E4%B9%8B"
+      }
+    ]
+  },
+  {
+    "id": "kubotashigeko",
+    "name": "久保田成子",
+    "nameEn": "Shigeko Kubota",
+    "region": "jp",
+    "country": "日本",
+    "born": 1937,
+    "died": 2015,
+    "disciplines": [
+      "media",
+      "sculpture"
+    ],
+    "movements": [
+      "mediaart",
+      "fluxus"
+    ],
+    "summary": "ニューヨークで活動し、映像を木や金属の立体に組み込む「ヴィデオ彫刻」を開拓した。",
+    "works": [
+      "デュシャンピアナ：階段を降りる裸体"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BF%9D%E7%94%B0%E6%88%90%E5%AD%90"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Shigeko_Kubota"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Shigeko%20Kubota"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%B9%85%E4%BF%9D%E7%94%B0%E6%88%90%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "nakaya",
+    "name": "中谷芙二子",
+    "nameEn": "Fujiko Nakaya",
+    "region": "jp",
+    "country": "日本",
+    "born": 1933,
+    "died": null,
+    "disciplines": [
+      "media",
+      "sculpture"
+    ],
+    "movements": [
+      "mediaart"
+    ],
+    "summary": "人工の霧で刻々と変わる「霧の彫刻」を世界各地に出現させ、日本のビデオ・アートの場づくりも担った。",
+    "works": [
+      "霧の彫刻（ペプシ館）"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%B0%B7%E8%8A%99%E4%BA%8C%E5%AD%90"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Fujiko_Nakaya"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Fujiko%20Nakaya"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%B8%AD%E8%B0%B7%E8%8A%99%E4%BA%8C%E5%AD%90"
+      }
+    ]
+  },
+  {
+    "id": "yanagiyukinori",
+    "name": "柳幸典",
+    "nameEn": "Yukinori Yanagi",
+    "region": "jp",
+    "country": "日本",
+    "born": 1959,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "砂絵の万国旗を蟻に崩させるなど、国家や境界を問う。犬島では銅の製錬所跡を美術館に変えた。",
+    "works": [
+      "ザ・ワールド・フラッグ・アント・ファーム",
+      "ヒーロー乾電池"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E5%B9%B8%E5%85%B8"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yukinori_Yanagi"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yukinori%20Yanagi"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%9F%B3%E5%B9%B8%E5%85%B8"
+      }
+    ]
+  },
+  {
+    "id": "nakaharakodai",
+    "name": "中原浩大",
+    "nameEn": "Kodai Nakahara",
+    "region": "jp",
+    "country": "日本",
+    "born": 1961,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "media"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "レゴや既製のフィギュアまで彫刻に持ち込み、1980年代末にその枠を大きく広げた。",
+    "works": [
+      "レゴ・モンスター",
+      "ナディア"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%8E%9F%E6%B5%A9%E5%A4%A7"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Kodai%20Nakahara"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%B8%AD%E5%8E%9F%E6%B5%A9%E5%A4%A7"
+      }
+    ]
+  },
+  {
+    "id": "yanobe",
+    "name": "ヤノベケンジ",
+    "nameEn": "Kenji Yanobe",
+    "region": "jp",
+    "country": "日本",
+    "born": 1965,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "放射線に反応する服や巨大な子どもの像など、漫画のような造形で破滅の後の生き延びと再生を語る。",
+    "works": [
+      "アトムスーツ・プロジェクト",
+      "ジャイアント・トらやん",
+      "サン・チャイルド"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%8E%E3%83%99%E3%82%B1%E3%83%B3%E3%82%B8"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Kenji_Yanobe"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Kenji%20Yanobe"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E3%83%A4%E3%83%8E%E3%83%99%E3%82%B1%E3%83%B3%E3%82%B8"
+      }
+    ]
+  },
+  {
+    "id": "odani",
+    "name": "小谷元彦",
+    "nameEn": "Motohiko Odani",
+    "region": "jp",
+    "country": "日本",
+    "born": 1972,
+    "died": null,
+    "disciplines": [
+      "sculpture",
+      "photo",
+      "media"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "痛みや変容を思わせる滑らかで不穏な立体と映像で、日本の近代彫刻が抱える問題を問い直す。",
+    "works": [
+      "ファントム・リム",
+      "SP4 ザ・スペクター"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B0%B7%E5%85%83%E5%BD%A6"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Motohiko%20Odani"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B0%8F%E8%B0%B7%E5%85%83%E5%BD%A6"
+      }
+    ]
+  },
+  {
+    "id": "teruya",
+    "name": "照屋勇賢",
+    "nameEn": "Yuken Teruya",
+    "region": "jp",
+    "country": "日本",
+    "born": 1973,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "紙袋から小さな木を切り出し、紅型に基地や戦闘機を染めるなど、身近な物から沖縄と消費社会を考える。",
+    "works": [
+      "告知―森",
+      "結い, You-I"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E5%B1%8B%E5%8B%87%E8%B3%A2"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Yuken_Teruya"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Yuken%20Teruya"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%85%A7%E5%B1%8B%E5%8B%87%E8%B3%A2"
+      }
+    ]
+  },
+  {
+    "id": "yamashiro",
+    "name": "山城知佳子",
+    "nameEn": "Chikako Yamashiro",
+    "region": "jp",
+    "country": "日本",
+    "born": 1976,
+    "died": null,
+    "disciplines": [
+      "media",
+      "photo"
+    ],
+    "movements": [
+      "jpcontemporary",
+      "mediaart"
+    ],
+    "summary": "沖縄戦の記憶や基地のある風景を、自らの身体と声を通して受け継ぐ映像をつくる。",
+    "works": [
+      "あなたの声は私の喉を通った",
+      "土の人"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%9F%8E%E7%9F%A5%E4%BD%B3%E5%AD%90"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Chikako_Yamashiro"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Chikako%20Yamashiro"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B1%B1%E5%9F%8E%E7%9F%A5%E4%BD%B3%E5%AD%90"
+      }
+    ]
   }
 ]

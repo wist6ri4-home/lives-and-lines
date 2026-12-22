@@ -7426,5 +7426,689 @@
     "target": "mohri",
     "type": "influence",
     "note": "同じ旋律を繰り返すサティの「ヴェクサシオン」をもとに、初期の作品をつくった。"
+  },
+  {
+    "source": "hosui",
+    "target": "fujishima",
+    "type": "teacher",
+    "note": "画塾の生巧館で教えた"
+  },
+  {
+    "source": "hosui",
+    "target": "kuroda",
+    "type": "exchange",
+    "note": "パリで画家への道を勧め、のちに自分の画塾を譲った"
+  },
+  {
+    "source": "takahashiyuichi",
+    "target": "haradanaojiro",
+    "type": "teacher",
+    "note": "留学前に高橋の画塾で油彩を学んだ"
+  },
+  {
+    "source": "haradanaojiro",
+    "target": "asaichu",
+    "type": "exchange",
+    "note": "洋画家の団体、明治美術会にともに加わった"
+  },
+  {
+    "source": "kuroda",
+    "target": "okadasaburosuke",
+    "type": "teacher",
+    "note": "画塾の天真道場で外光表現を学んだ"
+  },
+  {
+    "source": "fujishima",
+    "target": "okadasaburosuke",
+    "type": "exchange",
+    "note": "1912年に本郷洋画研究所をともに開いた"
+  },
+  {
+    "source": "okadasaburosuke",
+    "target": "migishi",
+    "type": "teacher",
+    "note": "本郷洋画研究所などで指導した"
+  },
+  {
+    "source": "okadasaburosuke",
+    "target": "katsurayuki",
+    "type": "teacher",
+    "note": "女学校を出た後に師事した"
+  },
+  {
+    "source": "shiko",
+    "target": "gyoshu",
+    "type": "influence",
+    "note": "年少の御舟を導き、赤曜会でともに新しい日本画を試みた"
+  },
+  {
+    "source": "shiko",
+    "target": "yukihiko",
+    "type": "exchange",
+    "note": "若い画家の研究会、紅児会の仲間"
+  },
+  {
+    "source": "shiko",
+    "target": "kokei",
+    "type": "exchange",
+    "note": "紅児会でともに研鑽した"
+  },
+  {
+    "source": "sotatsu",
+    "target": "shiko",
+    "type": "influence",
+    "note": "宗達に傾倒し、おおらかな筆と色を学んだ"
+  },
+  {
+    "source": "kagaku",
+    "target": "kainosho",
+    "type": "exchange",
+    "note": "国画創作協会展への出品を後押しした"
+  },
+  {
+    "source": "bakusen",
+    "target": "kainosho",
+    "type": "exchange",
+    "note": "出品作を「穢い絵」と評して展示を拒み、深い確執を残した"
+  },
+  {
+    "source": "leonardo",
+    "target": "kainosho",
+    "type": "influence",
+    "note": "若い頃に傾倒し、女性像の謎めいた微笑に影響した"
+  },
+  {
+    "source": "seiho",
+    "target": "fukudaheihachiro",
+    "type": "teacher",
+    "note": "栖鳳らが教える京都の絵画専門学校で学んだ"
+  },
+  {
+    "source": "titian",
+    "target": "sudakunitaro",
+    "type": "influence",
+    "note": "プラド美術館で模写し、色を重ねる技法を研究した"
+  },
+  {
+    "source": "elgreco",
+    "target": "sudakunitaro",
+    "type": "influence",
+    "note": "スペイン滞在中に模写を通じて学んだ"
+  },
+  {
+    "source": "asakura",
+    "target": "fukuzawaichiro",
+    "type": "teacher",
+    "note": "画家になる前に彫刻を学んだ"
+  },
+  {
+    "source": "ernst",
+    "target": "fukuzawaichiro",
+    "type": "influence",
+    "note": "コラージュに刺激され、謎めいた人物画を描いた"
+  },
+  {
+    "source": "fukuzawaichiro",
+    "target": "migishikotaro",
+    "type": "exchange",
+    "note": "独立美術協会の創立に加わった仲間"
+  },
+  {
+    "source": "fukuzawaichiro",
+    "target": "aimitsu",
+    "type": "exchange",
+    "note": "1939年に美術文化協会をともに結成した"
+  },
+  {
+    "source": "migishikotaro",
+    "target": "migishi",
+    "type": "exchange",
+    "note": "夫婦で、ともに洋画家として活動した"
+  },
+  {
+    "source": "kishida",
+    "target": "migishikotaro",
+    "type": "influence",
+    "note": "初期の素朴な写実は劉生の影響を受けたとされる"
+  },
+  {
+    "source": "rouault",
+    "target": "migishikotaro",
+    "type": "influence",
+    "note": "道化を描いた連作はルオーに触発されたとされる"
+  },
+  {
+    "source": "fujishima",
+    "target": "inokuma",
+    "type": "teacher",
+    "note": "東京美術学校の藤島教室で学んだ"
+  },
+  {
+    "source": "matisse",
+    "target": "inokuma",
+    "type": "influence",
+    "note": "フランスで教えを受け、自分の絵を探すきっかけを得た"
+  },
+  {
+    "source": "foujita",
+    "target": "inokuma",
+    "type": "exchange",
+    "note": "大戦下のフランスでともに疎開し、親しく交わった"
+  },
+  {
+    "source": "inokuma",
+    "target": "tange",
+    "type": "exchange",
+    "note": "丹下が設計した香川県庁舎に陶板壁画を制作した"
+  },
+  {
+    "source": "inokuma",
+    "target": "noguchi",
+    "type": "exchange",
+    "note": "長く親交を結んだ友人"
+  },
+  {
+    "source": "fujishima",
+    "target": "kazuki",
+    "type": "teacher",
+    "note": "東京美術学校の藤島教室で学んだ"
+  },
+  {
+    "source": "foujita",
+    "target": "katsurayuki",
+    "type": "teacher",
+    "note": "研究所で指導し、才能を認めて個展の開催を助けた"
+  },
+  {
+    "source": "katsurayuki",
+    "target": "yoshihara",
+    "type": "exchange",
+    "note": "1938年、二科会の前衛グループ九室会にともに参加した"
+  },
+  {
+    "source": "katsurayuki",
+    "target": "saito",
+    "type": "exchange",
+    "note": "九室会の創立会員どうし"
+  },
+  {
+    "source": "migishi",
+    "target": "katsurayuki",
+    "type": "exchange",
+    "note": "戦後、女流画家協会をともに結成した"
+  },
+  {
+    "source": "yoshihara",
+    "target": "sugai",
+    "type": "teacher",
+    "note": "渡仏前に師事した"
+  },
+  {
+    "source": "fukuzawaichiro",
+    "target": "yamashitakikuji",
+    "type": "teacher",
+    "note": "福沢の絵画研究所で学んだ"
+  },
+  {
+    "source": "dali",
+    "target": "yamashitakikuji",
+    "type": "influence",
+    "note": "超現実的な手法を社会批判の絵に応用した"
+  },
+  {
+    "source": "tatsuno",
+    "target": "shibatatoshio",
+    "type": "exchange",
+    "note": "東京藝術大学の同級生で、2014年に二人展を開いた"
+  },
+  {
+    "source": "asaichu",
+    "target": "shinkai",
+    "type": "teacher",
+    "note": "彫刻家を志した頃に素描を学んだとされる"
+  },
+  {
+    "source": "shinkai",
+    "target": "nakaharateijiro",
+    "type": "teacher",
+    "note": "太平洋画会の研究所で彫刻を教えた"
+  },
+  {
+    "source": "rokuzan",
+    "target": "nakaharateijiro",
+    "type": "influence",
+    "note": "作品と人柄に打たれ、絵画から彫刻へ転じた"
+  },
+  {
+    "source": "rodin",
+    "target": "nakaharateijiro",
+    "type": "influence",
+    "note": "写真や著作を通じて学び、生命感の表現を目指した"
+  },
+  {
+    "source": "tsune",
+    "target": "nakaharateijiro",
+    "type": "exchange",
+    "note": "若い頃からの親友で、互いに励まし合った"
+  },
+  {
+    "source": "gengen",
+    "target": "hashimotoheihachi",
+    "type": "teacher",
+    "note": "上京した橋本を弟子として指導した"
+  },
+  {
+    "source": "gengen",
+    "target": "denchu",
+    "type": "exchange",
+    "note": "日本美術院でともに木彫を手がけた"
+  },
+  {
+    "source": "gengen",
+    "target": "asakura",
+    "type": "exchange",
+    "note": "和気清麻呂像の制作者の座を競い、玄々の案が選ばれた"
+  },
+  {
+    "source": "taikan",
+    "target": "gengen",
+    "type": "exchange",
+    "note": "日本美術院の仲間で、1936年に帝国美術院の会員をともに辞した"
+  },
+  {
+    "source": "enku",
+    "target": "hashimotoheihachi",
+    "type": "influence",
+    "note": "飛騨で円空仏に出会って感銘を受け、いち早く評価した"
+  },
+  {
+    "source": "kotaro",
+    "target": "funakoshiyasutake",
+    "type": "influence",
+    "note": "光太郎が訳した『ロダンの言葉』を読み、彫刻を志した"
+  },
+  {
+    "source": "satochuryo",
+    "target": "funakoshiyasutake",
+    "type": "exchange",
+    "note": "美術学校以来の親友で、戦後の具象彫刻をともに担った"
+  },
+  {
+    "source": "shunsuke",
+    "target": "funakoshiyasutake",
+    "type": "exchange",
+    "note": "盛岡の中学の同級生で、生涯の友となった"
+  },
+  {
+    "source": "funakoshiyasutake",
+    "target": "funakoshi",
+    "type": "influence",
+    "note": "父として、彫刻家の姿を間近に見せた"
+  },
+  {
+    "source": "yanagihara",
+    "target": "funakoshiyasutake",
+    "type": "exchange",
+    "note": "1939年に新制作派協会の彫刻部をともに創立した"
+  },
+  {
+    "source": "yanagihara",
+    "target": "satochuryo",
+    "type": "exchange",
+    "note": "新制作派協会の彫刻部をともに創立した"
+  },
+  {
+    "source": "asakura",
+    "target": "yanagihara",
+    "type": "teacher",
+    "note": "東京美術学校の時代に師事した"
+  },
+  {
+    "source": "hashimotoheihachi",
+    "target": "horiuchi",
+    "type": "influence",
+    "note": "その造形と、東西の彫刻の違いをめぐる考えに関心を寄せた"
+  },
+  {
+    "source": "arp",
+    "target": "horiuchi",
+    "type": "influence",
+    "note": "画集の解説を著すなど、深く研究した"
+  },
+  {
+    "source": "umehara",
+    "target": "iidayoshikuni",
+    "type": "teacher",
+    "note": "東京藝術大学で油彩を学んだ"
+  },
+  {
+    "source": "moore",
+    "target": "iidayoshikuni",
+    "type": "influence",
+    "note": "留学中に抽象彫刻に触れ、絵画から転じるきっかけになった"
+  },
+  {
+    "source": "isozaki",
+    "target": "miyawakiaiko",
+    "type": "exchange",
+    "note": "夫婦で、磯崎の建築にも《うつろひ》が置かれた"
+  },
+  {
+    "source": "saito",
+    "target": "miyawakiaiko",
+    "type": "teacher",
+    "note": "若い頃に指導を受けた"
+  },
+  {
+    "source": "manray",
+    "target": "miyawakiaiko",
+    "type": "exchange",
+    "note": "パリで親交を結び、肖像写真のモデルになった"
+  },
+  {
+    "source": "miyake",
+    "target": "shingu",
+    "type": "exchange",
+    "note": "パリ・コレクションの舞台装置を手がけた"
+  },
+  {
+    "source": "okamoto",
+    "target": "itotakamichi",
+    "type": "exchange",
+    "note": "岡本が指揮した大阪万博のテーマ館の展示に参加した"
+  },
+  {
+    "source": "fukuhara",
+    "target": "nojima",
+    "type": "exchange",
+    "note": "1939年に国画会の写真部をともにつくった"
+  },
+  {
+    "source": "fukuhara",
+    "target": "yasuinakaji",
+    "type": "influence",
+    "note": "安井が好きな写真家として名を挙げていた"
+  },
+  {
+    "source": "kishida",
+    "target": "nojima",
+    "type": "exchange",
+    "note": "画廊や自宅で作品を紹介し、後援した"
+  },
+  {
+    "source": "umehara",
+    "target": "nojima",
+    "type": "exchange",
+    "note": "自宅で展覧会を開くなど、長く支援した"
+  },
+  {
+    "source": "nojima",
+    "target": "nakayamaiwata",
+    "type": "exchange",
+    "note": "1932年に写真誌『光画』をともに創刊した"
+  },
+  {
+    "source": "nojima",
+    "target": "kimura",
+    "type": "exchange",
+    "note": "1932年に写真誌『光画』をともに創刊した"
+  },
+  {
+    "source": "nakayamaiwata",
+    "target": "kimura",
+    "type": "exchange",
+    "note": "『光画』の同人として新興写真を広めた"
+  },
+  {
+    "source": "manray",
+    "target": "nakayamaiwata",
+    "type": "exchange",
+    "note": "パリ時代に交流し、前衛写真の刺激を受けた"
+  },
+  {
+    "source": "yasuinakaji",
+    "target": "moriyama",
+    "type": "influence",
+    "note": "敬愛し、写真集『仲治への旅』を捧げた"
+  },
+  {
+    "source": "yasuinakaji",
+    "target": "domon",
+    "type": "influence",
+    "note": "土門が早くから高く評価した"
+  },
+  {
+    "source": "domon",
+    "target": "hamaya",
+    "type": "exchange",
+    "note": "1938年に青年報道写真研究会をともに結成した"
+  },
+  {
+    "source": "kimura",
+    "target": "hamaya",
+    "type": "exchange",
+    "note": "戦時中、東方社でともに対外宣伝誌の写真に携わった"
+  },
+  {
+    "source": "ishimoto",
+    "target": "tange",
+    "type": "exchange",
+    "note": "1960年の写真集『桂』で写真と論考を分担した"
+  },
+  {
+    "source": "gropius",
+    "target": "ishimoto",
+    "type": "exchange",
+    "note": "写真集『桂』に論考を寄せた"
+  },
+  {
+    "source": "ishimoto",
+    "target": "isozaki",
+    "type": "exchange",
+    "note": "撮り直した桂離宮の写真集で協働した"
+  },
+  {
+    "source": "narahara",
+    "target": "hosoe",
+    "type": "exchange",
+    "note": "1959年に写真家集団VIVOをともに結成した"
+  },
+  {
+    "source": "narahara",
+    "target": "tomatsu",
+    "type": "exchange",
+    "note": "VIVOをともに結成した"
+  },
+  {
+    "source": "narahara",
+    "target": "kawadakikuji",
+    "type": "exchange",
+    "note": "VIVOをともに結成した"
+  },
+  {
+    "source": "masuo",
+    "target": "narahara",
+    "type": "exchange",
+    "note": "若い頃、池田らのグループ「実在者」と交わった"
+  },
+  {
+    "source": "arbus",
+    "target": "narahara",
+    "type": "teacher",
+    "note": "ニューヨーク滞在中に写真教室を受講した"
+  },
+  {
+    "source": "kawadakikuji",
+    "target": "hosoe",
+    "type": "exchange",
+    "note": "1959年に写真家集団VIVOをともに結成した"
+  },
+  {
+    "source": "kawadakikuji",
+    "target": "tomatsu",
+    "type": "exchange",
+    "note": "VIVOをともに結成した"
+  },
+  {
+    "source": "fukase",
+    "target": "araki",
+    "type": "exchange",
+    "note": "1974年に始まったWORKSHOP写真学校でともに教えた"
+  },
+  {
+    "source": "fukase",
+    "target": "moriyama",
+    "type": "exchange",
+    "note": "WORKSHOP写真学校でともに教えた"
+  },
+  {
+    "source": "fukase",
+    "target": "tomatsu",
+    "type": "exchange",
+    "note": "東松の呼びかけたWORKSHOP写真学校に加わった"
+  },
+  {
+    "source": "nakahira",
+    "target": "moriyama",
+    "type": "exchange",
+    "note": "『プロヴォーク』の同人で、互いに競い合った"
+  },
+  {
+    "source": "tomatsu",
+    "target": "nakahira",
+    "type": "influence",
+    "note": "編集者時代に出会い、写真の道に入るきっかけになった"
+  },
+  {
+    "source": "atget",
+    "target": "nakahira",
+    "type": "influence",
+    "note": "事物をそのまま写す姿勢を高く評価し、評論で論じた"
+  },
+  {
+    "source": "nakahira",
+    "target": "homma",
+    "type": "influence",
+    "note": "ホンマが中平を追った映画『きわめてよいふうけい』を撮った"
+  },
+  {
+    "source": "araki",
+    "target": "nagashima",
+    "type": "exchange",
+    "note": "公募展の審査で荒木に見いだされた"
+  },
+  {
+    "source": "matsuzawa",
+    "target": "kusama",
+    "type": "influence",
+    "note": "草間が若い頃にたびたび訪ね、師と仰いだ"
+  },
+  {
+    "source": "matsuzawa",
+    "target": "kawara",
+    "type": "exchange",
+    "note": "1970年の「人間と物質」展にともに参加した"
+  },
+  {
+    "source": "matsuzawa",
+    "target": "takamatsu",
+    "type": "exchange",
+    "note": "1970年の「人間と物質」展にともに参加した"
+  },
+  {
+    "source": "foujita",
+    "target": "kikuhata",
+    "type": "influence",
+    "note": "戦争画を論じた『フジタよ眠れ』を著した"
+  },
+  {
+    "source": "nakanishi",
+    "target": "takamatsu",
+    "type": "exchange",
+    "note": "1963年にハイレッド・センターを結成した"
+  },
+  {
+    "source": "nakanishi",
+    "target": "akasegawa",
+    "type": "exchange",
+    "note": "1963年にハイレッド・センターを結成した"
+  },
+  {
+    "source": "leeufan",
+    "target": "enokura",
+    "type": "exchange",
+    "note": "もの派の時期にともに発表し、議論を交わした"
+  },
+  {
+    "source": "enokura",
+    "target": "suga",
+    "type": "exchange",
+    "note": "もの派の時期にともに発表した"
+  },
+  {
+    "source": "sekine",
+    "target": "koshimizu",
+    "type": "exchange",
+    "note": "関根の《位相―大地》の制作を手伝った"
+  },
+  {
+    "source": "leeufan",
+    "target": "koshimizu",
+    "type": "exchange",
+    "note": "もの派の中心として議論をともにした"
+  },
+  {
+    "source": "koshimizu",
+    "target": "suga",
+    "type": "exchange",
+    "note": "もの派の中心としてともに活動した"
+  },
+  {
+    "source": "paik",
+    "target": "kubotashigeko",
+    "type": "exchange",
+    "note": "夫婦で、ビデオ・アートの開拓をともにした"
+  },
+  {
+    "source": "duchamp",
+    "target": "kubotashigeko",
+    "type": "influence",
+    "note": "代表作を映像彫刻に置き換えた「デュシャンピアナ」を制作した"
+  },
+  {
+    "source": "ono",
+    "target": "kubotashigeko",
+    "type": "exchange",
+    "note": "ニューヨークのフルクサスでともに活動した"
+  },
+  {
+    "source": "cage",
+    "target": "kubotashigeko",
+    "type": "exchange",
+    "note": "デュシャンとのチェスの公演を写真に収めた"
+  },
+  {
+    "source": "rauschenberg",
+    "target": "nakaya",
+    "type": "exchange",
+    "note": "芸術と技術を結ぶ団体E.A.T.の活動でつながった"
+  },
+  {
+    "source": "yamaguchi",
+    "target": "nakaya",
+    "type": "exchange",
+    "note": "1972年に「ビデオひろば」をともに結成した"
+  },
+  {
+    "source": "nakaharakodai",
+    "target": "murakami",
+    "type": "influence",
+    "note": "フィギュアを使った作品が大きな刺激になったとされる"
+  },
+  {
+    "source": "okamoto",
+    "target": "yanobe",
+    "type": "influence",
+    "note": "幼い頃に見た万博跡地と《太陽の塔》が制作の原点になった"
   }
 ]
