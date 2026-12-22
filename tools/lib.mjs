@@ -42,6 +42,8 @@ export function checkData({ categories, movements, artists, relations }) {
       for (const x of a[k] ?? []) if (!set.has(x)) err(`${n}: ${label}がありません: ${x}`);
     }
     if (!a.works?.length || a.works.some((w) => !w)) err(`${n}: works が空です`);
+    if (a.images !== undefined && !Array.isArray(a.images)) err(`${n}: images は配列で書いてください`);
+    for (const i of Array.isArray(a.images) ? a.images : []) if (!i.title || !/^Q\d+$/.test(i.wikidata ?? '')) err(`${n}: images には title と wikidata（Qで始まる番号）が必要です: ${i.title ?? ''}`);
     if (!Array.isArray(a.links)) err(`${n}: links を配列で書いてください`);
     for (const l of a.links ?? []) {
       if (!l.label || !/^https?:\/\//.test(l.url ?? '') || !URL.canParse(l.url)) err(`${n}: リンクが不正です: ${l.url}`);
@@ -138,19 +140,32 @@ export async function lookup(name, data) {
     relations.push({ source: dir === 'in' ? other : slug, target: dir === 'in' ? slug : other, type, note: '' });
   }
   const end = died.year ?? 9999;
+  // 画像の候補。著作権の保護期間が続いている可能性が高い人は、建築を除いて探さない
+  const old = end <= 1967;
+  const candidates = old || disciplines.includes('architecture') ? await findImages(id, old).catch(() => null) : [];
   return {
     artist: {
       id: slug, name: shown, nameEn, region: jp ? 'jp' : 'intl', country: jp && countries.length < 2 ? '日本' : countries.join('／'),
       born: born.year ?? null, died: died.year ?? null, ...(born.note && { bornNote: born.note }), ...(died.note && { diedNote: died.note }),
-      disciplines, movements: [], summary: '', works: [], links,
+      disciplines, movements: [], summary: '', works: [], images: [], links,
       _hints: {
         冒頭文: (page.extract ?? '').replace(/\s+/g, ' '), 職業: jobs, Wikidataの潮流: labels('P135'),
+        画像の候補: candidates ?? '取得できませんでした。Wikidataで作品の番号を探してください',
         生没年の諸説: [born.all, died.all],
         時期の合う潮流: data.movements.filter((m) => (m.region === 'both' || (m.region === 'jp') === jp) && m.start < end && m.end > (born.year ?? 0) + 15).map((m) => `${m.id}（${m.name}）`),
       },
     },
     relations,
   };
+}
+
+// 作者（P170）か建築家（P84）として登録され、画像のある作品を、記事の多い順に返す
+async function findImages(id, all) {
+  const by = all ? `{ ?w wdt:P170 wd:${id} } UNION { ?w wdt:P84 wd:${id} }` : `?w wdt:P84 wd:${id}`;
+  const query = `SELECT ?w (SAMPLE(?l) AS ?label) (MAX(?s) AS ?n) WHERE { ${by} ?w wdt:P18 ?img; wikibase:sitelinks ?s; rdfs:label ?l. FILTER(LANG(?l) IN ("ja","en")) } GROUP BY ?w ORDER BY DESC(?n) LIMIT 8`;
+  const res = await fetch(`https://query.wikidata.org/sparql?${new URLSearchParams({ format: 'json', query })}`, { headers: { 'Api-User-Agent': 'art-viewer-add-artist/1.0' } });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return (await res.json()).results.bindings.map((b) => `${b.w.value.split('/').pop()}（${b.label.value}）`);
 }
 
 export function searchLinks({ name, nameEn, jp, disciplines = [] }) {

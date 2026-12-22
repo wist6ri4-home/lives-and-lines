@@ -43,7 +43,7 @@ if (flag === '--check' || flag === '--apply') {
   for (const name of names) {
     if ([...data.artists, ...draft.artists].some((a) => a.name === name)) { console.log(`× ${name}: 登録済み、または下書きにあります`); continue; }
     if (flag) {
-      draft.artists.push({ id: '', name, nameEn: '', region: '', country: '', born: null, died: null, disciplines: [], movements: [], summary: '', works: [], links: [] });
+      draft.artists.push({ id: '', name, nameEn: '', region: '', country: '', born: null, died: null, disciplines: [], movements: [], summary: '', works: [], images: [], links: [] });
       console.log(`○ ${name}: 空の下書きをつくりました`); continue;
     }
     try {

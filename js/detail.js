@@ -1,4 +1,5 @@
 import { esc, lifeText, lifeShort } from './data.js';
+import { showImages } from './images.js';
 
 export function createDetail(db, { select, openMovement, go }) {
   const el = document.querySelector('#detail');
@@ -44,9 +45,10 @@ export function createDetail(db, { select, openMovement, go }) {
         <p class="sum">${esc(a.summary)}</p>
         <div class="go">${view !== 'graph' ? '<button type="button" data-go="graph">つながりを図で見る</button>' : ''}${view !== 'timeline' ? '<button type="button" data-go="timeline">年表で見る</button>' : ''}</div>
         <h3>潮流</h3><p class="mvs">${a.movements.map((m) => db.movementById.get(m)).filter(Boolean).map((m) => `<button type="button" class="link" data-movement="${esc(m.id)}">${esc(m.name)}</button>`).join('')}</p>
-        <h3>代表作</h3><ul class="list">${a.works.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>
+        <h3>代表作</h3><ul class="list">${a.works.map((w) => `<li>${esc(w)}</li>`).join('')}</ul><div class="works"></div>
         <h3>参考サイト</h3><p class="refs">${refs.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join('')}</p>
         ${relations(a)}`;
+      showImages(el.querySelector('.works'), a);
       if (changed) { el.scrollTop = 0; el.querySelector('h2').focus({ preventScroll: true }); }
     },
   };
