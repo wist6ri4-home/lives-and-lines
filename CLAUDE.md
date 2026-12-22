@@ -20,5 +20,6 @@
 ## 守ること
 
 - `data/*.json` を手で書き換えたら、必ず `node tools/validate-data.mjs` を通す。
+- `index.html`、`css/`、`js/`、`data/` を変えたら、最後に `node tools/version.mjs` を実行し、`version.json` も一緒にコミットする（`--apply` では自動で更新される）。
 - 既存の `id` は変えない。関係とURLが参照している。
 - 存命の人の私生活や健康に関わることは、作品の理解に欠かせず、本人が公にしている場合を除いて書かない。

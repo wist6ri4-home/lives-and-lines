@@ -169,3 +169,5 @@ button.glabel:hover{text-decoration:underline;text-underline-offset:3px}
   .detail h2{font-size:23px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.update{position:fixed;z-index:50;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:14px;margin:0;padding:10px 10px 10px 18px;background:#16324f;color:#fff;white-space:nowrap;box-shadow:0 2px 10px rgb(0 0 0/.3)}
+.update button{padding:6px 14px;border:0;background:#fff;color:#16324f;font:inherit;font-weight:700;cursor:pointer}

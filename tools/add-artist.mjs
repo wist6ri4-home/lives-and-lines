@@ -5,6 +5,7 @@
 //   node tools/add-artist.mjs --apply                  下書きを data/ に取り込む
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { readData, writeData, checkData, lookup } from './lib.mjs';
+import { updateVersion } from './version.mjs';
 
 const DRAFT = new URL('./draft.json', import.meta.url);
 const EMPTY = { movements: [], artists: [], relations: [] };
@@ -37,6 +38,7 @@ if (flag === '--check' || flag === '--apply') {
   if (flag === '--check') { console.log('問題はありません。--apply で取り込めます。'); process.exit(0); }
   for (const k of ['movements', 'artists', 'relations']) if (draft[k].length) writeData(k, next[k]);
   saveDraft(EMPTY);
+  updateVersion();
   console.log(`芸術家${artists.length}人、潮流${movements.length}件、関係${relations.length}件を取り込みました（合計${next.artists.length}人）。`);
 } else if (names.length && (!flag || flag === '--blank')) {
   let failed = false;

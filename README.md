@@ -18,6 +18,16 @@ python -m http.server 8000
 
 `.nojekyll` は GitHub Pages にファイルをそのまま配信させるための空ファイルです。
 
+### 更新を閲覧中のブラウザに届ける
+
+`version.json` に、サイトのバージョンと各ファイルの照合値を記録しています。ブラウザは開いたときにこれを確かめ、前回と違えば古いファイルを取り直して自動で読み込み直します。開いたままのタブに戻ったときは（前回の確認から5分以上たっていれば）、「新しい内容があります」と知らせます。
+
+ファイルを変更したら、公開する前に次を実行してください。忘れると更新が検知されません。`add-artist.mjs --apply` で取り込んだときは自動で更新されます。
+
+```
+node tools/version.mjs
+```
+
 ## 構成
 
 | 場所 | 内容 |
@@ -31,10 +41,13 @@ python -m http.server 8000
 | `js/graph.js` | つながりの図 |
 | `js/detail.js` | 詳細欄 |
 | `js/images.js` | 作品画像の読み込み |
+| `js/update.js` | サイトの更新の検知と再取得 |
 | `js/app.js` | 画面の切り替え、絞り込み、検索 |
 | `tools/add-artist.mjs` | 芸術家の追加 |
 | `tools/draft.json` | 追加前の下書き |
 | `tools/validate-data.mjs` | データの整合性チェック |
+| `tools/version.mjs` | `version.json` の更新 |
+| `version.json` | バージョン情報（自動生成） |
 | `CLAUDE.md` | Claude に追加を頼んだときの作業手順 |
 
 ## 芸術家を追加する
@@ -116,7 +129,7 @@ Wikipediaに記事がない人や、ネットワークにつながらないと�
 
 ### 直す、消す
 
-`data/` のJSONを直接編集し、`node tools/validate-data.mjs` で確認します。人を消すときは、`relations.json` でその `id` を使っている項目も消してください（残っていれば確認で表示されます）。
+`data/` のJSONを直接編集し、`node tools/version.mjs` でバージョンを更新してから、`node tools/validate-data.mjs` で確認します。人を消すときは、`relations.json` でその `id` を使っている項目も消してください（残っていれば確認で表示されます）。
 
 ## データの書き方
 
