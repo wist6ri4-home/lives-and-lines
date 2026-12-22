@@ -48,7 +48,7 @@ export function createDetail(db, { select, openMovement, go }) {
         <h3>代表作</h3><ul class="list">${a.works.map((w) => `<li>${esc(w)}</li>`).join('')}</ul><div class="works"></div>
         <h3>参考サイト</h3><p class="refs">${refs.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join('')}</p>
         ${relations(a)}`;
-      showImages(el.querySelector('.works'), a);
+      showImages(el.querySelector('.works'), a, el.querySelector('.list'));
       if (changed) { el.scrollTop = 0; el.querySelector('h2').focus({ preventScroll: true }); }
     },
   };

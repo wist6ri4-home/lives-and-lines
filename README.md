@@ -86,7 +86,7 @@ Node.js 20 以降が必要です。
    | `movements` | 潮流の `id`。`_hints` の「時期の合う潮流」から選びます。先頭が年表で置かれる段になります |
    | `disciplines` | 自動で入った内容を確認します。先頭が色になります |
    | `summary` | 40〜80字ほどの概略。Wikipediaの文章は写さず、自分の言葉で書きます |
-   | `works` | 代表作を1〜3点 |
+   | `works` | 代表作を3〜6点（少なければ1点でも可） |
    | `images` | 画像を出す作品。`_hints` の「画像の候補」から選び、題名とWikidataの番号を書きます。なければ `[]` のままにします |
    | `relations` の `note` | 関係の説明。不要な候補は項目ごと消します。登録済みの人との関係を自分で足してもかまいません |
 
@@ -155,7 +155,7 @@ Wikipediaに記事がない人や、ネットワークにつながらないと�
 
 - `died` は存命なら `null` にします。
 - `bornNote` と `diedNote` は任意です。`"circa"` は「頃」、`"estimated"` は不詳で、年は年表に置くための仮の値になります。
-- `images` は任意です。`wikidata` は作品のWikidata番号で、その項目に登録された画像が表示されます。
+- `images` は任意です。`wikidata` は作品のWikidata番号で、その項目に登録された画像が表示されます。Wikidataに作品がない場合や画像が合わない場合は、代わりに `file` にCommonsのファイル名を書きます（例: `{ "title": "黒船屋", "file": "Kurofuneya.JPG" }`）。先頭の1点が大きく表示されます。`works` にある同じ題名は、画像が出ると一覧から省かれます。
 - `short` は任意で、図に出す短い名前です。
 - ジャンルの `id` は `data/categories.json`、潮流の `id` は `data/movements.json` にあります。
 

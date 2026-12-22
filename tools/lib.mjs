@@ -43,7 +43,7 @@ export function checkData({ categories, movements, artists, relations }) {
     }
     if (!a.works?.length || a.works.some((w) => !w)) err(`${n}: works が空です`);
     if (a.images !== undefined && !Array.isArray(a.images)) err(`${n}: images は配列で書いてください`);
-    for (const i of Array.isArray(a.images) ? a.images : []) if (!i.title || !/^Q\d+$/.test(i.wikidata ?? '')) err(`${n}: images には title と wikidata（Qで始まる番号）が必要です: ${i.title ?? ''}`);
+    for (const i of Array.isArray(a.images) ? a.images : []) if (!i.title || (i.file ? i.wikidata || /^(File|ファイル):|_|\|/.test(i.file) : !/^Q\d+$/.test(i.wikidata ?? ''))) err(`${n}: images には title と、wikidata（Qで始まる番号）か file（Commonsのファイル名。「File:」は付けず、空白は「_」にしない）のどちらかが必要です: ${i.title ?? ''}`);
     if (!Array.isArray(a.links)) err(`${n}: links を配列で書いてください`);
     for (const l of a.links ?? []) {
       if (!l.label || !/^https?:\/\//.test(l.url ?? '') || !URL.canParse(l.url)) err(`${n}: リンクが不正です: ${l.url}`);
