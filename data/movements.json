@@ -1,0 +1,918 @@
+[
+  {
+    "id": "gothic",
+    "name": "ゴシック",
+    "nameEn": "Gothic",
+    "start": 1140,
+    "end": 1500,
+    "region": "intl",
+    "summary": "フランスの大聖堂建築に始まり全欧へ広がった様式。末期のイタリアでは、ジョットが人物に重さと感情を与え、ルネサンスへの扉を開いた。",
+    "from": []
+  },
+  {
+    "id": "kei",
+    "name": "鎌倉彫刻（慶派）",
+    "nameEn": "Kei school",
+    "start": 1180,
+    "end": 1300,
+    "region": "jp",
+    "summary": "東大寺・興福寺の復興を担った仏師集団。玉眼や力強い肉体表現で、写実的で動きのある仏像をつくった。",
+    "from": []
+  },
+  {
+    "id": "renaissance",
+    "name": "ルネサンス",
+    "nameEn": "Renaissance",
+    "start": 1400,
+    "end": 1530,
+    "region": "intl",
+    "summary": "古代ギリシア・ローマを手本に、遠近法と解剖学で人間と空間を合理的に描こうとした。フィレンツェ、ローマ、ヴェネツィアが中心。",
+    "from": [
+      "gothic"
+    ]
+  },
+  {
+    "id": "suiboku",
+    "name": "室町水墨画",
+    "nameEn": "Muromachi ink painting",
+    "start": 1400,
+    "end": 1580,
+    "region": "jp",
+    "summary": "禅宗とともに伝わった中国の水墨画を消化し、余白と筆勢で自然を描く日本独自の表現へ育てた。",
+    "from": []
+  },
+  {
+    "id": "northern",
+    "name": "北方ルネサンス",
+    "nameEn": "Northern Renaissance",
+    "start": 1420,
+    "end": 1580,
+    "region": "intl",
+    "summary": "ネーデルラントとドイツで展開。油彩の細密描写と版画を武器に、日常の事物や風景、寓意を描いた。",
+    "from": [
+      "gothic"
+    ]
+  },
+  {
+    "id": "kano",
+    "name": "狩野派",
+    "nameEn": "Kano school",
+    "start": 1480,
+    "end": 1868,
+    "region": "jp",
+    "summary": "室町幕府から江戸幕府まで約400年にわたり権力者の御用を務めた絵師集団。漢画の骨格とやまと絵の色彩を合わせた。",
+    "from": [
+      "suiboku"
+    ]
+  },
+  {
+    "id": "mannerism",
+    "name": "マニエリスム",
+    "nameEn": "Mannerism",
+    "start": 1520,
+    "end": 1600,
+    "region": "intl",
+    "summary": "盛期ルネサンスの調和を離れ、引き伸ばした人体や不安定な構図、不自然な色彩で洗練と緊張を追求した。",
+    "from": [
+      "renaissance"
+    ]
+  },
+  {
+    "id": "momoyama",
+    "name": "桃山美術",
+    "nameEn": "Momoyama art",
+    "start": 1573,
+    "end": 1615,
+    "region": "jp",
+    "summary": "天下人の城を飾る金碧障壁画と、侘茶の簡素な器が同時に栄えた。豪壮と静寂が並び立つ短い時代。",
+    "from": [
+      "kano",
+      "suiboku"
+    ]
+  },
+  {
+    "id": "rinpa",
+    "name": "琳派",
+    "nameEn": "Rinpa",
+    "start": 1600,
+    "end": 1840,
+    "region": "jp",
+    "summary": "大胆な余白、金銀地、反復する図様を特徴とする装飾的な様式。師弟ではなく、百年ごとの私淑によって受け継がれた。",
+    "from": [
+      "momoyama"
+    ]
+  },
+  {
+    "id": "baroque",
+    "name": "バロック",
+    "nameEn": "Baroque",
+    "start": 1600,
+    "end": 1750,
+    "region": "intl",
+    "summary": "強い明暗、劇的な動き、感情への訴えかけで見る者を巻き込む。カトリック圏の宗教画から、オランダの市民のための絵画まで幅広い。",
+    "from": [
+      "mannerism",
+      "renaissance"
+    ]
+  },
+  {
+    "id": "baroquemusic",
+    "name": "バロック音楽",
+    "nameEn": "Baroque music",
+    "start": 1600,
+    "end": 1750,
+    "region": "intl",
+    "summary": "オペラの誕生に始まり、通奏低音と対位法、協奏の対比を発展させた時代の音楽。",
+    "from": []
+  },
+  {
+    "id": "edomusic",
+    "name": "近世邦楽",
+    "nameEn": "Edo-period Japanese music",
+    "start": 1600,
+    "end": 1868,
+    "region": "jp",
+    "summary": "三味線の普及と箏曲の刷新を軸に、劇場、遊里、盲人音楽家の組織の中で多様な種目が育った。",
+    "from": []
+  },
+  {
+    "id": "ukiyoe",
+    "name": "浮世絵",
+    "nameEn": "Ukiyo-e",
+    "start": 1670,
+    "end": 1900,
+    "region": "jp",
+    "summary": "江戸の遊里、芝居、名所を描いた庶民の絵。多色摺木版の「錦絵」で大量に流通し、のちに西洋のジャポニスムを引き起こした。",
+    "from": []
+  },
+  {
+    "id": "rococo",
+    "name": "ロココ",
+    "nameEn": "Rococo",
+    "start": 1715,
+    "end": 1780,
+    "region": "intl",
+    "summary": "宮廷とサロンを舞台に、軽やかな筆致と淡い色彩で恋愛や社交を描いた、優雅な様式。",
+    "from": [
+      "baroque"
+    ]
+  },
+  {
+    "id": "bunjin",
+    "name": "南画・文人画",
+    "nameEn": "Nanga",
+    "start": 1720,
+    "end": 1850,
+    "region": "jp",
+    "summary": "中国の文人の画を理想とし、技巧よりも詩情と人柄を重んじた。俳諧や書とも深く結びつく。",
+    "from": []
+  },
+  {
+    "id": "kiso",
+    "name": "京都画壇と奇想",
+    "nameEn": "Kyoto eccentrics and Shijo school",
+    "start": 1750,
+    "end": 1800,
+    "region": "jp",
+    "summary": "18世紀の京都で、応挙の写生と、若冲・蕭白・芦雪らの大胆な個性が同時に花開いた。",
+    "from": [
+      "kano"
+    ]
+  },
+  {
+    "id": "classical",
+    "name": "古典派音楽",
+    "nameEn": "Classical music",
+    "start": 1750,
+    "end": 1820,
+    "region": "intl",
+    "summary": "明快な旋律と均整のとれた形式を重んじ、交響曲、弦楽四重奏、ソナタの形を確立した。中心はウィーン。",
+    "from": [
+      "baroquemusic"
+    ]
+  },
+  {
+    "id": "neoclassic",
+    "name": "新古典主義",
+    "nameEn": "Neoclassicism",
+    "start": 1760,
+    "end": 1840,
+    "region": "intl",
+    "summary": "ポンペイ発掘などを機に古代への関心が再燃。ロココへの反動として、明確な輪郭と道徳的主題を重んじた。",
+    "from": [
+      "rococo"
+    ]
+  },
+  {
+    "id": "romantic",
+    "name": "ロマン主義",
+    "nameEn": "Romanticism",
+    "start": 1790,
+    "end": 1850,
+    "region": "intl",
+    "summary": "理性よりも感情、想像力、自然の崇高さを重視した。異国、歴史、嵐、狂気が主題となる。",
+    "from": [
+      "neoclassic"
+    ]
+  },
+  {
+    "id": "romanticmusic",
+    "name": "ロマン派音楽",
+    "nameEn": "Romantic music",
+    "start": 1810,
+    "end": 1910,
+    "region": "intl",
+    "summary": "個人の感情や文学的な主題を音楽に託した。小品から巨大な楽劇、民族色豊かな作品まで多様に展開した。",
+    "from": [
+      "classical"
+    ]
+  },
+  {
+    "id": "realism",
+    "name": "写実主義",
+    "nameEn": "Realism",
+    "start": 1840,
+    "end": 1880,
+    "region": "intl",
+    "summary": "理想化を退け、農民や労働者など同時代の現実をありのままに描いた。戸外の風景を描くバルビゾン派とも重なる。",
+    "from": [
+      "romantic"
+    ]
+  },
+  {
+    "id": "prb",
+    "name": "ラファエル前派",
+    "nameEn": "Pre-Raphaelites",
+    "start": 1848,
+    "end": 1900,
+    "region": "intl",
+    "summary": "ラファエロ以降の型を拒んだ英国の若い画家たちの運動。細密な自然描写と文学的主題はアーツ・アンド・クラフツにもつながる。",
+    "from": [
+      "romantic"
+    ]
+  },
+  {
+    "id": "impressionism",
+    "name": "印象派",
+    "nameEn": "Impressionism",
+    "start": 1870,
+    "end": 1890,
+    "region": "intl",
+    "summary": "移ろう光と大気を、混ぜない絵具の短い筆触でとらえた。官展の外で自ら展覧会を開いた点でも近代美術の出発点となった。",
+    "from": [
+      "realism"
+    ]
+  },
+  {
+    "id": "yoga",
+    "name": "明治洋画",
+    "nameEn": "Meiji Western-style painting",
+    "start": 1876,
+    "end": 1920,
+    "region": "jp",
+    "summary": "油彩と西洋の写実を学び、日本の風景と人物に応用した。外光表現を伝えた黒田清輝らが美術教育の土台を築いた。",
+    "from": [
+      "realism",
+      "impressionism"
+    ]
+  },
+  {
+    "id": "symbolism",
+    "name": "象徴主義・世紀末美術",
+    "nameEn": "Symbolism",
+    "start": 1880,
+    "end": 1915,
+    "region": "intl",
+    "summary": "目に見える現実ではなく、夢、死、エロス、不安など内面を象徴的に描いた。ウィーン分離派など各地の世紀末美術を含む。",
+    "from": [
+      "romantic",
+      "prb"
+    ]
+  },
+  {
+    "id": "nihonga",
+    "name": "日本画",
+    "nameEn": "Nihonga",
+    "start": 1885,
+    "end": 1970,
+    "region": "jp",
+    "summary": "西洋画に対して、伝統的な画材と技法に基づく絵画を「日本画」として再編した。空気表現や写生を取り込みながら近代化した。",
+    "from": [
+      "kano",
+      "kiso"
+    ]
+  },
+  {
+    "id": "postimp",
+    "name": "ポスト印象派",
+    "nameEn": "Post-Impressionism",
+    "start": 1886,
+    "end": 1905,
+    "region": "intl",
+    "summary": "印象派から出発しながら、構造、感情、象徴、科学的点描へと別々の道を開いた画家たち。20世紀美術の直接の源となる。",
+    "from": [
+      "impressionism"
+    ]
+  },
+  {
+    "id": "artnouveau",
+    "name": "アール・ヌーヴォー",
+    "nameEn": "Art Nouveau",
+    "start": 1890,
+    "end": 1910,
+    "region": "intl",
+    "summary": "植物のような曲線を、ポスター、建築、ガラス、家具にまで行きわたらせた総合芸術の運動。",
+    "from": [
+      "prb",
+      "symbolism"
+    ]
+  },
+  {
+    "id": "impmusic",
+    "name": "印象主義音楽",
+    "nameEn": "Impressionist music",
+    "start": 1890,
+    "end": 1925,
+    "region": "intl",
+    "summary": "機能和声から離れ、響きの色彩や全音音階で気配や情景を描いた、フランス中心の音楽。",
+    "from": [
+      "romanticmusic"
+    ]
+  },
+  {
+    "id": "jpmodernmusic",
+    "name": "近代日本の音楽",
+    "nameEn": "Modern Japanese music",
+    "start": 1900,
+    "end": 1945,
+    "region": "jp",
+    "summary": "西洋音楽の語法を学んだ作曲家が日本語の歌曲や管弦楽を生み、邦楽の側からも新しい表現が現れた。",
+    "from": [
+      "romanticmusic"
+    ]
+  },
+  {
+    "id": "jpsculpture",
+    "name": "近代日本彫刻",
+    "nameEn": "Modern Japanese sculpture",
+    "start": 1890,
+    "end": 1945,
+    "region": "jp",
+    "summary": "木彫の伝統に写生を持ち込んだ光雲と、ロダンに触発された若い彫刻家たちが、近代の彫刻をつくった。",
+    "from": []
+  },
+  {
+    "id": "hanga",
+    "name": "創作版画・新版画",
+    "nameEn": "Sosaku-hanga and Shin-hanga",
+    "start": 1904,
+    "end": 1960,
+    "region": "jp",
+    "summary": "作家が自ら彫り摺る「創作版画」と、絵師・彫師・摺師の分業を復興した「新版画」。浮世絵後の木版の二つの道。",
+    "from": [
+      "ukiyoe"
+    ]
+  },
+  {
+    "id": "fauvism",
+    "name": "フォーヴィスム",
+    "nameEn": "Fauvism",
+    "start": 1905,
+    "end": 1908,
+    "region": "intl",
+    "summary": "固有色から解放された強烈な色彩を、感情と画面構成のために用いた。短命ながら20世紀絵画の幕を開けた。",
+    "from": [
+      "postimp"
+    ]
+  },
+  {
+    "id": "expressionism",
+    "name": "表現主義",
+    "nameEn": "Expressionism",
+    "start": 1905,
+    "end": 1933,
+    "region": "intl",
+    "summary": "激しい色と歪んだ形で内面の不安や精神性を表した。ドイツの「ブリュッケ」「青騎士」とウィーンの画家たちが中心。",
+    "from": [
+      "postimp",
+      "symbolism"
+    ]
+  },
+  {
+    "id": "cubism",
+    "name": "キュビスム",
+    "nameEn": "Cubism",
+    "start": 1907,
+    "end": 1920,
+    "region": "intl",
+    "summary": "対象を複数の視点から分解し、平面上に組み直した。ルネサンス以来の遠近法を根底から問い直した。",
+    "from": [
+      "postimp"
+    ]
+  },
+  {
+    "id": "modernmusic",
+    "name": "20世紀前半の音楽",
+    "nameEn": "Early modern music",
+    "start": 1908,
+    "end": 1950,
+    "region": "intl",
+    "summary": "調性の崩壊、複雑なリズム、民謡の再発見、新古典主義など、19世紀の語法からの脱出が一斉に試みられた。",
+    "from": [
+      "romanticmusic",
+      "impmusic"
+    ]
+  },
+  {
+    "id": "futurism",
+    "name": "未来派",
+    "nameEn": "Futurism",
+    "start": 1909,
+    "end": 1916,
+    "region": "intl",
+    "summary": "機械、速度、都市の活力を賛美したイタリアの前衛運動。運動そのものを画面や彫刻に刻もうとした。",
+    "from": [
+      "cubism"
+    ]
+  },
+  {
+    "id": "paris",
+    "name": "エコール・ド・パリ",
+    "nameEn": "École de Paris",
+    "start": 1910,
+    "end": 1940,
+    "region": "intl",
+    "summary": "モンパルナスなどに集まった異邦人の画家たち。特定の様式ではなく、哀愁や故郷の記憶を帯びた個性の集まり。",
+    "from": [
+      "postimp",
+      "cubism"
+    ]
+  },
+  {
+    "id": "taishoshowa",
+    "name": "大正・昭和前期の洋画",
+    "nameEn": "Taisho and early Showa Western-style painting",
+    "start": 1910,
+    "end": 1945,
+    "region": "jp",
+    "summary": "白樺派による西洋美術の紹介やパリ留学を背景に、個性を前面に出した油彩が次々と現れた。",
+    "from": [
+      "yoga",
+      "postimp",
+      "fauvism"
+    ]
+  },
+  {
+    "id": "abstract",
+    "name": "抽象絵画・抽象彫刻",
+    "nameEn": "Abstract art",
+    "start": 1910,
+    "end": 1945,
+    "region": "intl",
+    "summary": "具体物の再現をやめ、色、線、形そのものに意味を担わせた。シュプレマティスムやデ・ステイルを含む。",
+    "from": [
+      "cubism",
+      "expressionism"
+    ]
+  },
+  {
+    "id": "jazz",
+    "name": "ジャズ",
+    "nameEn": "Jazz",
+    "start": 1915,
+    "end": 1975,
+    "region": "intl",
+    "summary": "ニューオーリンズで生まれた即興の音楽。スウィング、ビバップ、モード、フリーへと数十年で姿を変えた。",
+    "from": []
+  },
+  {
+    "id": "dada",
+    "name": "ダダ",
+    "nameEn": "Dada",
+    "start": 1916,
+    "end": 1924,
+    "region": "intl",
+    "summary": "第一次大戦下のチューリヒで生まれた反芸術運動。偶然、既製品、ナンセンスによって芸術の定義そのものを揺さぶった。",
+    "from": [
+      "cubism",
+      "futurism"
+    ]
+  },
+  {
+    "id": "bauhaus",
+    "name": "バウハウスとモダニズム建築",
+    "nameEn": "Bauhaus and modernist architecture",
+    "start": 1919,
+    "end": 1960,
+    "region": "intl",
+    "summary": "美術、工芸、建築の統合を掲げた学校バウハウスと、機能と新素材に基づく近代建築の国際的な広がり。",
+    "from": [
+      "abstract"
+    ]
+  },
+  {
+    "id": "mexican",
+    "name": "メキシコ近代美術",
+    "nameEn": "Mexican modernism",
+    "start": 1920,
+    "end": 1950,
+    "region": "intl",
+    "summary": "革命後の国家的な壁画運動と、先住民文化や個人の痛みを見つめた絵画。",
+    "from": []
+  },
+  {
+    "id": "modernphoto",
+    "name": "近代写真",
+    "nameEn": "Modern photography",
+    "start": 1905,
+    "end": 1960,
+    "region": "intl",
+    "summary": "絵画の模倣を離れ、鮮明さ、瞬間、社会の記録という写真固有の力を探った。",
+    "from": []
+  },
+  {
+    "id": "surrealism",
+    "name": "シュルレアリスム",
+    "nameEn": "Surrealism",
+    "start": 1924,
+    "end": 1950,
+    "region": "intl",
+    "summary": "夢と無意識を源泉に、自動筆記や意外なものの出会いによって理性の外の現実を表した。",
+    "from": [
+      "dada",
+      "symbolism"
+    ]
+  },
+  {
+    "id": "mingei",
+    "name": "民藝運動",
+    "nameEn": "Mingei movement",
+    "start": 1926,
+    "end": 1960,
+    "region": "jp",
+    "summary": "無名の職人がつくる日用の器に美を見いだした。柳宗悦を中心に、作陶家や版画家が集まった。",
+    "from": []
+  },
+  {
+    "id": "abex",
+    "name": "抽象表現主義",
+    "nameEn": "Abstract Expressionism",
+    "start": 1943,
+    "end": 1965,
+    "region": "intl",
+    "summary": "巨大な画面と身振り、あるいは広い色面によって、描く行為と精神性を前面に出した。美術の中心をニューヨークへ移した。",
+    "from": [
+      "surrealism",
+      "abstract"
+    ]
+  },
+  {
+    "id": "postwarfig",
+    "name": "戦後ヨーロッパの美術",
+    "nameEn": "Postwar European art",
+    "start": 1945,
+    "end": 1980,
+    "region": "intl",
+    "summary": "戦争の傷を経て、孤独な人体、物質、虚空を見つめた画家と彫刻家たち。",
+    "from": [
+      "surrealism",
+      "expressionism"
+    ]
+  },
+  {
+    "id": "avantmusic",
+    "name": "戦後前衛・実験音楽",
+    "nameEn": "Postwar avant-garde and experimental music",
+    "start": 1945,
+    "end": 1980,
+    "region": "intl",
+    "summary": "全面的な音列、電子音、偶然性、沈黙。音楽とは何かを問い直した戦後の試み。",
+    "from": [
+      "modernmusic"
+    ]
+  },
+  {
+    "id": "jpcontmusic",
+    "name": "戦後日本の現代音楽",
+    "nameEn": "Postwar Japanese contemporary music",
+    "start": 1950,
+    "end": 2020,
+    "region": "jp",
+    "summary": "西洋の前衛と日本の伝統楽器や時間感覚の間で、独自の響きが探られた。",
+    "from": [
+      "jpmodernmusic",
+      "modernmusic"
+    ]
+  },
+  {
+    "id": "postwarjp",
+    "name": "戦後日本の前衛",
+    "nameEn": "Postwar Japanese avant-garde",
+    "start": 1950,
+    "end": 1975,
+    "region": "jp",
+    "summary": "岡本太郎の「対極主義」から「反芸術」、ハイレッド・センターまで、日常と制度に揺さぶりをかけた。",
+    "from": [
+      "surrealism",
+      "dada"
+    ]
+  },
+  {
+    "id": "gutai",
+    "name": "具体美術協会",
+    "nameEn": "Gutai",
+    "start": 1954,
+    "end": 1972,
+    "region": "jp",
+    "summary": "「人の真似をするな」を掲げ、足で描く、紙を破る、電球をまとうなど行為と物質を結びつけた関西の集団。",
+    "from": []
+  },
+  {
+    "id": "jparch",
+    "name": "戦後日本の建築とデザイン",
+    "nameEn": "Postwar Japanese architecture and design",
+    "start": 1950,
+    "end": 2020,
+    "region": "jp",
+    "summary": "丹下健三の国家的建築とメタボリズムから、素材と光を突きつめる個人の作風まで。グラフィックデザインも独自の発展をみせた。",
+    "from": [
+      "bauhaus"
+    ]
+  },
+  {
+    "id": "pop",
+    "name": "ポップ・アート",
+    "nameEn": "Pop Art",
+    "start": 1955,
+    "end": 1970,
+    "region": "intl",
+    "summary": "広告、漫画、商品など大衆文化の図像を美術に持ち込み、複製と消費の時代を映した。ネオ・ダダの作家を含む。",
+    "from": [
+      "dada",
+      "abex"
+    ]
+  },
+  {
+    "id": "popmusic",
+    "name": "ロック・ポップス",
+    "nameEn": "Rock and pop",
+    "start": 1955,
+    "end": 2020,
+    "region": "both",
+    "summary": "レコードと放送、電子楽器によって世界に広がった大衆音楽。他の芸術分野の前衛とも交わった。",
+    "from": [
+      "jazz"
+    ]
+  },
+  {
+    "id": "jpphoto",
+    "name": "戦後日本の写真",
+    "nameEn": "Postwar Japanese photography",
+    "start": 1950,
+    "end": 2010,
+    "region": "jp",
+    "summary": "報道的リアリズムから、「アレ・ブレ・ボケ」の荒れた画面、私的な記録、時間をめぐる思索まで。",
+    "from": [
+      "modernphoto"
+    ]
+  },
+  {
+    "id": "minimal",
+    "name": "ミニマル・アート",
+    "nameEn": "Minimal Art",
+    "start": 1960,
+    "end": 1975,
+    "region": "intl",
+    "summary": "要素を極限まで減らし、作品と空間と観客の身体との関係を問うた。",
+    "from": [
+      "abstract",
+      "abex"
+    ]
+  },
+  {
+    "id": "fluxus",
+    "name": "フルクサスとパフォーマンス",
+    "nameEn": "Fluxus and performance",
+    "start": 1960,
+    "end": 1980,
+    "region": "intl",
+    "summary": "指示書、行為、映像を通じて芸術と生活の境界を消そうとした国際的なネットワーク。身体を用いる表現へつながった。",
+    "from": [
+      "dada",
+      "avantmusic"
+    ]
+  },
+  {
+    "id": "minimalmusic",
+    "name": "ミニマル・ミュージック",
+    "nameEn": "Minimal music",
+    "start": 1964,
+    "end": 2020,
+    "region": "intl",
+    "summary": "短い音型の反復と、わずかなずれや変化で長い時間を編む音楽。映画や広告にも広く浸透した。",
+    "from": [
+      "avantmusic"
+    ]
+  },
+  {
+    "id": "conceptual",
+    "name": "コンセプチュアル・アートとランド・アート",
+    "nameEn": "Conceptual and Land Art",
+    "start": 1965,
+    "end": 1985,
+    "region": "intl",
+    "summary": "作品の物としての姿より考えや過程を重視した。美術館を離れ、大地や街そのものも素材になった。",
+    "from": [
+      "dada",
+      "minimal"
+    ]
+  },
+  {
+    "id": "monoha",
+    "name": "もの派",
+    "nameEn": "Mono-ha",
+    "start": 1968,
+    "end": 1975,
+    "region": "jp",
+    "summary": "石、鉄、木、土などをほとんど加工せずに提示し、物と物、物と場所との関係をあらわにした。",
+    "from": []
+  },
+  {
+    "id": "contemporary",
+    "name": "1980年代以降の現代美術",
+    "nameEn": "Contemporary art since the 1980s",
+    "start": 1980,
+    "end": 2025,
+    "region": "intl",
+    "summary": "絵画の復活、ストリート、映像、参加型作品など、単一の主流がない時代。アイデンティティや市場、環境が主題となる。",
+    "from": [
+      "pop",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "jpcontemporary",
+    "name": "日本の現代美術",
+    "nameEn": "Contemporary art in Japan",
+    "start": 1980,
+    "end": 2025,
+    "region": "jp",
+    "summary": "漫画やアニメ、消費文化、記憶、災害、デジタル技術などを素材に国際的に展開した。スーパーフラットもその一つ。",
+    "from": [
+      "postwarjp",
+      "pop"
+    ]
+  },
+  {
+    "id": "china",
+    "name": "中国の文人画と水墨",
+    "nameEn": "Chinese literati and ink painting",
+    "start": 1250,
+    "end": 1950,
+    "region": "intl",
+    "summary": "宋末の禅僧や元以後の文人が、写実よりも筆墨と精神性を重んじて描いた。日本の水墨画と南画の大きな源となった。",
+    "from": []
+  },
+  {
+    "id": "renmusic",
+    "name": "ルネサンス音楽",
+    "nameEn": "Renaissance music",
+    "start": 1420,
+    "end": 1610,
+    "region": "intl",
+    "summary": "複数の声部が対等に織りなす合唱音楽が栄えた。末期にはリュートと独唱による歌曲も広まった。",
+    "from": [
+      "gothic"
+    ]
+  },
+  {
+    "id": "tosa",
+    "name": "やまと絵と土佐派",
+    "nameEn": "Yamato-e and Tosa school",
+    "start": 1430,
+    "end": 1700,
+    "region": "jp",
+    "summary": "平安以来の王朝的な題材と優美な彩色を受け継いだ流派。宮廷の絵所預を務め、江戸時代には風俗画の新しい展開も生まれた。",
+    "from": []
+  },
+  {
+    "id": "edoceramics",
+    "name": "江戸前期の陶磁",
+    "nameEn": "Early Edo ceramics",
+    "start": 1640,
+    "end": 1700,
+    "region": "jp",
+    "summary": "京都では優美な色絵陶器が、有田では日本初の本格的な色絵磁器が生まれ、磁器はヨーロッパへも輸出された。",
+    "from": [
+      "momoyama"
+    ]
+  },
+  {
+    "id": "zenga",
+    "name": "禅画と民間の造仏",
+    "nameEn": "Zen painting and folk sculpture",
+    "start": 1650,
+    "end": 1840,
+    "region": "jp",
+    "summary": "禅僧が教えを伝えるために描いた破格の書画と、諸国を巡る僧が庶民のために彫った素朴な木彫仏。",
+    "from": [
+      "suiboku"
+    ]
+  },
+  {
+    "id": "ranga",
+    "name": "江戸の洋風画",
+    "nameEn": "Edo Western-style painting",
+    "start": 1770,
+    "end": 1820,
+    "region": "jp",
+    "summary": "蘭学の広まりとともに、遠近法、陰影、銅版画、油彩に似た画材を独学で試みた画家たちの表現。",
+    "from": []
+  },
+  {
+    "id": "photo19",
+    "name": "初期写真",
+    "nameEn": "Early photography",
+    "start": 1839,
+    "end": 1900,
+    "region": "intl",
+    "summary": "1839年の公表以後、写真は肖像、都市の記録、運動の分析へ急速に広がり、絵画の役割も変えていった。",
+    "from": []
+  },
+  {
+    "id": "amrealism",
+    "name": "アメリカの写実と風景",
+    "nameEn": "American realism",
+    "start": 1860,
+    "end": 1965,
+    "region": "intl",
+    "summary": "自然と人間の対峙、社交界の肖像、都市の孤独など、アメリカ固有の情景を具象で描いた画家たち。",
+    "from": [
+      "realism"
+    ]
+  },
+  {
+    "id": "constructivism",
+    "name": "ロシア構成主義",
+    "nameEn": "Constructivism",
+    "start": 1915,
+    "end": 1935,
+    "region": "intl",
+    "summary": "革命期のロシアで、素材と構造を重視し、芸術を生産やデザインに結びつけた運動。",
+    "from": [
+      "cubism",
+      "futurism",
+      "abstract"
+    ]
+  },
+  {
+    "id": "newobj",
+    "name": "新即物主義",
+    "nameEn": "New Objectivity",
+    "start": 1919,
+    "end": 1933,
+    "region": "intl",
+    "summary": "第一次大戦後のドイツで、表現主義の激情を離れ、社会の現実を冷徹に描き出した。",
+    "from": [
+      "expressionism",
+      "dada"
+    ]
+  },
+  {
+    "id": "jpcraft",
+    "name": "近代日本の工芸",
+    "nameEn": "Modern Japanese crafts",
+    "start": 1890,
+    "end": 1980,
+    "region": "jp",
+    "summary": "輸出工芸から個人の作家性へと重心が移り、器の用途を離れたオブジェ陶も生まれた。",
+    "from": [
+      "edoceramics"
+    ]
+  },
+  {
+    "id": "kinetic",
+    "name": "オプ・アートと動く芸術",
+    "nameEn": "Op and Kinetic Art",
+    "start": 1950,
+    "end": 1975,
+    "region": "intl",
+    "summary": "錯視による揺らぎや、実際に動く機械仕掛けによって、見る人の知覚そのものを作品にした。",
+    "from": [
+      "abstract",
+      "bauhaus"
+    ]
+  },
+  {
+    "id": "contarch",
+    "name": "現代建築",
+    "nameEn": "Contemporary architecture",
+    "start": 1970,
+    "end": 2025,
+    "region": "intl",
+    "summary": "モダニズムの単純さを問い直し、計算技術も用いて複雑な曲面や断片的な形を実現した建築。",
+    "from": [
+      "bauhaus"
+    ]
+  }
+]

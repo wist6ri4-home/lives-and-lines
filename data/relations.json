@@ -1,0 +1,6914 @@
+[
+  {
+    "source": "giotto",
+    "target": "masaccio",
+    "type": "influence",
+    "note": "量感のある人物表現を約百年後に受け継いだ"
+  },
+  {
+    "source": "giotto",
+    "target": "michelangelo",
+    "type": "influence",
+    "note": "若い頃にジョットの壁画を模写した素描が残る"
+  },
+  {
+    "source": "masaccio",
+    "target": "michelangelo",
+    "type": "influence",
+    "note": "ブランカッチ礼拝堂の壁画を模写して学んだ"
+  },
+  {
+    "source": "masaccio",
+    "target": "leonardo",
+    "type": "influence",
+    "note": "自然に学ぶ姿勢をレオナルド自身が手稿で称えた"
+  },
+  {
+    "source": "donatello",
+    "target": "masaccio",
+    "type": "influence",
+    "note": "人物の彫刻的な量感に影響がみられる"
+  },
+  {
+    "source": "donatello",
+    "target": "michelangelo",
+    "type": "influence",
+    "note": "ドナテッロの弟子ベルトルドを介して作風に触れた"
+  },
+  {
+    "source": "leonardo",
+    "target": "raphael",
+    "type": "influence",
+    "note": "フィレンツェ滞在中に肖像の構図や陰影を吸収した"
+  },
+  {
+    "source": "michelangelo",
+    "target": "raphael",
+    "type": "influence",
+    "note": "システィーナ礼拝堂天井画に接して人物表現が力強くなった"
+  },
+  {
+    "source": "leonardo",
+    "target": "michelangelo",
+    "type": "exchange",
+    "note": "フィレンツェ政庁の壁画で競い合った"
+  },
+  {
+    "source": "botticelli",
+    "target": "leonardo",
+    "type": "exchange",
+    "note": "フィレンツェで同時代に活動し、レオナルドの手稿にも名が挙がる"
+  },
+  {
+    "source": "botticelli",
+    "target": "rossetti",
+    "type": "influence",
+    "note": "19世紀の再評価期に作品を所蔵し、詩にも詠んだ"
+  },
+  {
+    "source": "raphael",
+    "target": "ingres",
+    "type": "influence",
+    "note": "理想の画家として生涯敬愛した"
+  },
+  {
+    "source": "raphael",
+    "target": "millais",
+    "type": "influence",
+    "note": "運動名は「ラファエロ以降」の規範への反発に由来する"
+  },
+  {
+    "source": "vaneyck",
+    "target": "millais",
+    "type": "influence",
+    "note": "初期ネーデルラント絵画の精密さをラファエル前派が手本とした"
+  },
+  {
+    "source": "durer",
+    "target": "raphael",
+    "type": "exchange",
+    "note": "作品を贈り合ったことが知られる"
+  },
+  {
+    "source": "durer",
+    "target": "kishida",
+    "type": "influence",
+    "note": "北方ルネサンスの細密描写に傾倒した"
+  },
+  {
+    "source": "bosch",
+    "target": "bruegel",
+    "type": "influence",
+    "note": "怪物や寓意の図像を受け継いだ"
+  },
+  {
+    "source": "bosch",
+    "target": "miro",
+    "type": "influence",
+    "note": "幻想的な小さな生き物の群れに影響が指摘される"
+  },
+  {
+    "source": "bosch",
+    "target": "dali",
+    "type": "influence",
+    "note": "幻想的な図像の先駆としてシュルレアリスムの側から注目された"
+  },
+  {
+    "source": "titian",
+    "target": "elgreco",
+    "type": "influence",
+    "note": "ヴェネツィアで色彩と筆致を学んだ"
+  },
+  {
+    "source": "titian",
+    "target": "rubens",
+    "type": "influence",
+    "note": "スペインとイタリアで多くの作品を模写した"
+  },
+  {
+    "source": "titian",
+    "target": "velazquez",
+    "type": "influence",
+    "note": "スペイン王室のコレクションを通じて学んだ"
+  },
+  {
+    "source": "michelangelo",
+    "target": "caravaggio",
+    "type": "influence",
+    "note": "アダムの手など身振りの引用がみられる"
+  },
+  {
+    "source": "michelangelo",
+    "target": "rodin",
+    "type": "influence",
+    "note": "1876年のイタリア旅行で衝撃を受けたと語った"
+  },
+  {
+    "source": "elgreco",
+    "target": "picasso",
+    "type": "influence",
+    "note": "引き伸ばされた人体が青の時代や《アビニヨンの娘たち》に影響した"
+  },
+  {
+    "source": "elgreco",
+    "target": "pollock",
+    "type": "influence",
+    "note": "修業期に模写素描を残した"
+  },
+  {
+    "source": "caravaggio",
+    "target": "artemisia",
+    "type": "influence",
+    "note": "父オラツィオを介し、明暗の劇的な表現を取り入れた"
+  },
+  {
+    "source": "caravaggio",
+    "target": "rubens",
+    "type": "influence",
+    "note": "ローマで作品を研究し、《キリストの埋葬》をもとに描いた"
+  },
+  {
+    "source": "caravaggio",
+    "target": "rembrandt",
+    "type": "influence",
+    "note": "オランダのカラヴァッジョ派を介して明暗法が伝わった"
+  },
+  {
+    "source": "caravaggio",
+    "target": "velazquez",
+    "type": "influence",
+    "note": "初期の写実と明暗に影響が指摘される"
+  },
+  {
+    "source": "caravaggio",
+    "target": "vermeer",
+    "type": "influence",
+    "note": "ユトレヒトのカラヴァッジョ派を介した影響が指摘される"
+  },
+  {
+    "source": "rubens",
+    "target": "velazquez",
+    "type": "exchange",
+    "note": "1628年のマドリード滞在中に親しく交わった"
+  },
+  {
+    "source": "rubens",
+    "target": "watteau",
+    "type": "influence",
+    "note": "パリのマリー・ド・メディシス連作に学んだ"
+  },
+  {
+    "source": "rubens",
+    "target": "delacroix",
+    "type": "influence",
+    "note": "色彩と躍動感の手本とした"
+  },
+  {
+    "source": "rubens",
+    "target": "renoir",
+    "type": "influence",
+    "note": "晩年の豊かな裸婦に影響がみられる"
+  },
+  {
+    "source": "velazquez",
+    "target": "goya",
+    "type": "influence",
+    "note": "版画に写して研究した"
+  },
+  {
+    "source": "velazquez",
+    "target": "manet",
+    "type": "influence",
+    "note": "1865年のスペイン旅行で「画家の中の画家」と称えた"
+  },
+  {
+    "source": "velazquez",
+    "target": "picasso",
+    "type": "influence",
+    "note": "1957年に《ラス・メニーナス》の連作を描いた"
+  },
+  {
+    "source": "velazquez",
+    "target": "bacon",
+    "type": "influence",
+    "note": "教皇像をもとに数多くの連作を描いた"
+  },
+  {
+    "source": "velazquez",
+    "target": "dali",
+    "type": "influence",
+    "note": "敬愛を公言し、作品に繰り返し引用した"
+  },
+  {
+    "source": "rembrandt",
+    "target": "goya",
+    "type": "influence",
+    "note": "所蔵していた銅版画に学んだ"
+  },
+  {
+    "source": "rembrandt",
+    "target": "vangogh",
+    "type": "influence",
+    "note": "手紙の中でたびたび深い感動を語った"
+  },
+  {
+    "source": "vermeer",
+    "target": "dali",
+    "type": "influence",
+    "note": "《レースを編む女》を模写し、分析した"
+  },
+  {
+    "source": "vivaldi",
+    "target": "bach",
+    "type": "influence",
+    "note": "協奏曲を鍵盤用に編曲して様式を吸収した"
+  },
+  {
+    "source": "bach",
+    "target": "handel",
+    "type": "exchange",
+    "note": "同年生まれ。バッハは面会を望んだが、実現しなかった"
+  },
+  {
+    "source": "bach",
+    "target": "mozart",
+    "type": "influence",
+    "note": "ウィーンで作品に触れ、対位法を深めた"
+  },
+  {
+    "source": "bach",
+    "target": "beethoven",
+    "type": "influence",
+    "note": "少年期から《平均律》を学んだ"
+  },
+  {
+    "source": "bach",
+    "target": "chopin",
+    "type": "influence",
+    "note": "《平均律》を愛奏し、《24の前奏曲》の構想につながった"
+  },
+  {
+    "source": "bach",
+    "target": "schumann",
+    "type": "influence",
+    "note": "対位法を熱心に研究した"
+  },
+  {
+    "source": "bach",
+    "target": "brahms",
+    "type": "influence",
+    "note": "生涯にわたる研究対象で、全集の刊行も支えた"
+  },
+  {
+    "source": "bach",
+    "target": "shostakovich",
+    "type": "influence",
+    "note": "1950年の記念行事を機に《24の前奏曲とフーガ》を書いた"
+  },
+  {
+    "source": "bach",
+    "target": "sakamoto",
+    "type": "influence",
+    "note": "幼少期から特別な作曲家と語っていた"
+  },
+  {
+    "source": "handel",
+    "target": "beethoven",
+    "type": "influence",
+    "note": "過去最高の作曲家と評した"
+  },
+  {
+    "source": "handel",
+    "target": "haydn",
+    "type": "influence",
+    "note": "ロンドンで聴いたオラトリオが《天地創造》のきっかけになった"
+  },
+  {
+    "source": "haydn",
+    "target": "mozart",
+    "type": "exchange",
+    "note": "親しい友人で、モーツァルトは六つの弦楽四重奏曲を献呈した"
+  },
+  {
+    "source": "haydn",
+    "target": "beethoven",
+    "type": "teacher",
+    "note": "1792年からウィーンで作曲を教えた"
+  },
+  {
+    "source": "mozart",
+    "target": "beethoven",
+    "type": "influence",
+    "note": "初期の作風の手本となった"
+  },
+  {
+    "source": "mozart",
+    "target": "tchaikovsky",
+    "type": "influence",
+    "note": "敬愛し、組曲《モーツァルティアーナ》を書いた"
+  },
+  {
+    "source": "mozart",
+    "target": "chopin",
+    "type": "influence",
+    "note": "敬愛する作曲家の一人で、歌劇の旋律による変奏曲も書いた"
+  },
+  {
+    "source": "beethoven",
+    "target": "schubert",
+    "type": "influence",
+    "note": "同じウィーンで仰ぎ見た存在だった"
+  },
+  {
+    "source": "beethoven",
+    "target": "berlioz",
+    "type": "influence",
+    "note": "交響曲の衝撃が《幻想交響曲》につながった"
+  },
+  {
+    "source": "beethoven",
+    "target": "wagner",
+    "type": "influence",
+    "note": "第九に楽劇への道を見いだした"
+  },
+  {
+    "source": "beethoven",
+    "target": "brahms",
+    "type": "influence",
+    "note": "交響曲第1番の完成に約20年をかけさせた重圧でもあった"
+  },
+  {
+    "source": "beethoven",
+    "target": "klimt",
+    "type": "influence",
+    "note": "1902年の分離派展に《ベートーヴェン・フリーズ》を制作した"
+  },
+  {
+    "source": "beethoven",
+    "target": "liszt",
+    "type": "influence",
+    "note": "交響曲全曲をピアノ用に編曲した"
+  },
+  {
+    "source": "schubert",
+    "target": "schumann",
+    "type": "influence",
+    "note": "没後に交響曲第8番「グレイト」の楽譜を見いだした"
+  },
+  {
+    "source": "schubert",
+    "target": "liszt",
+    "type": "influence",
+    "note": "多数の歌曲をピアノ用に編曲した"
+  },
+  {
+    "source": "berlioz",
+    "target": "liszt",
+    "type": "exchange",
+    "note": "《幻想交響曲》の初演に接して以来の友人"
+  },
+  {
+    "source": "chopin",
+    "target": "liszt",
+    "type": "exchange",
+    "note": "パリの音楽界で交友した"
+  },
+  {
+    "source": "chopin",
+    "target": "schumann",
+    "type": "exchange",
+    "note": "シューマンは批評でその才能を紹介した"
+  },
+  {
+    "source": "chopin",
+    "target": "delacroix",
+    "type": "exchange",
+    "note": "親友で、肖像も描かれた"
+  },
+  {
+    "source": "chopin",
+    "target": "debussy",
+    "type": "influence",
+    "note": "ピアノ書法の源の一つで、《練習曲集》を捧げた"
+  },
+  {
+    "source": "schumann",
+    "target": "claraschumann",
+    "type": "exchange",
+    "note": "1840年に結婚。創作と演奏で支え合った"
+  },
+  {
+    "source": "schumann",
+    "target": "brahms",
+    "type": "exchange",
+    "note": "1853年に評論「新しい道」で世に紹介した"
+  },
+  {
+    "source": "claraschumann",
+    "target": "brahms",
+    "type": "exchange",
+    "note": "生涯にわたる親交を結んだ"
+  },
+  {
+    "source": "liszt",
+    "target": "wagner",
+    "type": "exchange",
+    "note": "《ローエングリン》を初演して支援し、のちに義父となった"
+  },
+  {
+    "source": "liszt",
+    "target": "ravel",
+    "type": "influence",
+    "note": "超絶技巧のピアノ書法を発展させた"
+  },
+  {
+    "source": "wagner",
+    "target": "mahler",
+    "type": "influence",
+    "note": "指揮者としても作品を重要なレパートリーとした"
+  },
+  {
+    "source": "wagner",
+    "target": "debussy",
+    "type": "influence",
+    "note": "若い頃に心酔し、のちに距離を置いて独自の語法へ向かった"
+  },
+  {
+    "source": "wagner",
+    "target": "schoenberg",
+    "type": "influence",
+    "note": "半音階的和声を徹底し、無調へ進んだ"
+  },
+  {
+    "source": "wagner",
+    "target": "renoir",
+    "type": "exchange",
+    "note": "1882年にパレルモで肖像を描いた"
+  },
+  {
+    "source": "wagner",
+    "target": "kandinsky",
+    "type": "influence",
+    "note": "《ローエングリン》に色彩を見た体験を回想している"
+  },
+  {
+    "source": "brahms",
+    "target": "schoenberg",
+    "type": "influence",
+    "note": "論文「進歩主義者ブラームス」で評価した"
+  },
+  {
+    "source": "mussorgsky",
+    "target": "debussy",
+    "type": "influence",
+    "note": "言葉と和声の自由さに感銘を受けた"
+  },
+  {
+    "source": "mussorgsky",
+    "target": "ravel",
+    "type": "influence",
+    "note": "1922年に《展覧会の絵》を管弦楽に編曲した"
+  },
+  {
+    "source": "mahler",
+    "target": "schoenberg",
+    "type": "exchange",
+    "note": "若い世代の理解者として支援した"
+  },
+  {
+    "source": "mahler",
+    "target": "shostakovich",
+    "type": "influence",
+    "note": "交響曲の構想と皮肉な語り口に影響した"
+  },
+  {
+    "source": "mahler",
+    "target": "klimt",
+    "type": "exchange",
+    "note": "同じ世紀末ウィーンで交わった"
+  },
+  {
+    "source": "debussy",
+    "target": "satie",
+    "type": "exchange",
+    "note": "長年の友人で、《ジムノペディ》を管弦楽に編曲した"
+  },
+  {
+    "source": "debussy",
+    "target": "ravel",
+    "type": "influence",
+    "note": "和声と響きの探求に刺激を与えた"
+  },
+  {
+    "source": "debussy",
+    "target": "stravinsky",
+    "type": "exchange",
+    "note": "交友し、作品を献呈し合った"
+  },
+  {
+    "source": "debussy",
+    "target": "bartok",
+    "type": "influence",
+    "note": "1907年ごろから研究し、和声に取り入れた"
+  },
+  {
+    "source": "debussy",
+    "target": "messiaen",
+    "type": "influence",
+    "note": "少年期に《ペレアスとメリザンド》の楽譜を贈られ、決定的な影響を受けた"
+  },
+  {
+    "source": "debussy",
+    "target": "takemitsu",
+    "type": "influence",
+    "note": "最も重要な師と語った"
+  },
+  {
+    "source": "debussy",
+    "target": "claudel",
+    "type": "exchange",
+    "note": "1890年前後に親交があり、《ワルツ》を手元に置いた"
+  },
+  {
+    "source": "satie",
+    "target": "ravel",
+    "type": "exchange",
+    "note": "ラヴェルは早くから才能を認め、演奏会で紹介した"
+  },
+  {
+    "source": "satie",
+    "target": "picasso",
+    "type": "exchange",
+    "note": "1917年のバレエ《パラード》で協働した"
+  },
+  {
+    "source": "satie",
+    "target": "cage",
+    "type": "influence",
+    "note": "《ヴェクサシオン》の全曲演奏を企画した"
+  },
+  {
+    "source": "satie",
+    "target": "eno",
+    "type": "influence",
+    "note": "「家具の音楽」がアンビエントの先駆となった"
+  },
+  {
+    "source": "satie",
+    "target": "manray",
+    "type": "exchange",
+    "note": "《贈り物》の制作の場に居合わせた友人"
+  },
+  {
+    "source": "stravinsky",
+    "target": "picasso",
+    "type": "exchange",
+    "note": "バレエ《プルチネルラ》で協働した"
+  },
+  {
+    "source": "stravinsky",
+    "target": "takemitsu",
+    "type": "exchange",
+    "note": "1959年に《弦楽のためのレクイエム》を称賛した"
+  },
+  {
+    "source": "schoenberg",
+    "target": "kandinsky",
+    "type": "exchange",
+    "note": "書簡を交わし、《青騎士》年刊誌にも参加した"
+  },
+  {
+    "source": "schoenberg",
+    "target": "cage",
+    "type": "teacher",
+    "note": "カリフォルニアで対位法などを学んだ"
+  },
+  {
+    "source": "schoenberg",
+    "target": "boulez",
+    "type": "influence",
+    "note": "十二音技法を出発点とし、批判的に乗り越えようとした"
+  },
+  {
+    "source": "schoenberg",
+    "target": "gershwin",
+    "type": "exchange",
+    "note": "ハリウッドでテニスを楽しむ友人だった"
+  },
+  {
+    "source": "ravel",
+    "target": "gershwin",
+    "type": "exchange",
+    "note": "1928年にニューヨークで会い、ジャズを聴いた。その語法は後年の協奏曲にも反映した"
+  },
+  {
+    "source": "bartok",
+    "target": "messiaen",
+    "type": "influence",
+    "note": "リズムと旋法の探求の先行例となった"
+  },
+  {
+    "source": "messiaen",
+    "target": "boulez",
+    "type": "teacher",
+    "note": "パリ音楽院の教室で学んだ"
+  },
+  {
+    "source": "messiaen",
+    "target": "stockhausen",
+    "type": "teacher",
+    "note": "1952年からパリで講義を受けた"
+  },
+  {
+    "source": "messiaen",
+    "target": "xenakis",
+    "type": "teacher",
+    "note": "数学と建築の経験を作曲に生かすよう助言した"
+  },
+  {
+    "source": "messiaen",
+    "target": "takemitsu",
+    "type": "influence",
+    "note": "旋法と色彩的な和声に深い影響を受けた"
+  },
+  {
+    "source": "messiaen",
+    "target": "mayuzumi",
+    "type": "influence",
+    "note": "パリ留学期以降の作風に影響が指摘される"
+  },
+  {
+    "source": "boulez",
+    "target": "stockhausen",
+    "type": "exchange",
+    "note": "戦後の前衛音楽を並走して牽引した"
+  },
+  {
+    "source": "boulez",
+    "target": "cage",
+    "type": "exchange",
+    "note": "1949年から往復書簡を交わした"
+  },
+  {
+    "source": "cage",
+    "target": "rauschenberg",
+    "type": "exchange",
+    "note": "《ホワイト・ペインティング》が《4分33秒》を後押しした"
+  },
+  {
+    "source": "cage",
+    "target": "johns",
+    "type": "exchange",
+    "note": "ラウシェンバーグ、カニングハムとともに親交を結んだ"
+  },
+  {
+    "source": "cage",
+    "target": "paik",
+    "type": "influence",
+    "note": "1958年にダルムシュタットで出会い、転機となった"
+  },
+  {
+    "source": "cage",
+    "target": "ichiyanagi",
+    "type": "teacher",
+    "note": "ニューヨークで学び、1962年の来日公演にも協力した"
+  },
+  {
+    "source": "cage",
+    "target": "ono",
+    "type": "exchange",
+    "note": "ニューヨークの前衛の場で交わり、1962年に日本で共演した"
+  },
+  {
+    "source": "cage",
+    "target": "takemitsu",
+    "type": "influence",
+    "note": "東洋の思想と日本の伝統音楽を見直すきっかけになった"
+  },
+  {
+    "source": "cage",
+    "target": "eno",
+    "type": "influence",
+    "note": "著書『サイレンス』の思想に影響を受けた"
+  },
+  {
+    "source": "cage",
+    "target": "stockhausen",
+    "type": "exchange",
+    "note": "1950年代に交流し、偶然性をめぐって刺激し合った"
+  },
+  {
+    "source": "duchamp",
+    "target": "cage",
+    "type": "exchange",
+    "note": "長年の友人で、チェスも習った"
+  },
+  {
+    "source": "duchamp",
+    "target": "rauschenberg",
+    "type": "influence",
+    "note": "日常品を取り込む発想の先駆となった"
+  },
+  {
+    "source": "duchamp",
+    "target": "johns",
+    "type": "influence",
+    "note": "既成の記号やオブジェへの関心を深めさせた"
+  },
+  {
+    "source": "duchamp",
+    "target": "warhol",
+    "type": "influence",
+    "note": "レディメイドの考え方がポップ・アートの土台になった"
+  },
+  {
+    "source": "duchamp",
+    "target": "manray",
+    "type": "exchange",
+    "note": "1915年からの親友で、共同制作も行った"
+  },
+  {
+    "source": "duchamp",
+    "target": "brancusi",
+    "type": "exchange",
+    "note": "友人で、米国での展示と販売を支えた"
+  },
+  {
+    "source": "duchamp",
+    "target": "akasegawa",
+    "type": "influence",
+    "note": "既製品と制度への問いが読売アンデパンダン展の世代に響いた"
+  },
+  {
+    "source": "duchamp",
+    "target": "ernst",
+    "type": "exchange",
+    "note": "ダダとシュルレアリスムの場で交わった"
+  },
+  {
+    "source": "stockhausen",
+    "target": "paik",
+    "type": "exchange",
+    "note": "ケルンの電子音楽の環境で交流した"
+  },
+  {
+    "source": "stockhausen",
+    "target": "miles",
+    "type": "influence",
+    "note": "1970年代初めに作品を聴き、編集や構成に取り入れた"
+  },
+  {
+    "source": "stockhausen",
+    "target": "ichiyanagi",
+    "type": "exchange",
+    "note": "戦後前衛音楽の国際的な場で交流した"
+  },
+  {
+    "source": "corbusier",
+    "target": "xenakis",
+    "type": "exchange",
+    "note": "事務所でフィリップス館などを協働した"
+  },
+  {
+    "source": "corbusier",
+    "target": "tange",
+    "type": "influence",
+    "note": "学生時代に作品に触れ、建築を志した"
+  },
+  {
+    "source": "corbusier",
+    "target": "ando",
+    "type": "influence",
+    "note": "作品集を写して独学し、パリの事務所を訪ねようとした"
+  },
+  {
+    "source": "wright",
+    "target": "gropius",
+    "type": "influence",
+    "note": "1910年刊の作品集が欧州の建築家に刺激を与えた"
+  },
+  {
+    "source": "hiroshige",
+    "target": "wright",
+    "type": "influence",
+    "note": "熱心に収集し、浮世絵論も著した"
+  },
+  {
+    "source": "hokusai",
+    "target": "wright",
+    "type": "influence",
+    "note": "浮世絵の単純化を建築の抽象化に結びつけた"
+  },
+  {
+    "source": "tange",
+    "target": "isozaki",
+    "type": "teacher",
+    "note": "東京大学の研究室で学んだ"
+  },
+  {
+    "source": "tange",
+    "target": "kurokawa",
+    "type": "teacher",
+    "note": "東京大学の研究室で学んだ"
+  },
+  {
+    "source": "tange",
+    "target": "okamoto",
+    "type": "exchange",
+    "note": "旧東京都庁舎の壁画や大阪万博で協働した"
+  },
+  {
+    "source": "tange",
+    "target": "noguchi",
+    "type": "exchange",
+    "note": "平和大橋の欄干など広島での協働で知られる"
+  },
+  {
+    "source": "kamekura",
+    "target": "tange",
+    "type": "exchange",
+    "note": "1964年東京オリンピックの視覚と建築を担った"
+  },
+  {
+    "source": "kurokawa",
+    "target": "isozaki",
+    "type": "exchange",
+    "note": "同じ研究室出身の同世代として論じ合った"
+  },
+  {
+    "source": "sesshu",
+    "target": "tohaku",
+    "type": "influence",
+    "note": "「雪舟五代」を名乗り、画系の継承を主張した"
+  },
+  {
+    "source": "sesshu",
+    "target": "tanyu",
+    "type": "influence",
+    "note": "作品を研究し、余白の美を取り入れた"
+  },
+  {
+    "source": "kanomotonobu",
+    "target": "kanoeitoku",
+    "type": "teacher",
+    "note": "祖父として幼い永徳を導いた"
+  },
+  {
+    "source": "kanoeitoku",
+    "target": "tanyu",
+    "type": "influence",
+    "note": "祖父の様式を継ぎ、江戸の時代に合わせて刷新した"
+  },
+  {
+    "source": "kanoeitoku",
+    "target": "tohaku",
+    "type": "exchange",
+    "note": "京都の画壇で競い合った"
+  },
+  {
+    "source": "rikyu",
+    "target": "chojiro",
+    "type": "exchange",
+    "note": "利休の好みに応えて茶碗を焼いた"
+  },
+  {
+    "source": "rikyu",
+    "target": "tohaku",
+    "type": "exchange",
+    "note": "大徳寺三門の天井画などで縁があり、肖像も描いたとされる"
+  },
+  {
+    "source": "rikyu",
+    "target": "koetsu",
+    "type": "influence",
+    "note": "利休の孫弟子にあたる世代として茶の湯と樂焼に関わった"
+  },
+  {
+    "source": "chojiro",
+    "target": "koetsu",
+    "type": "influence",
+    "note": "樂家と交わり、自ら茶碗を制作した"
+  },
+  {
+    "source": "koetsu",
+    "target": "sotatsu",
+    "type": "exchange",
+    "note": "宗達の下絵に光悦が書を重ねた"
+  },
+  {
+    "source": "sotatsu",
+    "target": "korin",
+    "type": "influence",
+    "note": "百年を隔てて私淑し、《風神雷神図》を模写した"
+  },
+  {
+    "source": "korin",
+    "target": "kenzan",
+    "type": "exchange",
+    "note": "兄弟。乾山の器に光琳が絵付けした"
+  },
+  {
+    "source": "korin",
+    "target": "hoitsu",
+    "type": "influence",
+    "note": "百回忌を営み、『光琳百図』を刊行した"
+  },
+  {
+    "source": "hoitsu",
+    "target": "kiitsu",
+    "type": "teacher",
+    "note": "内弟子として抱一に仕えた"
+  },
+  {
+    "source": "korin",
+    "target": "klimt",
+    "type": "influence",
+    "note": "金地と平面的な装飾に琳派との共通性と影響が指摘される"
+  },
+  {
+    "source": "sotatsu",
+    "target": "gyoshu",
+    "type": "influence",
+    "note": "《名樹散椿》などで琳派の構成を取り入れた"
+  },
+  {
+    "source": "sotatsu",
+    "target": "murakami",
+    "type": "influence",
+    "note": "《風神雷神図》など日本絵画の系譜を引用する"
+  },
+  {
+    "source": "moronobu",
+    "target": "harunobu",
+    "type": "influence",
+    "note": "江戸の版画文化の土台を築いた"
+  },
+  {
+    "source": "harunobu",
+    "target": "utamaro",
+    "type": "influence",
+    "note": "美人画の先行者として展開の前提となった"
+  },
+  {
+    "source": "utamaro",
+    "target": "goyo",
+    "type": "influence",
+    "note": "浮世絵を研究し、美人版画に生かした"
+  },
+  {
+    "source": "utamaro",
+    "target": "cassatt",
+    "type": "influence",
+    "note": "1890年の展覧会を見て多色銅版画の連作に取り組んだ"
+  },
+  {
+    "source": "utamaro",
+    "target": "lautrec",
+    "type": "influence",
+    "note": "大胆な輪郭線と遊興の世界の描写に学んだ"
+  },
+  {
+    "source": "sharaku",
+    "target": "lautrec",
+    "type": "influence",
+    "note": "役者の表情の誇張に通じ、浮世絵を収集していた"
+  },
+  {
+    "source": "hokusai",
+    "target": "hiroshige",
+    "type": "influence",
+    "note": "名所絵の先行者として風景版画の流行を生んだ"
+  },
+  {
+    "source": "hokusai",
+    "target": "kuniyoshi",
+    "type": "influence",
+    "note": "『北斎漫画』や武者絵に学んだとされる"
+  },
+  {
+    "source": "hokusai",
+    "target": "monet",
+    "type": "influence",
+    "note": "作品を収集し、連作や庭づくりにも日本美術への関心がみえる"
+  },
+  {
+    "source": "hokusai",
+    "target": "degas",
+    "type": "influence",
+    "note": "『北斎漫画』の姿態に通じる踊り子の描写が指摘される"
+  },
+  {
+    "source": "hokusai",
+    "target": "vangogh",
+    "type": "influence",
+    "note": "《神奈川沖浪裏》の波を手紙で称えた"
+  },
+  {
+    "source": "hokusai",
+    "target": "debussy",
+    "type": "influence",
+    "note": "交響詩《海》の初版表紙に波の図が用いられた"
+  },
+  {
+    "source": "hokusai",
+    "target": "galle",
+    "type": "influence",
+    "note": "『北斎漫画』の図柄を器の意匠に用いた"
+  },
+  {
+    "source": "hokusai",
+    "target": "claudel",
+    "type": "influence",
+    "note": "《波》に《神奈川沖浪裏》との関連が指摘される"
+  },
+  {
+    "source": "hiroshige",
+    "target": "vangogh",
+    "type": "influence",
+    "note": "《名所江戸百景》の二図を油彩で模写した"
+  },
+  {
+    "source": "hiroshige",
+    "target": "whistler",
+    "type": "influence",
+    "note": "橋の構図や色調を「ノクターン」に取り入れた"
+  },
+  {
+    "source": "hiroshige",
+    "target": "monet",
+    "type": "influence",
+    "note": "作品を収集し、日本風の太鼓橋を庭にかけた"
+  },
+  {
+    "source": "hiroshige",
+    "target": "hasui",
+    "type": "influence",
+    "note": "旅の風景版画の伝統を近代に受け継いだ"
+  },
+  {
+    "source": "kuniyoshi",
+    "target": "kyosai",
+    "type": "teacher",
+    "note": "幼い頃に入門した"
+  },
+  {
+    "source": "kuniyoshi",
+    "target": "yoshitoshi",
+    "type": "teacher",
+    "note": "12歳ごろに入門した"
+  },
+  {
+    "source": "taiga",
+    "target": "buson",
+    "type": "exchange",
+    "note": "《十便十宜図》を合作した"
+  },
+  {
+    "source": "taiga",
+    "target": "chikuden",
+    "type": "influence",
+    "note": "先人として敬い、画論でも論じた"
+  },
+  {
+    "source": "buson",
+    "target": "okyo",
+    "type": "exchange",
+    "note": "京都で親しく交わり、合作も残した"
+  },
+  {
+    "source": "okyo",
+    "target": "rosetsu",
+    "type": "teacher",
+    "note": "応挙門下の高弟だった"
+  },
+  {
+    "source": "okyo",
+    "target": "seiho",
+    "type": "influence",
+    "note": "円山・四条派の写生を受け継いだ"
+  },
+  {
+    "source": "okyo",
+    "target": "shohaku",
+    "type": "exchange",
+    "note": "「画が欲しいなら自分、絵図なら円山主水」と対抗心を示したと伝わる"
+  },
+  {
+    "source": "jakuchu",
+    "target": "murakami",
+    "type": "influence",
+    "note": "動物図や《五百羅漢図》の構想で奇想の系譜を参照した"
+  },
+  {
+    "source": "shohaku",
+    "target": "murakami",
+    "type": "influence",
+    "note": "《雲龍図》に応答する大作を描いた"
+  },
+  {
+    "source": "yatsuhashi",
+    "target": "miyagi",
+    "type": "influence",
+    "note": "箏曲の古典の上に新しい作風を築いた"
+  },
+  {
+    "source": "watteau",
+    "target": "fragonard",
+    "type": "influence",
+    "note": "雅宴画の伝統を受け継いだ"
+  },
+  {
+    "source": "watteau",
+    "target": "debussy",
+    "type": "influence",
+    "note": "《喜びの島》は《シテール島の巡礼》との関連で語られる"
+  },
+  {
+    "source": "fragonard",
+    "target": "morisot",
+    "type": "influence",
+    "note": "血縁があると伝えられ、軽やかな筆致が比較された"
+  },
+  {
+    "source": "fragonard",
+    "target": "renoir",
+    "type": "influence",
+    "note": "18世紀フランス絵画の親密な主題を受け継いだ"
+  },
+  {
+    "source": "david",
+    "target": "ingres",
+    "type": "teacher",
+    "note": "パリのアトリエで学んだ"
+  },
+  {
+    "source": "ingres",
+    "target": "degas",
+    "type": "influence",
+    "note": "1855年に会い、線を引くよう助言されたと伝わる"
+  },
+  {
+    "source": "ingres",
+    "target": "picasso",
+    "type": "influence",
+    "note": "新古典主義期の素描に影響がみられる"
+  },
+  {
+    "source": "ingres",
+    "target": "delacroix",
+    "type": "exchange",
+    "note": "線と色彩をめぐり対立する二大潮流とみなされた"
+  },
+  {
+    "source": "ingres",
+    "target": "manray",
+    "type": "influence",
+    "note": "《アングルのヴァイオリン》で裸婦像を引用した"
+  },
+  {
+    "source": "goya",
+    "target": "manet",
+    "type": "influence",
+    "note": "《マクシミリアンの処刑》が《1808年5月3日》を踏まえる"
+  },
+  {
+    "source": "goya",
+    "target": "redon",
+    "type": "influence",
+    "note": "版画集《ゴヤ頌》を捧げた"
+  },
+  {
+    "source": "goya",
+    "target": "delacroix",
+    "type": "influence",
+    "note": "版画集《ロス・カプリチョス》を研究し、模写した"
+  },
+  {
+    "source": "goya",
+    "target": "picasso",
+    "type": "influence",
+    "note": "戦争を告発する絵画の先例となった"
+  },
+  {
+    "source": "blake",
+    "target": "rossetti",
+    "type": "influence",
+    "note": "手稿を入手し、再評価に貢献した"
+  },
+  {
+    "source": "friedrich",
+    "target": "munch",
+    "type": "influence",
+    "note": "孤独な人物と風景の象徴性の先駆とされる"
+  },
+  {
+    "source": "friedrich",
+    "target": "rothko",
+    "type": "influence",
+    "note": "崇高な風景の系譜として比較される"
+  },
+  {
+    "source": "turner",
+    "target": "monet",
+    "type": "influence",
+    "note": "1870年からのロンドン滞在で作品に触れた"
+  },
+  {
+    "source": "turner",
+    "target": "constable",
+    "type": "exchange",
+    "note": "英国風景画の同時代の双璧として競った"
+  },
+  {
+    "source": "turner",
+    "target": "rothko",
+    "type": "influence",
+    "note": "光と色の絵画に関心を寄せ、テートへの寄贈にもつながった"
+  },
+  {
+    "source": "constable",
+    "target": "delacroix",
+    "type": "influence",
+    "note": "1824年のサロンで《干し草車》を見て刺激を受けた"
+  },
+  {
+    "source": "delacroix",
+    "target": "cezanne",
+    "type": "influence",
+    "note": "色彩を敬い、模写や礼賛の構想を残した"
+  },
+  {
+    "source": "delacroix",
+    "target": "vangogh",
+    "type": "influence",
+    "note": "補色の理論に学び、作品を模写した"
+  },
+  {
+    "source": "delacroix",
+    "target": "seurat",
+    "type": "influence",
+    "note": "色彩の用法を分析した"
+  },
+  {
+    "source": "delacroix",
+    "target": "matisse",
+    "type": "influence",
+    "note": "色彩とモロッコへの関心を受け継いだ"
+  },
+  {
+    "source": "delacroix",
+    "target": "picasso",
+    "type": "influence",
+    "note": "《アルジェの女たち》をもとに連作を描いた"
+  },
+  {
+    "source": "delacroix",
+    "target": "moreau",
+    "type": "influence",
+    "note": "若い頃に敬愛し、色彩に影響を受けた"
+  },
+  {
+    "source": "corot",
+    "target": "morisot",
+    "type": "teacher",
+    "note": "戸外で描くことを教えた"
+  },
+  {
+    "source": "corot",
+    "target": "pissarro",
+    "type": "teacher",
+    "note": "助言を受け、初期にはその弟子を名乗った"
+  },
+  {
+    "source": "corot",
+    "target": "monet",
+    "type": "influence",
+    "note": "戸外制作の先駆者として敬った"
+  },
+  {
+    "source": "millet",
+    "target": "vangogh",
+    "type": "influence",
+    "note": "《種まく人》など多数の作品を繰り返し描いた"
+  },
+  {
+    "source": "millet",
+    "target": "asaichu",
+    "type": "influence",
+    "note": "フォンタネージを通じてバルビゾン派の農村風景に親しんだ"
+  },
+  {
+    "source": "millet",
+    "target": "dali",
+    "type": "influence",
+    "note": "《晩鐘》を主題に絵と論考を残した"
+  },
+  {
+    "source": "millet",
+    "target": "seurat",
+    "type": "influence",
+    "note": "素描の明暗表現に学んだ"
+  },
+  {
+    "source": "courbet",
+    "target": "manet",
+    "type": "influence",
+    "note": "現代生活を描く姿勢の先行者となった"
+  },
+  {
+    "source": "courbet",
+    "target": "cezanne",
+    "type": "influence",
+    "note": "厚塗りの初期作品に影響がみられる"
+  },
+  {
+    "source": "courbet",
+    "target": "whistler",
+    "type": "exchange",
+    "note": "1865年にトルーヴィルでともに制作した"
+  },
+  {
+    "source": "courbet",
+    "target": "monet",
+    "type": "exchange",
+    "note": "若いモネを助け、交友した"
+  },
+  {
+    "source": "rossetti",
+    "target": "millais",
+    "type": "exchange",
+    "note": "1848年にともにラファエル前派を結成した"
+  },
+  {
+    "source": "rossetti",
+    "target": "morris",
+    "type": "exchange",
+    "note": "師であり友人として、商会の設立にも加わった"
+  },
+  {
+    "source": "rossetti",
+    "target": "aoki",
+    "type": "influence",
+    "note": "画集を通じて神話的主題と女性像に影響した"
+  },
+  {
+    "source": "morris",
+    "target": "gaudi",
+    "type": "influence",
+    "note": "アーツ・アンド・クラフツの思想がカタルーニャにも届いた"
+  },
+  {
+    "source": "morris",
+    "target": "gropius",
+    "type": "influence",
+    "note": "手仕事と社会を結ぶ思想がバウハウスの前史となった"
+  },
+  {
+    "source": "morris",
+    "target": "hamada",
+    "type": "influence",
+    "note": "手仕事の思想が民藝運動の背景の一つとなった"
+  },
+  {
+    "source": "manet",
+    "target": "monet",
+    "type": "exchange",
+    "note": "アルジャントゥイユでともに制作した"
+  },
+  {
+    "source": "manet",
+    "target": "morisot",
+    "type": "exchange",
+    "note": "互いに刺激を与え、のちに義兄妹となった"
+  },
+  {
+    "source": "manet",
+    "target": "degas",
+    "type": "exchange",
+    "note": "友人であり好敵手だった"
+  },
+  {
+    "source": "manet",
+    "target": "renoir",
+    "type": "influence",
+    "note": "若い印象派の画家たちの旗印だった"
+  },
+  {
+    "source": "manet",
+    "target": "cezanne",
+    "type": "influence",
+    "note": "《オランピア》に応答する作品を描いた"
+  },
+  {
+    "source": "manet",
+    "target": "picasso",
+    "type": "influence",
+    "note": "《草上の昼食》をもとに連作を描いた"
+  },
+  {
+    "source": "monet",
+    "target": "renoir",
+    "type": "exchange",
+    "note": "1869年にラ・グルヌイエールで並んで描いた"
+  },
+  {
+    "source": "monet",
+    "target": "rodin",
+    "type": "exchange",
+    "note": "1889年に二人展を開いた"
+  },
+  {
+    "source": "monet",
+    "target": "pissarro",
+    "type": "exchange",
+    "note": "1870年にロンドンでともに過ごした"
+  },
+  {
+    "source": "monet",
+    "target": "morisot",
+    "type": "exchange",
+    "note": "印象派展の仲間で、没後の回顧展も支えた"
+  },
+  {
+    "source": "monet",
+    "target": "kandinsky",
+    "type": "influence",
+    "note": "《積みわら》を見て、主題がなくても絵が成り立つと気づいた"
+  },
+  {
+    "source": "monet",
+    "target": "whistler",
+    "type": "exchange",
+    "note": "友人で、霧のテムズ川を描く関心も重なる"
+  },
+  {
+    "source": "monet",
+    "target": "pollock",
+    "type": "influence",
+    "note": "晩年の《睡蓮》が全面を覆う絵画の先駆として再評価された"
+  },
+  {
+    "source": "renoir",
+    "target": "umehara",
+    "type": "teacher",
+    "note": "1909年からカーニュなどで教えを受けた"
+  },
+  {
+    "source": "renoir",
+    "target": "morisot",
+    "type": "exchange",
+    "note": "家族ぐるみの友人で、娘ジュリーの肖像も描いた"
+  },
+  {
+    "source": "renoir",
+    "target": "cezanne",
+    "type": "exchange",
+    "note": "エスタックなどでともに制作した"
+  },
+  {
+    "source": "degas",
+    "target": "cassatt",
+    "type": "exchange",
+    "note": "印象派展に誘い、版画をともに試みた"
+  },
+  {
+    "source": "degas",
+    "target": "lautrec",
+    "type": "influence",
+    "note": "踊り子や都市の夜を描く視点を受け継いだ"
+  },
+  {
+    "source": "degas",
+    "target": "gauguin",
+    "type": "exchange",
+    "note": "作品を購入して支援した"
+  },
+  {
+    "source": "degas",
+    "target": "picasso",
+    "type": "influence",
+    "note": "晩年の版画連作に登場させた"
+  },
+  {
+    "source": "pissarro",
+    "target": "cezanne",
+    "type": "exchange",
+    "note": "1870年代にポントワーズで並んで制作した"
+  },
+  {
+    "source": "pissarro",
+    "target": "gauguin",
+    "type": "teacher",
+    "note": "印象派の技法を教え、展覧会に誘った"
+  },
+  {
+    "source": "pissarro",
+    "target": "vangogh",
+    "type": "exchange",
+    "note": "パリで色彩について助言した"
+  },
+  {
+    "source": "pissarro",
+    "target": "seurat",
+    "type": "exchange",
+    "note": "点描を取り入れ、最後の印象派展に招いた"
+  },
+  {
+    "source": "pissarro",
+    "target": "cassatt",
+    "type": "exchange",
+    "note": "版画の制作で交流した"
+  },
+  {
+    "source": "whistler",
+    "target": "degas",
+    "type": "exchange",
+    "note": "パリで親交を結んだ"
+  },
+  {
+    "source": "whistler",
+    "target": "debussy",
+    "type": "influence",
+    "note": "「ノクターン」の題名が管弦楽曲の発想につながった"
+  },
+  {
+    "source": "rodin",
+    "target": "claudel",
+    "type": "teacher",
+    "note": "1884年ごろから助手を務め、恋人でもあった"
+  },
+  {
+    "source": "rodin",
+    "target": "rokuzan",
+    "type": "influence",
+    "note": "《考える人》に接して彫刻家を志した"
+  },
+  {
+    "source": "rodin",
+    "target": "kotaro",
+    "type": "influence",
+    "note": "著作や翻訳を通じて日本に紹介した"
+  },
+  {
+    "source": "rodin",
+    "target": "brancusi",
+    "type": "influence",
+    "note": "短期間助手を務めた後「大樹の下では何も育たない」と去った"
+  },
+  {
+    "source": "rodin",
+    "target": "moore",
+    "type": "influence",
+    "note": "人体彫刻の先達として生涯関心を寄せた"
+  },
+  {
+    "source": "rodin",
+    "target": "matisse",
+    "type": "influence",
+    "note": "石膏像を購入し、彫刻の参考にした"
+  },
+  {
+    "source": "rodin",
+    "target": "vangogh",
+    "type": "exchange",
+    "note": "父タンギーの肖像を所蔵し、作品を早くから評価した"
+  },
+  {
+    "source": "cezanne",
+    "target": "gauguin",
+    "type": "influence",
+    "note": "静物画を所有し、手本とした"
+  },
+  {
+    "source": "cezanne",
+    "target": "matisse",
+    "type": "influence",
+    "note": "《三人の水浴の女》を購入し、長く手元に置いた"
+  },
+  {
+    "source": "cezanne",
+    "target": "picasso",
+    "type": "influence",
+    "note": "「我々すべての父のような存在」と語った"
+  },
+  {
+    "source": "cezanne",
+    "target": "braque",
+    "type": "influence",
+    "note": "レスタックを訪ね、面による構成を推し進めた"
+  },
+  {
+    "source": "cezanne",
+    "target": "klee",
+    "type": "influence",
+    "note": "日記に最高の教師と記した"
+  },
+  {
+    "source": "cezanne",
+    "target": "modigliani",
+    "type": "influence",
+    "note": "1907年の回顧展に強い印象を受けた"
+  },
+  {
+    "source": "cezanne",
+    "target": "yasui",
+    "type": "influence",
+    "note": "留学中に傾倒し、画面の構築を学んだ"
+  },
+  {
+    "source": "cezanne",
+    "target": "malevich",
+    "type": "influence",
+    "note": "近代絵画の出発点として論じた"
+  },
+  {
+    "source": "cezanne",
+    "target": "kishida",
+    "type": "influence",
+    "note": "初期に後期印象派の強い影響を受けた"
+  },
+  {
+    "source": "cezanne",
+    "target": "giacometti",
+    "type": "influence",
+    "note": "見ることの難しさを問い続けた先人として敬った"
+  },
+  {
+    "source": "gauguin",
+    "target": "vangogh",
+    "type": "exchange",
+    "note": "1888年にアルルで約2か月共同生活を送った"
+  },
+  {
+    "source": "gauguin",
+    "target": "matisse",
+    "type": "influence",
+    "note": "平坦な色面と装飾性に刺激を受けた"
+  },
+  {
+    "source": "gauguin",
+    "target": "picasso",
+    "type": "influence",
+    "note": "1906年の回顧展などを通じて原初的な表現に触れた"
+  },
+  {
+    "source": "gauguin",
+    "target": "munch",
+    "type": "influence",
+    "note": "総合主義の版画と色面に影響を受けた"
+  },
+  {
+    "source": "gauguin",
+    "target": "derain",
+    "type": "influence",
+    "note": "南洋の作品が色彩の解放を後押しした"
+  },
+  {
+    "source": "gauguin",
+    "target": "redon",
+    "type": "exchange",
+    "note": "互いに敬い合った"
+  },
+  {
+    "source": "vangogh",
+    "target": "lautrec",
+    "type": "exchange",
+    "note": "コルモンの画塾で知り合い、肖像も描かれた"
+  },
+  {
+    "source": "vangogh",
+    "target": "seurat",
+    "type": "exchange",
+    "note": "1888年にアトリエを訪ね、点描にも刺激を受けた"
+  },
+  {
+    "source": "vangogh",
+    "target": "munch",
+    "type": "influence",
+    "note": "感情を託す筆触と色彩に影響した"
+  },
+  {
+    "source": "vangogh",
+    "target": "matisse",
+    "type": "influence",
+    "note": "1901年の回顧展前後に強い刺激を受けた"
+  },
+  {
+    "source": "vangogh",
+    "target": "derain",
+    "type": "influence",
+    "note": "1901年の回顧展で色彩の力に打たれた"
+  },
+  {
+    "source": "vangogh",
+    "target": "kirchner",
+    "type": "influence",
+    "note": "ブリュッケの激しい色彩の源となった"
+  },
+  {
+    "source": "vangogh",
+    "target": "schiele",
+    "type": "influence",
+    "note": "《ひまわり》や寝室の絵に応答する作品を描いた"
+  },
+  {
+    "source": "vangogh",
+    "target": "klimt",
+    "type": "influence",
+    "note": "1909年の総合芸術展などウィーンでの紹介を通じて影響した"
+  },
+  {
+    "source": "vangogh",
+    "target": "bacon",
+    "type": "influence",
+    "note": "《タラスコンへの道を行く画家》をもとに連作を描いた"
+  },
+  {
+    "source": "vangogh",
+    "target": "munakata",
+    "type": "influence",
+    "note": "少年期に「わだばゴッホになる」と志した"
+  },
+  {
+    "source": "vangogh",
+    "target": "yorozu",
+    "type": "influence",
+    "note": "《裸体美人》に強い影響がみられる"
+  },
+  {
+    "source": "vangogh",
+    "target": "kishida",
+    "type": "influence",
+    "note": "雑誌『白樺』などを通じて傾倒した"
+  },
+  {
+    "source": "vangogh",
+    "target": "saeki",
+    "type": "influence",
+    "note": "オーヴェールを訪ね、教会を描いた"
+  },
+  {
+    "source": "seurat",
+    "target": "matisse",
+    "type": "influence",
+    "note": "新印象派の点描を経てフォーヴィスムへ進んだ"
+  },
+  {
+    "source": "seurat",
+    "target": "klee",
+    "type": "influence",
+    "note": "色点による画面を試みた"
+  },
+  {
+    "source": "seurat",
+    "target": "mondrian",
+    "type": "influence",
+    "note": "点描の時期を経て抽象へ向かった"
+  },
+  {
+    "source": "lautrec",
+    "target": "picasso",
+    "type": "influence",
+    "note": "パリに出た頃の夜の情景に影響がみられる"
+  },
+  {
+    "source": "lautrec",
+    "target": "mucha",
+    "type": "exchange",
+    "note": "同じ時代のパリでポスターの表現を競った"
+  },
+  {
+    "source": "rousseau",
+    "target": "picasso",
+    "type": "exchange",
+    "note": "1908年に称える宴を開いた"
+  },
+  {
+    "source": "rousseau",
+    "target": "kandinsky",
+    "type": "influence",
+    "note": "《青騎士》年刊誌に作品を掲載し、高く評価した"
+  },
+  {
+    "source": "rousseau",
+    "target": "kahlo",
+    "type": "influence",
+    "note": "素朴な描法と植物の表現に近さが指摘される"
+  },
+  {
+    "source": "moreau",
+    "target": "matisse",
+    "type": "teacher",
+    "note": "国立美術学校で自由に学ばせた"
+  },
+  {
+    "source": "moreau",
+    "target": "redon",
+    "type": "influence",
+    "note": "幻想的な主題の先行者となった"
+  },
+  {
+    "source": "moreau",
+    "target": "dali",
+    "type": "influence",
+    "note": "美術館を称え、幻想画の先駆として敬った"
+  },
+  {
+    "source": "redon",
+    "target": "matisse",
+    "type": "exchange",
+    "note": "作品を購入し、交友した"
+  },
+  {
+    "source": "munch",
+    "target": "kirchner",
+    "type": "influence",
+    "note": "木版画と不安の表現が先例となった"
+  },
+  {
+    "source": "munch",
+    "target": "warhol",
+    "type": "influence",
+    "note": "1984年に版画をもとにした連作を制作した"
+  },
+  {
+    "source": "munch",
+    "target": "yumeji",
+    "type": "influence",
+    "note": "世紀末版画の感傷的な表現に近さが指摘される"
+  },
+  {
+    "source": "klimt",
+    "target": "schiele",
+    "type": "exchange",
+    "note": "1907年に出会い、支援者を紹介した"
+  },
+  {
+    "source": "mucha",
+    "target": "fujishima",
+    "type": "influence",
+    "note": "雑誌『明星』の表紙などにアール・ヌーヴォーの影響がみられる"
+  },
+  {
+    "source": "mucha",
+    "target": "yumeji",
+    "type": "influence",
+    "note": "装飾的な女性像と図案に影響が指摘される"
+  },
+  {
+    "source": "gaudi",
+    "target": "miro",
+    "type": "influence",
+    "note": "バルセロナの先達として敬い、版画連作を捧げた"
+  },
+  {
+    "source": "gaudi",
+    "target": "dali",
+    "type": "influence",
+    "note": "建築を擁護し、称える文章を書いた"
+  },
+  {
+    "source": "matisse",
+    "target": "picasso",
+    "type": "exchange",
+    "note": "1906年ごろに出会い、生涯の好敵手となった"
+  },
+  {
+    "source": "matisse",
+    "target": "derain",
+    "type": "exchange",
+    "note": "1905年にコリウールでともに制作した"
+  },
+  {
+    "source": "matisse",
+    "target": "braque",
+    "type": "influence",
+    "note": "フォーヴの色彩に触発された"
+  },
+  {
+    "source": "matisse",
+    "target": "rothko",
+    "type": "influence",
+    "note": "《赤いアトリエ》を長時間見つめ、色彩を学んだ"
+  },
+  {
+    "source": "matisse",
+    "target": "yorozu",
+    "type": "influence",
+    "note": "フォーヴィスムの色彩と裸体表現を受けとめた"
+  },
+  {
+    "source": "matisse",
+    "target": "warhol",
+    "type": "influence",
+    "note": "「マティスになりたい」と語った"
+  },
+  {
+    "source": "matisse",
+    "target": "hockney",
+    "type": "influence",
+    "note": "明るい色彩と室内の構成に学んだ"
+  },
+  {
+    "source": "derain",
+    "target": "picasso",
+    "type": "exchange",
+    "note": "近い友人で、アフリカ彫刻への関心を共有した"
+  },
+  {
+    "source": "kandinsky",
+    "target": "klee",
+    "type": "exchange",
+    "note": "1911年に知り合い、バウハウスでも同僚だった"
+  },
+  {
+    "source": "kandinsky",
+    "target": "gorky",
+    "type": "influence",
+    "note": "初期の抽象に学び、自由な線と色を展開した"
+  },
+  {
+    "source": "kandinsky",
+    "target": "pollock",
+    "type": "influence",
+    "note": "グッゲンハイムの前身の美術館で働き、作品に親しんだ"
+  },
+  {
+    "source": "kandinsky",
+    "target": "onchi",
+    "type": "influence",
+    "note": "抽象版画を試みる刺激となった"
+  },
+  {
+    "source": "kandinsky",
+    "target": "gropius",
+    "type": "exchange",
+    "note": "バウハウスの教授として協働した"
+  },
+  {
+    "source": "klee",
+    "target": "gropius",
+    "type": "exchange",
+    "note": "バウハウスの教授として招かれた"
+  },
+  {
+    "source": "klee",
+    "target": "miro",
+    "type": "influence",
+    "note": "記号的な線と自由な画面に刺激を受けた"
+  },
+  {
+    "source": "klee",
+    "target": "boulez",
+    "type": "influence",
+    "note": "講義録を愛読し、作曲を論じる著書を書いた"
+  },
+  {
+    "source": "picasso",
+    "target": "braque",
+    "type": "exchange",
+    "note": "1908年ごろから「ザイルで結ばれた登山者のように」並走した"
+  },
+  {
+    "source": "picasso",
+    "target": "stieglitz",
+    "type": "exchange",
+    "note": "画廊「291」で1911年に米国初の個展が開かれた"
+  },
+  {
+    "source": "picasso",
+    "target": "boccioni",
+    "type": "influence",
+    "note": "キュビスムの分解を運動の表現に応用した"
+  },
+  {
+    "source": "picasso",
+    "target": "mondrian",
+    "type": "influence",
+    "note": "パリでキュビスムに触れ、抽象へ進んだ"
+  },
+  {
+    "source": "picasso",
+    "target": "malevich",
+    "type": "influence",
+    "note": "キュビスムを経て幾何学的抽象に至った"
+  },
+  {
+    "source": "picasso",
+    "target": "modigliani",
+    "type": "exchange",
+    "note": "モンパルナスとモンマルトルで交わった"
+  },
+  {
+    "source": "picasso",
+    "target": "rivera",
+    "type": "exchange",
+    "note": "パリで交わり、キュビスムの作品を描いた"
+  },
+  {
+    "source": "picasso",
+    "target": "miro",
+    "type": "exchange",
+    "note": "1920年にパリで訪ね、親交を結んだ"
+  },
+  {
+    "source": "picasso",
+    "target": "dali",
+    "type": "influence",
+    "note": "1926年にパリで訪ね、敬意を伝えた"
+  },
+  {
+    "source": "picasso",
+    "target": "giacometti",
+    "type": "exchange",
+    "note": "1930年代から交友した"
+  },
+  {
+    "source": "picasso",
+    "target": "moore",
+    "type": "influence",
+    "note": "変形された人体の表現に刺激を受けた"
+  },
+  {
+    "source": "picasso",
+    "target": "bacon",
+    "type": "influence",
+    "note": "1920年代末の展覧会が画家を志す契機となった"
+  },
+  {
+    "source": "picasso",
+    "target": "gorky",
+    "type": "influence",
+    "note": "徹底的に模倣して学んだ"
+  },
+  {
+    "source": "picasso",
+    "target": "pollock",
+    "type": "influence",
+    "note": "《ゲルニカ》に強い衝撃を受けた"
+  },
+  {
+    "source": "picasso",
+    "target": "dekooning",
+    "type": "influence",
+    "note": "人体の解体と再構成に影響した"
+  },
+  {
+    "source": "picasso",
+    "target": "okamoto",
+    "type": "influence",
+    "note": "パリで抽象画に出会い、涙したと回想した"
+  },
+  {
+    "source": "picasso",
+    "target": "foujita",
+    "type": "exchange",
+    "note": "パリに着いて間もなくアトリエを訪ねた"
+  },
+  {
+    "source": "picasso",
+    "target": "basquiat",
+    "type": "influence",
+    "note": "少年期に《ゲルニカ》に打たれたと語った"
+  },
+  {
+    "source": "picasso",
+    "target": "hockney",
+    "type": "influence",
+    "note": "キュビスムの複数視点を写真コラージュに生かした"
+  },
+  {
+    "source": "picasso",
+    "target": "corbusier",
+    "type": "exchange",
+    "note": "ピカソがマルセイユのユニテ・ダビタシオンを訪ねるなど交流があった"
+  },
+  {
+    "source": "picasso",
+    "target": "cartier",
+    "type": "exchange",
+    "note": "肖像写真を撮影した"
+  },
+  {
+    "source": "picasso",
+    "target": "lichtenstein",
+    "type": "influence",
+    "note": "作品を漫画風に引用した"
+  },
+  {
+    "source": "picasso",
+    "target": "yorozu",
+    "type": "influence",
+    "note": "キュビスムを《もたれて立つ人》に取り入れた"
+  },
+  {
+    "source": "picasso",
+    "target": "johns",
+    "type": "influence",
+    "note": "後年の作品に図像を引用した"
+  },
+  {
+    "source": "braque",
+    "target": "satie",
+    "type": "exchange",
+    "note": "パリの前衛の場で親交があった"
+  },
+  {
+    "source": "modigliani",
+    "target": "brancusi",
+    "type": "exchange",
+    "note": "彫刻の制作を助け合った友人"
+  },
+  {
+    "source": "modigliani",
+    "target": "foujita",
+    "type": "exchange",
+    "note": "モンパルナスで親しく交わった"
+  },
+  {
+    "source": "modigliani",
+    "target": "chagall",
+    "type": "exchange",
+    "note": "集合アトリエ「ラ・リューシュ」の周辺で交わった"
+  },
+  {
+    "source": "chagall",
+    "target": "malevich",
+    "type": "exchange",
+    "note": "ヴィテブスクの美術学校で同僚となり、対立した"
+  },
+  {
+    "source": "brancusi",
+    "target": "noguchi",
+    "type": "teacher",
+    "note": "1927年からパリで助手を務めた"
+  },
+  {
+    "source": "brancusi",
+    "target": "moore",
+    "type": "influence",
+    "note": "形の純粋さを再び意識させてくれたと述べた"
+  },
+  {
+    "source": "brancusi",
+    "target": "judd",
+    "type": "influence",
+    "note": "単純な形と台座の扱いがミニマル・アートの先例となった"
+  },
+  {
+    "source": "brancusi",
+    "target": "manray",
+    "type": "exchange",
+    "note": "写真の撮り方を助言した"
+  },
+  {
+    "source": "brancusi",
+    "target": "satie",
+    "type": "exchange",
+    "note": "親しい友人だった"
+  },
+  {
+    "source": "malevich",
+    "target": "judd",
+    "type": "influence",
+    "note": "展覧会評で高く評価した"
+  },
+  {
+    "source": "malevich",
+    "target": "stella",
+    "type": "influence",
+    "note": "黒い画面に連なる先例とされる"
+  },
+  {
+    "source": "mondrian",
+    "target": "krasner",
+    "type": "exchange",
+    "note": "ニューヨークで交わり、ジャズをともに楽しんだ"
+  },
+  {
+    "source": "manray",
+    "target": "ernst",
+    "type": "exchange",
+    "note": "パリのシュルレアリスムの仲間"
+  },
+  {
+    "source": "stieglitz",
+    "target": "manray",
+    "type": "influence",
+    "note": "画廊「291」で欧州の前衛に触れた"
+  },
+  {
+    "source": "manray",
+    "target": "dali",
+    "type": "exchange",
+    "note": "シュルレアリスムの仲間として肖像を撮影した"
+  },
+  {
+    "source": "rivera",
+    "target": "kahlo",
+    "type": "exchange",
+    "note": "1929年に結婚し、のちに離婚と再婚を経た"
+  },
+  {
+    "source": "kahlo",
+    "target": "okeeffe",
+    "type": "exchange",
+    "note": "1931年末にニューヨークで出会い、手紙を送った"
+  },
+  {
+    "source": "kahlo",
+    "target": "duchamp",
+    "type": "exchange",
+    "note": "1939年のパリ滞在で助けられた"
+  },
+  {
+    "source": "rivera",
+    "target": "noguchi",
+    "type": "exchange",
+    "note": "1936年のメキシコ市での壁画制作の時期に交わった"
+  },
+  {
+    "source": "kahlo",
+    "target": "noguchi",
+    "type": "exchange",
+    "note": "1930年代半ばに親密な関係にあった"
+  },
+  {
+    "source": "stieglitz",
+    "target": "okeeffe",
+    "type": "exchange",
+    "note": "作品を世に出し、1924年に結婚した"
+  },
+  {
+    "source": "stieglitz",
+    "target": "rodin",
+    "type": "exchange",
+    "note": "1908年に「291」で素描展を開いた"
+  },
+  {
+    "source": "stieglitz",
+    "target": "matisse",
+    "type": "exchange",
+    "note": "1908年に「291」で米国初の個展を開いた"
+  },
+  {
+    "source": "stieglitz",
+    "target": "adams",
+    "type": "exchange",
+    "note": "1936年に画廊で個展を開いた"
+  },
+  {
+    "source": "stieglitz",
+    "target": "duchamp",
+    "type": "exchange",
+    "note": "1917年に《泉》を撮影した"
+  },
+  {
+    "source": "okeeffe",
+    "target": "adams",
+    "type": "exchange",
+    "note": "友人で、米国西部をともに旅した"
+  },
+  {
+    "source": "okeeffe",
+    "target": "kusama",
+    "type": "exchange",
+    "note": "渡米前に手紙で助言を求め、返事を受け取った"
+  },
+  {
+    "source": "cartier",
+    "target": "giacometti",
+    "type": "exchange",
+    "note": "友人で、たびたび撮影した"
+  },
+  {
+    "source": "adams",
+    "target": "sugimoto",
+    "type": "influence",
+    "note": "大判写真の技術に学んだ"
+  },
+  {
+    "source": "ernst",
+    "target": "dali",
+    "type": "exchange",
+    "note": "パリのシュルレアリスムの仲間"
+  },
+  {
+    "source": "ernst",
+    "target": "pollock",
+    "type": "influence",
+    "note": "絵具を滴らせる実験などニューヨークへの影響が論じられる"
+  },
+  {
+    "source": "ernst",
+    "target": "miro",
+    "type": "exchange",
+    "note": "1926年にバレエの美術を共同で手がけた"
+  },
+  {
+    "source": "ernst",
+    "target": "yokoo",
+    "type": "influence",
+    "note": "コラージュによる幻想的な図像の先例となった"
+  },
+  {
+    "source": "dali",
+    "target": "magritte",
+    "type": "exchange",
+    "note": "1929年にマグリットがカダケスのダリを訪ねた"
+  },
+  {
+    "source": "magritte",
+    "target": "johns",
+    "type": "influence",
+    "note": "像と物の関係への問いを共有し、作品も所蔵した"
+  },
+  {
+    "source": "magritte",
+    "target": "miro",
+    "type": "exchange",
+    "note": "パリでシュルレアリスムの仲間と交わった"
+  },
+  {
+    "source": "miro",
+    "target": "gorky",
+    "type": "influence",
+    "note": "有機的な形の扱いに影響した"
+  },
+  {
+    "source": "miro",
+    "target": "pollock",
+    "type": "influence",
+    "note": "自動的な線の扱いに敬意を示した"
+  },
+  {
+    "source": "giacometti",
+    "target": "bacon",
+    "type": "exchange",
+    "note": "1960年代にロンドンで親交を結んだ"
+  },
+  {
+    "source": "bacon",
+    "target": "hirst",
+    "type": "influence",
+    "note": "檻や死の主題に強い影響を受けた"
+  },
+  {
+    "source": "klein",
+    "target": "christo",
+    "type": "exchange",
+    "note": "ヌーヴォー・レアリスムの周辺で活動した"
+  },
+  {
+    "source": "armstrong",
+    "target": "ellington",
+    "type": "exchange",
+    "note": "1961年に共演アルバムを録音した"
+  },
+  {
+    "source": "armstrong",
+    "target": "miles",
+    "type": "influence",
+    "note": "ジャズ・トランペットの原点として影響を語った"
+  },
+  {
+    "source": "ellington",
+    "target": "miles",
+    "type": "influence",
+    "note": "没後に追悼曲を録音した"
+  },
+  {
+    "source": "ellington",
+    "target": "coltrane",
+    "type": "exchange",
+    "note": "1962年に共演アルバムを録音した"
+  },
+  {
+    "source": "miles",
+    "target": "coltrane",
+    "type": "exchange",
+    "note": "1955年から五重奏団などで共演した"
+  },
+  {
+    "source": "coltrane",
+    "target": "reich",
+    "type": "influence",
+    "note": "モードによる長い展開に影響を受けたと語る"
+  },
+  {
+    "source": "ravel",
+    "target": "miles",
+    "type": "influence",
+    "note": "旋法と和声の色彩に関心を寄せた"
+  },
+  {
+    "source": "gorky",
+    "target": "dekooning",
+    "type": "exchange",
+    "note": "親友であり、導き手でもあった"
+  },
+  {
+    "source": "gorky",
+    "target": "rothko",
+    "type": "teacher",
+    "note": "ニューヨークの学校で教わった"
+  },
+  {
+    "source": "pollock",
+    "target": "krasner",
+    "type": "exchange",
+    "note": "1945年に結婚。互いの制作に影響を与えた"
+  },
+  {
+    "source": "pollock",
+    "target": "dekooning",
+    "type": "exchange",
+    "note": "ニューヨーク派の友人で好敵手だった"
+  },
+  {
+    "source": "pollock",
+    "target": "rothko",
+    "type": "exchange",
+    "note": "抽象表現主義の仲間"
+  },
+  {
+    "source": "pollock",
+    "target": "shiraga",
+    "type": "influence",
+    "note": "行為としての絵画を独自に推し進めた"
+  },
+  {
+    "source": "pollock",
+    "target": "yoshihara",
+    "type": "influence",
+    "note": "具体の機関誌を送り、作品を高く評価した"
+  },
+  {
+    "source": "pollock",
+    "target": "stella",
+    "type": "influence",
+    "note": "全面を覆う構成を規則的な縞へ転じた"
+  },
+  {
+    "source": "pollock",
+    "target": "kusama",
+    "type": "influence",
+    "note": "全面を覆う絵画の後に、より単調な反復へ進んだ"
+  },
+  {
+    "source": "dekooning",
+    "target": "rauschenberg",
+    "type": "exchange",
+    "note": "素描を譲り、《消されたデ・クーニング》が生まれた"
+  },
+  {
+    "source": "rauschenberg",
+    "target": "johns",
+    "type": "exchange",
+    "note": "同じ建物で制作し、互いに批評し合った"
+  },
+  {
+    "source": "rauschenberg",
+    "target": "warhol",
+    "type": "influence",
+    "note": "写真を使うシルクスクリーンを同時期に試み、刺激し合った"
+  },
+  {
+    "source": "johns",
+    "target": "warhol",
+    "type": "influence",
+    "note": "日常の記号を描く先行者となった"
+  },
+  {
+    "source": "johns",
+    "target": "stella",
+    "type": "influence",
+    "note": "旗の縞の反復に刺激を受けた"
+  },
+  {
+    "source": "johns",
+    "target": "lichtenstein",
+    "type": "influence",
+    "note": "大衆的な図像へ向かう道を開いた"
+  },
+  {
+    "source": "warhol",
+    "target": "basquiat",
+    "type": "exchange",
+    "note": "1980年代に共同制作を行った"
+  },
+  {
+    "source": "warhol",
+    "target": "haring",
+    "type": "exchange",
+    "note": "友人であり導き手だった"
+  },
+  {
+    "source": "warhol",
+    "target": "lichtenstein",
+    "type": "exchange",
+    "note": "同時期に漫画の図像を扱った"
+  },
+  {
+    "source": "warhol",
+    "target": "bowie",
+    "type": "exchange",
+    "note": "楽曲《アンディ・ウォーホル》を書き、映画で演じた"
+  },
+  {
+    "source": "warhol",
+    "target": "hockney",
+    "type": "exchange",
+    "note": "1963年にニューヨークで出会い、友人となった"
+  },
+  {
+    "source": "warhol",
+    "target": "murakami",
+    "type": "influence",
+    "note": "制作組織と商業を結ぶ方法の先例となった"
+  },
+  {
+    "source": "warhol",
+    "target": "hirst",
+    "type": "influence",
+    "note": "作品と市場の関係を問う姿勢の先例となった"
+  },
+  {
+    "source": "warhol",
+    "target": "kusama",
+    "type": "exchange",
+    "note": "1960年代のニューヨークで交わり、反復の表現をめぐって比較される"
+  },
+  {
+    "source": "warhol",
+    "target": "banksy",
+    "type": "influence",
+    "note": "マリリン像などの手法を引用した"
+  },
+  {
+    "source": "warhol",
+    "target": "richter",
+    "type": "influence",
+    "note": "ポップ・アートの紹介が写真絵画への転換を後押しした"
+  },
+  {
+    "source": "warhol",
+    "target": "yokoo",
+    "type": "exchange",
+    "note": "1967年のニューヨーク滞在中に会った"
+  },
+  {
+    "source": "warhol",
+    "target": "lennon",
+    "type": "exchange",
+    "note": "ニューヨークで交友があった"
+  },
+  {
+    "source": "judd",
+    "target": "kusama",
+    "type": "exchange",
+    "note": "初期の作品を評価し、同じ建物で制作した友人"
+  },
+  {
+    "source": "judd",
+    "target": "stella",
+    "type": "exchange",
+    "note": "1964年のラジオ対談でともに考えを語った"
+  },
+  {
+    "source": "smithson",
+    "target": "judd",
+    "type": "exchange",
+    "note": "初期に論考で取り上げ、交流した"
+  },
+  {
+    "source": "reich",
+    "target": "glass",
+    "type": "exchange",
+    "note": "1960年代末に演奏活動で助け合った"
+  },
+  {
+    "source": "reich",
+    "target": "eno",
+    "type": "influence",
+    "note": "テープ作品のずれから少ない素材の生成を学んだ"
+  },
+  {
+    "source": "reich",
+    "target": "hisaishi",
+    "type": "influence",
+    "note": "ミニマル・ミュージックの出発点の一つとなった"
+  },
+  {
+    "source": "glass",
+    "target": "hisaishi",
+    "type": "influence",
+    "note": "ミニマル・ミュージックの語法を学んだ"
+  },
+  {
+    "source": "glass",
+    "target": "bowie",
+    "type": "influence",
+    "note": "《ロウ》《ヒーローズ》をもとに交響曲を書いた"
+  },
+  {
+    "source": "glass",
+    "target": "eno",
+    "type": "exchange",
+    "note": "ニューヨークやロンドンの場で互いの音楽に触れた"
+  },
+  {
+    "source": "beuys",
+    "target": "paik",
+    "type": "exchange",
+    "note": "フルクサスで出会い、長く協働した"
+  },
+  {
+    "source": "beuys",
+    "target": "kiefer",
+    "type": "influence",
+    "note": "1970年代初めに指導を受けた"
+  },
+  {
+    "source": "beuys",
+    "target": "warhol",
+    "type": "exchange",
+    "note": "1979年に出会い、肖像連作が制作された"
+  },
+  {
+    "source": "beuys",
+    "target": "abramovic",
+    "type": "influence",
+    "note": "1970年代に行為に接し、のちに再演した"
+  },
+  {
+    "source": "beuys",
+    "target": "richter",
+    "type": "exchange",
+    "note": "デュッセルドルフ芸術アカデミーで同僚だった"
+  },
+  {
+    "source": "paik",
+    "target": "ono",
+    "type": "exchange",
+    "note": "フルクサスの仲間"
+  },
+  {
+    "source": "paik",
+    "target": "sakamoto",
+    "type": "exchange",
+    "note": "1980年代に映像作品などで協働した"
+  },
+  {
+    "source": "ono",
+    "target": "lennon",
+    "type": "exchange",
+    "note": "1966年に出会い、1969年に結婚した"
+  },
+  {
+    "source": "ono",
+    "target": "ichiyanagi",
+    "type": "exchange",
+    "note": "1956年に結婚し、のちに離婚した"
+  },
+  {
+    "source": "ono",
+    "target": "abramovic",
+    "type": "influence",
+    "note": "観客に行為を委ねるパフォーマンスの先例となった"
+  },
+  {
+    "source": "dylan",
+    "target": "lennon",
+    "type": "exchange",
+    "note": "1964年に会い、歌詞の内省化を促した"
+  },
+  {
+    "source": "dylan",
+    "target": "bowie",
+    "type": "influence",
+    "note": "《ソング・フォー・ボブ・ディラン》を書いた"
+  },
+  {
+    "source": "lennon",
+    "target": "bowie",
+    "type": "exchange",
+    "note": "《フェイム》を共作した"
+  },
+  {
+    "source": "eno",
+    "target": "bowie",
+    "type": "exchange",
+    "note": "ベルリン三部作で協働した"
+  },
+  {
+    "source": "bowie",
+    "target": "sakamoto",
+    "type": "exchange",
+    "note": "映画『戦場のメリークリスマス』で共演した"
+  },
+  {
+    "source": "haring",
+    "target": "basquiat",
+    "type": "exchange",
+    "note": "ニューヨークのストリートから出た友人"
+  },
+  {
+    "source": "haring",
+    "target": "ono",
+    "type": "exchange",
+    "note": "1980年代のニューヨークで親交を結んだ"
+  },
+  {
+    "source": "abramovic",
+    "target": "shiota",
+    "type": "teacher",
+    "note": "ドイツ留学中に指導を受けた"
+  },
+  {
+    "source": "takahashiyuichi",
+    "target": "asaichu",
+    "type": "influence",
+    "note": "日本の油彩の先駆者として次世代の道を開いた"
+  },
+  {
+    "source": "asaichu",
+    "target": "umehara",
+    "type": "teacher",
+    "note": "京都の関西美術院などで学んだ"
+  },
+  {
+    "source": "asaichu",
+    "target": "yasui",
+    "type": "teacher",
+    "note": "京都の関西美術院などで学んだ"
+  },
+  {
+    "source": "kuroda",
+    "target": "aoki",
+    "type": "teacher",
+    "note": "東京美術学校で学んだ"
+  },
+  {
+    "source": "kuroda",
+    "target": "fujishima",
+    "type": "exchange",
+    "note": "東京美術学校に招き、白馬会でともに活動した"
+  },
+  {
+    "source": "kuroda",
+    "target": "asaichu",
+    "type": "exchange",
+    "note": "明治美術会と白馬会に分かれ、洋画界を二分した"
+  },
+  {
+    "source": "kuroda",
+    "target": "yorozu",
+    "type": "influence",
+    "note": "東京美術学校の外光派教育に反発し、前衛へ進んだ"
+  },
+  {
+    "source": "kuroda",
+    "target": "foujita",
+    "type": "teacher",
+    "note": "東京美術学校で学んだが、評価は得られなかった"
+  },
+  {
+    "source": "kuroda",
+    "target": "kishida",
+    "type": "teacher",
+    "note": "白馬会葵橋洋画研究所で学んだ"
+  },
+  {
+    "source": "fujishima",
+    "target": "saeki",
+    "type": "teacher",
+    "note": "東京美術学校で指導を受けた"
+  },
+  {
+    "source": "hogai",
+    "target": "gaho",
+    "type": "exchange",
+    "note": "狩野派の同門で、フェノロサのもと新しい日本画を試みた"
+  },
+  {
+    "source": "gaho",
+    "target": "taikan",
+    "type": "teacher",
+    "note": "東京美術学校で教えた"
+  },
+  {
+    "source": "gaho",
+    "target": "shunso",
+    "type": "teacher",
+    "note": "東京美術学校で教えた"
+  },
+  {
+    "source": "taikan",
+    "target": "shunso",
+    "type": "exchange",
+    "note": "ともに朦朧体を試み、インドや欧米を巡った"
+  },
+  {
+    "source": "taikan",
+    "target": "gyoshu",
+    "type": "exchange",
+    "note": "再興日本美術院で活動をともにした"
+  },
+  {
+    "source": "seiho",
+    "target": "shoen",
+    "type": "teacher",
+    "note": "師の一人として指導した"
+  },
+  {
+    "source": "turner",
+    "target": "seiho",
+    "type": "influence",
+    "note": "渡欧で触れた西洋風景画が水墨の空気表現に生きた"
+  },
+  {
+    "source": "koun",
+    "target": "kotaro",
+    "type": "teacher",
+    "note": "父であり、木彫の最初の師だった"
+  },
+  {
+    "source": "kotaro",
+    "target": "rokuzan",
+    "type": "exchange",
+    "note": "海外留学中に知り合い、友人となった"
+  },
+  {
+    "source": "kotaro",
+    "target": "kishida",
+    "type": "exchange",
+    "note": "画廊「琅玕洞」やフュウザン会の時期に交わった"
+  },
+  {
+    "source": "kotaro",
+    "target": "leach",
+    "type": "exchange",
+    "note": "ロンドンで知り合い、来日を後押しした"
+  },
+  {
+    "source": "taki",
+    "target": "yamada",
+    "type": "influence",
+    "note": "日本語による芸術歌曲の道を引き継いだ"
+  },
+  {
+    "source": "miyagi",
+    "target": "takemitsu",
+    "type": "influence",
+    "note": "邦楽器を現代の創作へ開く先例となった"
+  },
+  {
+    "source": "stravinsky",
+    "target": "ifukube",
+    "type": "influence",
+    "note": "《春の祭典》を聴いて作曲を志した"
+  },
+  {
+    "source": "ravel",
+    "target": "ifukube",
+    "type": "influence",
+    "note": "《ボレロ》などの反復と色彩に影響を受けた"
+  },
+  {
+    "source": "ifukube",
+    "target": "mayuzumi",
+    "type": "teacher",
+    "note": "東京音楽学校で作曲を教えた"
+  },
+  {
+    "source": "mayuzumi",
+    "target": "takemitsu",
+    "type": "exchange",
+    "note": "同世代の作曲家として活動を支え合った"
+  },
+  {
+    "source": "ichiyanagi",
+    "target": "takemitsu",
+    "type": "exchange",
+    "note": "戦後の前衛音楽をともに紹介した"
+  },
+  {
+    "source": "takemitsu",
+    "target": "yamaguchi",
+    "type": "exchange",
+    "note": "「実験工房」の仲間"
+  },
+  {
+    "source": "yamaguchi",
+    "target": "paik",
+    "type": "exchange",
+    "note": "ビデオ・アートの国際的な場で交流した"
+  },
+  {
+    "source": "takemitsu",
+    "target": "noguchi",
+    "type": "exchange",
+    "note": "彫刻と音楽の両面で親交があった"
+  },
+  {
+    "source": "takemitsu",
+    "target": "sakamoto",
+    "type": "influence",
+    "note": "若い頃は批判のビラをまき、のちに敬意を語った"
+  },
+  {
+    "source": "debussy",
+    "target": "sakamoto",
+    "type": "influence",
+    "note": "少年期に弦楽四重奏曲を聴き、生まれ変わりと思うほど傾倒した"
+  },
+  {
+    "source": "sakamoto",
+    "target": "hosono",
+    "type": "exchange",
+    "note": "1978年にYMOを結成した"
+  },
+  {
+    "source": "yumeji",
+    "target": "onchi",
+    "type": "exchange",
+    "note": "若い頃に親しく交わり、装幀の道へ導いた"
+  },
+  {
+    "source": "munch",
+    "target": "onchi",
+    "type": "influence",
+    "note": "創作版画と『月映』に影響がみられる"
+  },
+  {
+    "source": "onchi",
+    "target": "munakata",
+    "type": "exchange",
+    "note": "近代版画の展覧会などで活動した"
+  },
+  {
+    "source": "munakata",
+    "target": "hamada",
+    "type": "exchange",
+    "note": "民藝運動を通じて支援を受けた"
+  },
+  {
+    "source": "munakata",
+    "target": "kawai",
+    "type": "exchange",
+    "note": "京都の家に招かれ、仏教の世界に触れた"
+  },
+  {
+    "source": "hamada",
+    "target": "leach",
+    "type": "exchange",
+    "note": "ともに英国へ渡り、セント・アイヴスに窯を開いた"
+  },
+  {
+    "source": "hamada",
+    "target": "kawai",
+    "type": "exchange",
+    "note": "学校の先輩後輩から民藝運動の同志となった"
+  },
+  {
+    "source": "kenzan",
+    "target": "leach",
+    "type": "influence",
+    "note": "六代乾山に陶芸を学び、その名を継ぐ伝書を授かった"
+  },
+  {
+    "source": "kenzan",
+    "target": "rosanjin",
+    "type": "influence",
+    "note": "絵と書を器に生かす手本の一つとした"
+  },
+  {
+    "source": "rosanjin",
+    "target": "noguchi",
+    "type": "exchange",
+    "note": "1952年に北鎌倉の土地と窯を貸した"
+  },
+  {
+    "source": "leach",
+    "target": "kishida",
+    "type": "exchange",
+    "note": "銅版画の手ほどきをし、親しく交わった"
+  },
+  {
+    "source": "umehara",
+    "target": "yasui",
+    "type": "exchange",
+    "note": "京都の画塾以来の友人で「安井・梅原時代」を築いた"
+  },
+  {
+    "source": "umehara",
+    "target": "kishida",
+    "type": "exchange",
+    "note": "春陽会などで活動をともにした"
+  },
+  {
+    "source": "foujita",
+    "target": "saeki",
+    "type": "exchange",
+    "note": "同じ時期のパリで活動した日本人画家"
+  },
+  {
+    "source": "okamoto",
+    "target": "akasegawa",
+    "type": "influence",
+    "note": "著書『今日の芸術』が若い前衛を励ました"
+  },
+  {
+    "source": "yoshihara",
+    "target": "shiraga",
+    "type": "teacher",
+    "note": "具体美術協会を率いて導いた"
+  },
+  {
+    "source": "yoshihara",
+    "target": "tanakaatsuko",
+    "type": "teacher",
+    "note": "具体美術協会を率いて導いた"
+  },
+  {
+    "source": "shiraga",
+    "target": "tanakaatsuko",
+    "type": "exchange",
+    "note": "具体美術協会の仲間"
+  },
+  {
+    "source": "foujita",
+    "target": "yoshihara",
+    "type": "exchange",
+    "note": "作品に独創性を求める助言を受けたとされる"
+  },
+  {
+    "source": "domon",
+    "target": "tomatsu",
+    "type": "exchange",
+    "note": "雑誌の企画でそれぞれ広島と長崎を撮り、写真集にまとめられた"
+  },
+  {
+    "source": "domon",
+    "target": "kamekura",
+    "type": "exchange",
+    "note": "親友で、写真集の装幀も手がけた"
+  },
+  {
+    "source": "tomatsu",
+    "target": "moriyama",
+    "type": "influence",
+    "note": "写真家を志し、路上に向かう大きな刺激となった"
+  },
+  {
+    "source": "tomatsu",
+    "target": "araki",
+    "type": "exchange",
+    "note": "1974年に写真学校「WORKSHOP」をともに開いた"
+  },
+  {
+    "source": "moriyama",
+    "target": "araki",
+    "type": "exchange",
+    "note": "雑誌『プロヴォーク』前後から並走し、共著も刊行した"
+  },
+  {
+    "source": "warhol",
+    "target": "moriyama",
+    "type": "influence",
+    "note": "複製と反復の考え方に刺激を受けた"
+  },
+  {
+    "source": "kudo",
+    "target": "akasegawa",
+    "type": "exchange",
+    "note": "読売アンデパンダン展の時期の同世代"
+  },
+  {
+    "source": "yokoo",
+    "target": "ichiyanagi",
+    "type": "exchange",
+    "note": "《オペラ横尾忠則を歌う》が制作された"
+  },
+  {
+    "source": "yokoo",
+    "target": "hosono",
+    "type": "exchange",
+    "note": "インド旅行をともにし、共作を発表した"
+  },
+  {
+    "source": "duchamp",
+    "target": "sugimoto",
+    "type": "influence",
+    "note": "《大ガラス》などを主題に作品を制作した"
+  },
+  {
+    "source": "corbusier",
+    "target": "sugimoto",
+    "type": "influence",
+    "note": "サヴォア邸などを撮影し、近代建築の連作を制作した"
+  },
+  {
+    "source": "judd",
+    "target": "sugimoto",
+    "type": "influence",
+    "note": "ミニマル・アートを踏まえた構成に影響を受けた"
+  },
+  {
+    "source": "sekine",
+    "target": "leeufan",
+    "type": "exchange",
+    "note": "《位相―大地》を李が論じ、もの派の理論が形づくられた"
+  },
+  {
+    "source": "leeufan",
+    "target": "suga",
+    "type": "exchange",
+    "note": "もの派の中心作家として並走した"
+  },
+  {
+    "source": "sekine",
+    "target": "suga",
+    "type": "exchange",
+    "note": "多摩美術大学で学んだもの派の仲間"
+  },
+  {
+    "source": "ando",
+    "target": "leeufan",
+    "type": "exchange",
+    "note": "直島の李禹煥美術館を設計した"
+  },
+  {
+    "source": "ando",
+    "target": "sugimoto",
+    "type": "exchange",
+    "note": "直島などで協働した"
+  },
+  {
+    "source": "kusama",
+    "target": "murakami",
+    "type": "influence",
+    "note": "海外で評価された先駆者として影響を認めた"
+  },
+  {
+    "source": "murakami",
+    "target": "nara",
+    "type": "exchange",
+    "note": "1998年に米国でともに客員教授を務めた"
+  },
+  {
+    "source": "vangogh",
+    "target": "hockney",
+    "type": "influence",
+    "note": "風景の色彩と描き方に敬意を示し、二人展も開かれた"
+  },
+  {
+    "source": "hokusai",
+    "target": "hockney",
+    "type": "influence",
+    "note": "雨や水の描写に浮世絵への関心がみえる"
+  },
+  {
+    "source": "kanoeitoku",
+    "target": "aida",
+    "type": "influence",
+    "note": "洛中洛外図の形式を《紐育空爆之図》に転用した"
+  },
+  {
+    "source": "sesshu",
+    "target": "hogai",
+    "type": "influence",
+    "note": "雪舟の水墨画を研究した"
+  },
+  {
+    "source": "kanoeitoku",
+    "target": "hogai",
+    "type": "influence",
+    "note": "狩野派の系譜の先達"
+  },
+  {
+    "source": "machaut",
+    "target": "stravinsky",
+    "type": "influence",
+    "note": "《ミサ曲》との響きの近さが比較される"
+  },
+  {
+    "source": "unkei",
+    "target": "kaikei",
+    "type": "exchange",
+    "note": "東大寺南大門の金剛力士立像をともに造った"
+  },
+  {
+    "source": "unkei",
+    "target": "koun",
+    "type": "influence",
+    "note": "仏師の伝統の源流にあたる"
+  },
+  {
+    "source": "unkei",
+    "target": "kotaro",
+    "type": "influence",
+    "note": "日本彫刻の優れた先例として論じた"
+  },
+  {
+    "source": "unkei",
+    "target": "domon",
+    "type": "influence",
+    "note": "鎌倉彫刻を『古寺巡礼』で撮影した"
+  },
+  {
+    "source": "bernini",
+    "target": "rodin",
+    "type": "influence",
+    "note": "劇的な動きの彫刻の先行者として比較される"
+  },
+  {
+    "source": "michelangelo",
+    "target": "bernini",
+    "type": "influence",
+    "note": "古典と並ぶ手本として意識した"
+  },
+  {
+    "source": "verdi",
+    "target": "wagner",
+    "type": "exchange",
+    "note": "同年生まれでオペラの両極とされたが、会うことはなかった"
+  },
+  {
+    "source": "tchaikovsky",
+    "target": "stravinsky",
+    "type": "influence",
+    "note": "《妖精の口づけ》で音楽を引用し、敬意を表した"
+  },
+  {
+    "source": "tchaikovsky",
+    "target": "brahms",
+    "type": "exchange",
+    "note": "1888年にライプツィヒで会った"
+  },
+  {
+    "source": "tchaikovsky",
+    "target": "mahler",
+    "type": "exchange",
+    "note": "1892年、ハンブルクでマーラーが《オネーギン》を指揮し、その力量を称えた"
+  },
+  {
+    "source": "rembrandt",
+    "target": "vermeer",
+    "type": "influence",
+    "note": "弟子ファブリティウスがデルフトで活動し、つながりが論じられる"
+  },
+  {
+    "source": "cimabue",
+    "target": "giotto",
+    "type": "teacher",
+    "note": "ヴァザーリ以来、師と伝えられる"
+  },
+  {
+    "source": "cimabue",
+    "target": "duccio",
+    "type": "influence",
+    "note": "初期の聖母像に影響が指摘される"
+  },
+  {
+    "source": "giotto",
+    "target": "duccio",
+    "type": "exchange",
+    "note": "フィレンツェとシエナで新しい絵画を同時期に開いた"
+  },
+  {
+    "source": "giotto",
+    "target": "fraangelico",
+    "type": "influence",
+    "note": "簡潔な人物と空間の伝統を受け継いだ"
+  },
+  {
+    "source": "masaccio",
+    "target": "fraangelico",
+    "type": "influence",
+    "note": "遠近法と量感を早くから取り入れた"
+  },
+  {
+    "source": "masaccio",
+    "target": "piero",
+    "type": "influence",
+    "note": "光と堅固な人体の表現を受け継いだ"
+  },
+  {
+    "source": "muqi",
+    "target": "tohaku",
+    "type": "influence",
+    "note": "大徳寺の《観音猿鶴図》に学び、水墨を深めた"
+  },
+  {
+    "source": "muqi",
+    "target": "sesson",
+    "type": "influence",
+    "note": "日本に伝わった宋元画の表現に学んだ"
+  },
+  {
+    "source": "muqi",
+    "target": "taikan",
+    "type": "influence",
+    "note": "朦朧とした空気表現の源の一つとして研究された"
+  },
+  {
+    "source": "bada",
+    "target": "shitao",
+    "type": "exchange",
+    "note": "同じ明の王族の末裔で、書簡と合作で交わった"
+  },
+  {
+    "source": "bada",
+    "target": "qibaishi",
+    "type": "influence",
+    "note": "省略の極まった花鳥に深く学んだ"
+  },
+  {
+    "source": "shitao",
+    "target": "qibaishi",
+    "type": "influence",
+    "note": "自然から直接描く姿勢を敬った"
+  },
+  {
+    "source": "shitao",
+    "target": "tessai",
+    "type": "influence",
+    "note": "明末清初の文人画に学んだ"
+  },
+  {
+    "source": "josquin",
+    "target": "palestrina",
+    "type": "influence",
+    "note": "模倣的な対位法の伝統を受け継いだ"
+  },
+  {
+    "source": "palestrina",
+    "target": "bach",
+    "type": "influence",
+    "note": "晩年に《ミサ・シネ・ノミネ》を筆写し、編曲した"
+  },
+  {
+    "source": "palestrina",
+    "target": "monteverdi",
+    "type": "influence",
+    "note": "宗教曲で旧様式を踏まえ、その規範を意識した"
+  },
+  {
+    "source": "dowland",
+    "target": "purcell",
+    "type": "influence",
+    "note": "英語の歌に感情を託す伝統の先達となった"
+  },
+  {
+    "source": "dowland",
+    "target": "britten",
+    "type": "influence",
+    "note": "歌曲をもとに《ラクリメ》を書いた"
+  },
+  {
+    "source": "brunelleschi",
+    "target": "donatello",
+    "type": "exchange",
+    "note": "ともにローマで古代遺跡を調べた友人と伝わる"
+  },
+  {
+    "source": "brunelleschi",
+    "target": "masaccio",
+    "type": "influence",
+    "note": "線遠近法を《聖三位一体》に応用した"
+  },
+  {
+    "source": "brunelleschi",
+    "target": "michelangelo",
+    "type": "influence",
+    "note": "サン・ピエトロ大聖堂の円蓋を設計する際の手本となった"
+  },
+  {
+    "source": "donatello",
+    "target": "mantegna",
+    "type": "influence",
+    "note": "パドヴァに残した彫刻が硬質な人体表現の源となった"
+  },
+  {
+    "source": "mantegna",
+    "target": "bellini",
+    "type": "exchange",
+    "note": "義兄弟で、初期には互いに刺激し合った"
+  },
+  {
+    "source": "mantegna",
+    "target": "durer",
+    "type": "influence",
+    "note": "版画を模写し、古代の表現を学んだ"
+  },
+  {
+    "source": "bellini",
+    "target": "giorgione",
+    "type": "teacher",
+    "note": "ヴェネツィアの工房で学んだとされる"
+  },
+  {
+    "source": "bellini",
+    "target": "titian",
+    "type": "teacher",
+    "note": "ヴェネツィアの工房で学んだ"
+  },
+  {
+    "source": "bellini",
+    "target": "durer",
+    "type": "exchange",
+    "note": "ヴェネツィアで会い、手紙でその技量を称えた"
+  },
+  {
+    "source": "giorgione",
+    "target": "titian",
+    "type": "exchange",
+    "note": "ともに壁画を手がけ、未完の作品をティツィアーノが仕上げた"
+  },
+  {
+    "source": "giorgione",
+    "target": "manet",
+    "type": "influence",
+    "note": "《田園の奏楽》（現在はティツィアーノ作とする説が有力）が《草上の昼食》の着想源となった"
+  },
+  {
+    "source": "vaneyck",
+    "target": "weyden",
+    "type": "influence",
+    "note": "初期ネーデルラント絵画の細密描写を共有し、感情表現へ展開した"
+  },
+  {
+    "source": "vaneyck",
+    "target": "bellini",
+    "type": "influence",
+    "note": "北方の油彩技法が伝わり、ヴェネツィア絵画を変えた"
+  },
+  {
+    "source": "weyden",
+    "target": "durer",
+    "type": "influence",
+    "note": "北方の祭壇画の伝統として学んだ"
+  },
+  {
+    "source": "durer",
+    "target": "grunewald",
+    "type": "exchange",
+    "note": "同じ時代のドイツで対照的な宗教画を描いた"
+  },
+  {
+    "source": "durer",
+    "target": "cranach",
+    "type": "exchange",
+    "note": "同世代の画家で、版画でも影響を与えた"
+  },
+  {
+    "source": "grunewald",
+    "target": "picasso",
+    "type": "influence",
+    "note": "《イーゼンハイム祭壇画》をもとに磔刑の素描を描いた"
+  },
+  {
+    "source": "grunewald",
+    "target": "dix",
+    "type": "influence",
+    "note": "祭壇画の形式と傷ついた肉体の描写に学んだ"
+  },
+  {
+    "source": "grunewald",
+    "target": "johns",
+    "type": "influence",
+    "note": "祭壇画の輪郭をなぞり、作品に組み込んだ"
+  },
+  {
+    "source": "cranach",
+    "target": "picasso",
+    "type": "influence",
+    "note": "作品をもとに版画の連作を制作した"
+  },
+  {
+    "source": "leonardo",
+    "target": "pontormo",
+    "type": "teacher",
+    "note": "若い頃に一時学んだとヴァザーリが伝える"
+  },
+  {
+    "source": "michelangelo",
+    "target": "pontormo",
+    "type": "influence",
+    "note": "下絵を託され、人体表現にも影響を受けた"
+  },
+  {
+    "source": "durer",
+    "target": "pontormo",
+    "type": "influence",
+    "note": "版画の構図を壁画に取り入れた"
+  },
+  {
+    "source": "titian",
+    "target": "tintoretto",
+    "type": "teacher",
+    "note": "短期間工房にいたが、すぐに去ったと伝わる"
+  },
+  {
+    "source": "michelangelo",
+    "target": "tintoretto",
+    "type": "influence",
+    "note": "「ミケランジェロの素描とティツィアーノの色彩」を目標にしたと伝わる"
+  },
+  {
+    "source": "titian",
+    "target": "veronese",
+    "type": "influence",
+    "note": "ヴェネツィア派の色彩を受け継いだ"
+  },
+  {
+    "source": "tintoretto",
+    "target": "elgreco",
+    "type": "influence",
+    "note": "ヴェネツィアで劇的な光と引き伸ばされた人体に触れた"
+  },
+  {
+    "source": "tintoretto",
+    "target": "veronese",
+    "type": "exchange",
+    "note": "ヴェネツィアの公的な仕事をめぐって競い合った"
+  },
+  {
+    "source": "veronese",
+    "target": "tiepolo",
+    "type": "influence",
+    "note": "明るい色彩と壮麗な祝祭の場面を受け継いだ"
+  },
+  {
+    "source": "veronese",
+    "target": "delacroix",
+    "type": "influence",
+    "note": "色彩の手本として研究した"
+  },
+  {
+    "source": "arcimboldo",
+    "target": "dali",
+    "type": "influence",
+    "note": "二重像の先駆者として注目した"
+  },
+  {
+    "source": "michelangelo",
+    "target": "sofonisba",
+    "type": "exchange",
+    "note": "若い頃に素描を送り、助言を受けた"
+  },
+  {
+    "source": "sofonisba",
+    "target": "vandyck",
+    "type": "exchange",
+    "note": "晩年の1624年に訪ね、肖像を素描した"
+  },
+  {
+    "source": "raphael",
+    "target": "poussin",
+    "type": "influence",
+    "note": "古典的な構成の手本とした"
+  },
+  {
+    "source": "titian",
+    "target": "poussin",
+    "type": "influence",
+    "note": "初期に色彩と神話画を研究した"
+  },
+  {
+    "source": "poussin",
+    "target": "david",
+    "type": "influence",
+    "note": "古典主義の規範となった"
+  },
+  {
+    "source": "poussin",
+    "target": "cezanne",
+    "type": "influence",
+    "note": "自然に基づいて古典的な構成をやり直すことを目指した"
+  },
+  {
+    "source": "poussin",
+    "target": "ingres",
+    "type": "influence",
+    "note": "古典的な構図の手本として敬った"
+  },
+  {
+    "source": "poussin",
+    "target": "picasso",
+    "type": "influence",
+    "note": "《パンの勝利》をもとに制作した"
+  },
+  {
+    "source": "poussin",
+    "target": "lorrain",
+    "type": "exchange",
+    "note": "ローマで暮らし、ともに郊外で写生した"
+  },
+  {
+    "source": "lorrain",
+    "target": "turner",
+    "type": "influence",
+    "note": "作品と並べて展示するよう遺贈するほど敬った"
+  },
+  {
+    "source": "lorrain",
+    "target": "constable",
+    "type": "influence",
+    "note": "最も完全な風景画家と称えた"
+  },
+  {
+    "source": "caravaggio",
+    "target": "latour",
+    "type": "influence",
+    "note": "明暗の表現がフランスで静かな夜の絵へと変わった"
+  },
+  {
+    "source": "rubens",
+    "target": "vandyck",
+    "type": "teacher",
+    "note": "アントウェルペンの工房で主任助手を務めた"
+  },
+  {
+    "source": "titian",
+    "target": "vandyck",
+    "type": "influence",
+    "note": "イタリアで肖像の色彩と気品を学んだ"
+  },
+  {
+    "source": "vandyck",
+    "target": "gainsborough",
+    "type": "influence",
+    "note": "肖像の衣装と優雅さを生涯手本とした"
+  },
+  {
+    "source": "hals",
+    "target": "manet",
+    "type": "influence",
+    "note": "素早い筆致を称え、画風に取り入れた"
+  },
+  {
+    "source": "hals",
+    "target": "vangogh",
+    "type": "influence",
+    "note": "黒の豊かさを手紙で称えた"
+  },
+  {
+    "source": "ruisdael",
+    "target": "constable",
+    "type": "influence",
+    "note": "作品を模写し、空と雲の描写に学んだ"
+  },
+  {
+    "source": "ruisdael",
+    "target": "gainsborough",
+    "type": "influence",
+    "note": "初期の風景画の手本となった"
+  },
+  {
+    "source": "lully",
+    "target": "rameau",
+    "type": "influence",
+    "note": "宮廷歌劇の伝統を受け継ぎ、和声で刷新した"
+  },
+  {
+    "source": "lully",
+    "target": "bach",
+    "type": "influence",
+    "note": "フランス風序曲の様式を管弦楽組曲に取り入れた"
+  },
+  {
+    "source": "lully",
+    "target": "purcell",
+    "type": "influence",
+    "note": "フランス風の舞曲と序曲を劇音楽に取り入れた"
+  },
+  {
+    "source": "purcell",
+    "target": "handel",
+    "type": "influence",
+    "note": "英語の宗教音楽と祝典音楽の先達となった"
+  },
+  {
+    "source": "purcell",
+    "target": "britten",
+    "type": "influence",
+    "note": "主題による《青少年のための管弦楽入門》を書いた"
+  },
+  {
+    "source": "scarlatti",
+    "target": "handel",
+    "type": "exchange",
+    "note": "1709年ごろローマで鍵盤の腕を競ったと伝わる"
+  },
+  {
+    "source": "scarlatti",
+    "target": "brahms",
+    "type": "influence",
+    "note": "手稿と楽譜を収集し、研究した"
+  },
+  {
+    "source": "rameau",
+    "target": "debussy",
+    "type": "influence",
+    "note": "《ラモーをたたえて》を書いた"
+  },
+  {
+    "source": "rubens",
+    "target": "boucher",
+    "type": "influence",
+    "note": "豊かな裸婦と色彩を受け継いだ"
+  },
+  {
+    "source": "watteau",
+    "target": "boucher",
+    "type": "influence",
+    "note": "若い頃に作品を版画に写した"
+  },
+  {
+    "source": "boucher",
+    "target": "fragonard",
+    "type": "teacher",
+    "note": "ローマ賞を目指す時期に指導した"
+  },
+  {
+    "source": "chardin",
+    "target": "fragonard",
+    "type": "teacher",
+    "note": "ごく短い間アトリエで学んだ"
+  },
+  {
+    "source": "boucher",
+    "target": "renoir",
+    "type": "influence",
+    "note": "《水浴のディアナ》を最初に心を奪われた絵と語った"
+  },
+  {
+    "source": "chardin",
+    "target": "cezanne",
+    "type": "influence",
+    "note": "静物に向き合う先達として研究した"
+  },
+  {
+    "source": "chardin",
+    "target": "manet",
+    "type": "influence",
+    "note": "静物画の抑えた色彩に学んだ"
+  },
+  {
+    "source": "chardin",
+    "target": "matisse",
+    "type": "influence",
+    "note": "ルーヴルで静物画を模写した"
+  },
+  {
+    "source": "chardin",
+    "target": "soutine",
+    "type": "influence",
+    "note": "《赤エイ》をもとに静物を描いた"
+  },
+  {
+    "source": "tiepolo",
+    "target": "goya",
+    "type": "influence",
+    "note": "マドリードの宮廷で作品に接し、装飾画と版画に学んだ"
+  },
+  {
+    "source": "canaletto",
+    "target": "turner",
+    "type": "influence",
+    "note": "ヴェネツィアを描く絵の中に敬意を込めてその姿を描いた"
+  },
+  {
+    "source": "bruegel",
+    "target": "hogarth",
+    "type": "influence",
+    "note": "庶民の姿を通した風刺の先例となった"
+  },
+  {
+    "source": "hogarth",
+    "target": "hockney",
+    "type": "influence",
+    "note": "《放蕩一代記》をもとに版画集と舞台美術を手がけた"
+  },
+  {
+    "source": "hogarth",
+    "target": "whistler",
+    "type": "influence",
+    "note": "少年期に版画に親しみ、生涯敬った"
+  },
+  {
+    "source": "gainsborough",
+    "target": "constable",
+    "type": "influence",
+    "note": "故郷サフォークの風景を描いた先達として愛した"
+  },
+  {
+    "source": "raphael",
+    "target": "vigee",
+    "type": "influence",
+    "note": "自画像や母子像の構図の手本とした"
+  },
+  {
+    "source": "rubens",
+    "target": "vigee",
+    "type": "influence",
+    "note": "《麦わら帽子の自画像》で光の効果に応えた"
+  },
+  {
+    "source": "raphael",
+    "target": "kauffman",
+    "type": "influence",
+    "note": "イタリアで古典の構成を学んだ"
+  },
+  {
+    "source": "canova",
+    "target": "kauffman",
+    "type": "exchange",
+    "note": "ローマの友人で、その葬儀を取り仕切った"
+  },
+  {
+    "source": "michelangelo",
+    "target": "gericault",
+    "type": "influence",
+    "note": "イタリアで力強い人体表現に打たれた"
+  },
+  {
+    "source": "caravaggio",
+    "target": "gericault",
+    "type": "influence",
+    "note": "劇的な明暗を手本とし、作品を模写した"
+  },
+  {
+    "source": "gericault",
+    "target": "delacroix",
+    "type": "exchange",
+    "note": "年上の友人で、《メデューズ号の筏》のモデルも務めた"
+  },
+  {
+    "source": "gericault",
+    "target": "courbet",
+    "type": "influence",
+    "note": "同時代の出来事を大画面で描く先例となった"
+  },
+  {
+    "source": "beethoven",
+    "target": "weber",
+    "type": "exchange",
+    "note": "《魔弾の射手》の作曲家を1823年に温かく迎えた"
+  },
+  {
+    "source": "weber",
+    "target": "wagner",
+    "type": "influence",
+    "note": "少年期に憧れ、ドイツ語オペラの手本とした"
+  },
+  {
+    "source": "weber",
+    "target": "berlioz",
+    "type": "influence",
+    "note": "管弦楽の色彩に熱中し、《魔弾の射手》の上演にも関わった"
+  },
+  {
+    "source": "mozart",
+    "target": "rossini",
+    "type": "influence",
+    "note": "深く敬い、若い頃からその作品を研究した"
+  },
+  {
+    "source": "rossini",
+    "target": "verdi",
+    "type": "influence",
+    "note": "没後、追悼のミサ曲を呼びかけた"
+  },
+  {
+    "source": "rossini",
+    "target": "paganini",
+    "type": "exchange",
+    "note": "親しい友人で、旋律をもとに変奏曲を書いた"
+  },
+  {
+    "source": "rossini",
+    "target": "chopin",
+    "type": "influence",
+    "note": "旋律の歌わせ方にイタリア・オペラの影響がみられる"
+  },
+  {
+    "source": "paganini",
+    "target": "liszt",
+    "type": "influence",
+    "note": "1830年代に演奏を聴き、ピアノで匹敵する技巧を目指した"
+  },
+  {
+    "source": "paganini",
+    "target": "schumann",
+    "type": "influence",
+    "note": "演奏に衝撃を受け、奇想曲をピアノに編曲した"
+  },
+  {
+    "source": "paganini",
+    "target": "berlioz",
+    "type": "exchange",
+    "note": "《イタリアのハロルド》作曲のきっかけとなり、多額の援助もした"
+  },
+  {
+    "source": "paganini",
+    "target": "brahms",
+    "type": "influence",
+    "note": "奇想曲の主題による変奏曲を書いた"
+  },
+  {
+    "source": "paganini",
+    "target": "rachmaninoff",
+    "type": "influence",
+    "note": "奇想曲の主題による狂詩曲を書いた"
+  },
+  {
+    "source": "bach",
+    "target": "mendelssohn",
+    "type": "influence",
+    "note": "1829年に《マタイ受難曲》を復活上演した"
+  },
+  {
+    "source": "mendelssohn",
+    "target": "fanny",
+    "type": "exchange",
+    "note": "姉弟で、互いの作品に助言し合った"
+  },
+  {
+    "source": "bach",
+    "target": "fanny",
+    "type": "influence",
+    "note": "少女時代に《平均律》の前奏曲を暗譜した"
+  },
+  {
+    "source": "mendelssohn",
+    "target": "schumann",
+    "type": "exchange",
+    "note": "ライプツィヒの友人で、交響曲第1番を初演した"
+  },
+  {
+    "source": "mendelssohn",
+    "target": "claraschumann",
+    "type": "exchange",
+    "note": "ライプツィヒで共演を重ねた"
+  },
+  {
+    "source": "mendelssohn",
+    "target": "chopin",
+    "type": "exchange",
+    "note": "友人で、1830年代に行き来した"
+  },
+  {
+    "source": "mendelssohn",
+    "target": "berlioz",
+    "type": "exchange",
+    "note": "ローマで知り合い、のちに指揮棒を交換した"
+  },
+  {
+    "source": "strauss2",
+    "target": "brahms",
+    "type": "exchange",
+    "note": "親しい友人で、《美しく青きドナウ》の作者でないことを惜しむ言葉を残した"
+  },
+  {
+    "source": "strauss2",
+    "target": "schoenberg",
+    "type": "influence",
+    "note": "《皇帝円舞曲》などを室内楽に編曲した"
+  },
+  {
+    "source": "wagner",
+    "target": "bruckner",
+    "type": "influence",
+    "note": "深く崇拝し、交響曲第3番を献呈した"
+  },
+  {
+    "source": "bruckner",
+    "target": "mahler",
+    "type": "exchange",
+    "note": "ウィーンで講義を聴き、交響曲第3番のピアノ編曲にも加わった"
+  },
+  {
+    "source": "bruckner",
+    "target": "brahms",
+    "type": "exchange",
+    "note": "支持者どうしがウィーンの音楽界を二分した"
+  },
+  {
+    "source": "bizet",
+    "target": "tchaikovsky",
+    "type": "influence",
+    "note": "1876年にパリで《カルメン》を聴き、絶賛した"
+  },
+  {
+    "source": "bizet",
+    "target": "puccini",
+    "type": "influence",
+    "note": "日常の情熱を描くオペラの先駆けとなった"
+  },
+  {
+    "source": "liszt",
+    "target": "saintsaens",
+    "type": "exchange",
+    "note": "オペラ《サムソンとデリラ》の初演を後押しした"
+  },
+  {
+    "source": "saintsaens",
+    "target": "faure",
+    "type": "teacher",
+    "note": "ニデルメイエール校で教え、生涯の友人となった"
+  },
+  {
+    "source": "faure",
+    "target": "ravel",
+    "type": "teacher",
+    "note": "パリ音楽院で作曲を教えた"
+  },
+  {
+    "source": "brahms",
+    "target": "dvorak",
+    "type": "exchange",
+    "note": "才能を認めて出版社に紹介し、友人となった"
+  },
+  {
+    "source": "wagner",
+    "target": "dvorak",
+    "type": "influence",
+    "note": "若い頃に指揮を受け、初期作品に影響がみられる"
+  },
+  {
+    "source": "schumann",
+    "target": "grieg",
+    "type": "influence",
+    "note": "ピアノ協奏曲や歌曲の手本となった"
+  },
+  {
+    "source": "liszt",
+    "target": "grieg",
+    "type": "exchange",
+    "note": "ローマでピアノ協奏曲を初見で弾き、励ました"
+  },
+  {
+    "source": "grieg",
+    "target": "ravel",
+    "type": "influence",
+    "note": "近代フランス音楽への影響を自ら認めた"
+  },
+  {
+    "source": "grieg",
+    "target": "tchaikovsky",
+    "type": "exchange",
+    "note": "1888年にライプツィヒで会い、友人となった"
+  },
+  {
+    "source": "rimsky",
+    "target": "mussorgsky",
+    "type": "exchange",
+    "note": "五人組の仲間で一時同居し、没後に遺作を整えた"
+  },
+  {
+    "source": "rimsky",
+    "target": "stravinsky",
+    "type": "teacher",
+    "note": "個人指導で管弦楽法を教えた"
+  },
+  {
+    "source": "rimsky",
+    "target": "prokofiev",
+    "type": "teacher",
+    "note": "サンクトペテルブルク音楽院で管弦楽法を教えた"
+  },
+  {
+    "source": "berlioz",
+    "target": "rimsky",
+    "type": "influence",
+    "note": "管弦楽法の先達として研究した"
+  },
+  {
+    "source": "tchaikovsky",
+    "target": "rachmaninoff",
+    "type": "influence",
+    "note": "若い才能を励まし、作風にも深い影響を与えた"
+  },
+  {
+    "source": "verdi",
+    "target": "puccini",
+    "type": "influence",
+    "note": "《アイーダ》の上演に接し、オペラを志した"
+  },
+  {
+    "source": "debussy",
+    "target": "puccini",
+    "type": "influence",
+    "note": "《ペレアスとメリザンド》を高く評価し、和声に影響を受けた"
+  },
+  {
+    "source": "wagner",
+    "target": "richardstrauss",
+    "type": "influence",
+    "note": "楽劇の語法を受け継いだ"
+  },
+  {
+    "source": "mahler",
+    "target": "richardstrauss",
+    "type": "exchange",
+    "note": "互いの作品を指揮し合った友人で好敵手だった"
+  },
+  {
+    "source": "richardstrauss",
+    "target": "schoenberg",
+    "type": "exchange",
+    "note": "早くから才能を認め、仕事を紹介した"
+  },
+  {
+    "source": "richardstrauss",
+    "target": "bartok",
+    "type": "influence",
+    "note": "1902年に《ツァラトゥストラ》を聴き、作曲を再開した"
+  },
+  {
+    "source": "mahler",
+    "target": "sibelius",
+    "type": "exchange",
+    "note": "1907年にヘルシンキで会い、交響曲のあり方を語り合った"
+  },
+  {
+    "source": "rachmaninoff",
+    "target": "stravinsky",
+    "type": "exchange",
+    "note": "亡命後のカリフォルニアで交流した"
+  },
+  {
+    "source": "prokofiev",
+    "target": "shostakovich",
+    "type": "exchange",
+    "note": "ソ連時代の二大作曲家として意識し合った"
+  },
+  {
+    "source": "prokofiev",
+    "target": "matisse",
+    "type": "exchange",
+    "note": "ピアノを弾く肖像を描いた"
+  },
+  {
+    "source": "schoenberg",
+    "target": "webern",
+    "type": "teacher",
+    "note": "1904年から作曲を学んだ"
+  },
+  {
+    "source": "schoenberg",
+    "target": "berg",
+    "type": "teacher",
+    "note": "1904年から作曲を学んだ"
+  },
+  {
+    "source": "mahler",
+    "target": "berg",
+    "type": "influence",
+    "note": "交響曲に深く傾倒した"
+  },
+  {
+    "source": "webern",
+    "target": "boulez",
+    "type": "influence",
+    "note": "戦後のセリー音楽の出発点とした"
+  },
+  {
+    "source": "webern",
+    "target": "stockhausen",
+    "type": "influence",
+    "note": "点描的な書法の出発点とした"
+  },
+  {
+    "source": "berg",
+    "target": "britten",
+    "type": "influence",
+    "note": "若い頃に学ぶことを望んだ"
+  },
+  {
+    "source": "debussy",
+    "target": "varese",
+    "type": "exchange",
+    "note": "若い頃に親交を結び、励まされた"
+  },
+  {
+    "source": "varese",
+    "target": "xenakis",
+    "type": "exchange",
+    "note": "1958年のフィリップス館で音楽と建築をともに担った"
+  },
+  {
+    "source": "varese",
+    "target": "corbusier",
+    "type": "exchange",
+    "note": "フィリップス館のために《ポエム・エレクトロニク》を書いた"
+  },
+  {
+    "source": "varese",
+    "target": "parker",
+    "type": "exchange",
+    "note": "晩年に作曲を学びたいと申し出られた"
+  },
+  {
+    "source": "britten",
+    "target": "shostakovich",
+    "type": "exchange",
+    "note": "親友で、交響曲第14番を献呈された"
+  },
+  {
+    "source": "bartok",
+    "target": "ligeti",
+    "type": "influence",
+    "note": "初期作品の最も大きな手本となった"
+  },
+  {
+    "source": "stockhausen",
+    "target": "ligeti",
+    "type": "exchange",
+    "note": "1957年にケルンで迎え、電子音楽を学ぶ場を提供した"
+  },
+  {
+    "source": "ligeti",
+    "target": "reich",
+    "type": "influence",
+    "note": "《自画像》にライヒとライリーの名を冠した"
+  },
+  {
+    "source": "britten",
+    "target": "part",
+    "type": "influence",
+    "note": "訃報に接し《ベンジャミン・ブリテンへの追悼歌》を書いた"
+  },
+  {
+    "source": "terryriley",
+    "target": "reich",
+    "type": "exchange",
+    "note": "《In C》の初演に参加した"
+  },
+  {
+    "source": "coltrane",
+    "target": "terryriley",
+    "type": "influence",
+    "note": "モードに基づく長い即興に影響を受けた"
+  },
+  {
+    "source": "terryriley",
+    "target": "glass",
+    "type": "influence",
+    "note": "反復による作曲の先行者となった"
+  },
+  {
+    "source": "goya",
+    "target": "daumier",
+    "type": "influence",
+    "note": "社会を見つめる版画の先達となった"
+  },
+  {
+    "source": "daumier",
+    "target": "degas",
+    "type": "influence",
+    "note": "多数の版画を収集した"
+  },
+  {
+    "source": "daumier",
+    "target": "vangogh",
+    "type": "influence",
+    "note": "素描と版画を称え、《酒飲みたち》を模写した"
+  },
+  {
+    "source": "daumier",
+    "target": "millet",
+    "type": "exchange",
+    "note": "パリとバルビゾンの画家の間で親交があった"
+  },
+  {
+    "source": "rembrandt",
+    "target": "repin",
+    "type": "influence",
+    "note": "肖像の明暗と心理描写に学んだ"
+  },
+  {
+    "source": "velazquez",
+    "target": "repin",
+    "type": "influence",
+    "note": "深く敬い、作品を模写した"
+  },
+  {
+    "source": "rossetti",
+    "target": "burnejones",
+    "type": "teacher",
+    "note": "画家への道を導いた師であった"
+  },
+  {
+    "source": "morris",
+    "target": "burnejones",
+    "type": "exchange",
+    "note": "学生時代からの親友で、商会を共同で設立した"
+  },
+  {
+    "source": "botticelli",
+    "target": "burnejones",
+    "type": "influence",
+    "note": "優美な線と憂いのある人物に影響した"
+  },
+  {
+    "source": "burnejones",
+    "target": "beardsley",
+    "type": "influence",
+    "note": "画家になるよう励まし、初期の画風の手本となった"
+  },
+  {
+    "source": "utamaro",
+    "target": "beardsley",
+    "type": "influence",
+    "note": "浮世絵の線と平面性を取り入れた"
+  },
+  {
+    "source": "whistler",
+    "target": "beardsley",
+    "type": "influence",
+    "note": "《孔雀の間》の装飾に感化された"
+  },
+  {
+    "source": "beardsley",
+    "target": "klee",
+    "type": "influence",
+    "note": "若い頃の素描に影響がみられる"
+  },
+  {
+    "source": "beardsley",
+    "target": "yumeji",
+    "type": "influence",
+    "note": "世紀末の線描が大正の挿絵にも広まった"
+  },
+  {
+    "source": "velazquez",
+    "target": "sargent",
+    "type": "influence",
+    "note": "模写を通じて筆致を学んだ"
+  },
+  {
+    "source": "hals",
+    "target": "sargent",
+    "type": "influence",
+    "note": "1880年に模写し、素早い筆に学んだ"
+  },
+  {
+    "source": "monet",
+    "target": "sargent",
+    "type": "exchange",
+    "note": "友人で、制作中の姿を描いた"
+  },
+  {
+    "source": "rodin",
+    "target": "sargent",
+    "type": "exchange",
+    "note": "友人で、肖像を描いた"
+  },
+  {
+    "source": "homer",
+    "target": "hopper",
+    "type": "influence",
+    "note": "米国の具象絵画の先達となった"
+  },
+  {
+    "source": "degas",
+    "target": "hopper",
+    "type": "influence",
+    "note": "大胆な視角と室内の構図に学んだ"
+  },
+  {
+    "source": "renoir",
+    "target": "caillebotte",
+    "type": "exchange",
+    "note": "友人で遺言の執行人となり、コレクションを国に受け入れさせた"
+  },
+  {
+    "source": "monet",
+    "target": "caillebotte",
+    "type": "exchange",
+    "note": "友人として経済的に支えられた"
+  },
+  {
+    "source": "degas",
+    "target": "caillebotte",
+    "type": "exchange",
+    "note": "印象派展への参加を誘った"
+  },
+  {
+    "source": "monet",
+    "target": "sisley",
+    "type": "exchange",
+    "note": "グレールの画塾で出会った友人"
+  },
+  {
+    "source": "renoir",
+    "target": "sisley",
+    "type": "exchange",
+    "note": "友人で、共同生活をした時期もある"
+  },
+  {
+    "source": "corot",
+    "target": "sisley",
+    "type": "influence",
+    "note": "初期の風景画に影響した"
+  },
+  {
+    "source": "constable",
+    "target": "sisley",
+    "type": "influence",
+    "note": "空の描写に学んだ"
+  },
+  {
+    "source": "seurat",
+    "target": "signac",
+    "type": "exchange",
+    "note": "点描をともに発展させ、没後にその理論を広めた"
+  },
+  {
+    "source": "signac",
+    "target": "vangogh",
+    "type": "exchange",
+    "note": "1887年に郊外で並んで描き、アルルにも見舞った"
+  },
+  {
+    "source": "signac",
+    "target": "matisse",
+    "type": "exchange",
+    "note": "1904年に南仏へ招き、点描を伝えた"
+  },
+  {
+    "source": "monet",
+    "target": "signac",
+    "type": "influence",
+    "note": "1880年の展覧会を見て画家を志した"
+  },
+  {
+    "source": "gauguin",
+    "target": "bonnard",
+    "type": "influence",
+    "note": "ナビ派の出発点となった"
+  },
+  {
+    "source": "hokusai",
+    "target": "bonnard",
+    "type": "influence",
+    "note": "浮世絵に熱中し、装飾的な構図に生かした"
+  },
+  {
+    "source": "bonnard",
+    "target": "matisse",
+    "type": "exchange",
+    "note": "長年の友人で、手紙を交わした"
+  },
+  {
+    "source": "monet",
+    "target": "bonnard",
+    "type": "exchange",
+    "note": "近所に住み、互いに行き来した"
+  },
+  {
+    "source": "lautrec",
+    "target": "bonnard",
+    "type": "exchange",
+    "note": "ポスター制作で刺激し合った"
+  },
+  {
+    "source": "gauguin",
+    "target": "maillol",
+    "type": "influence",
+    "note": "初期の絵画と工芸に影響を受けた"
+  },
+  {
+    "source": "rodin",
+    "target": "maillol",
+    "type": "exchange",
+    "note": "作品を高く評価し、支援した"
+  },
+  {
+    "source": "matisse",
+    "target": "maillol",
+    "type": "exchange",
+    "note": "南仏で知り合い、彫刻について語り合う友人となった"
+  },
+  {
+    "source": "maillol",
+    "target": "satochuryo",
+    "type": "influence",
+    "note": "フランス近代彫刻の静かな量感に学んだ"
+  },
+  {
+    "source": "bosch",
+    "target": "ensor",
+    "type": "influence",
+    "note": "怪物と群衆の系譜に連なる"
+  },
+  {
+    "source": "ensor",
+    "target": "nolde",
+    "type": "influence",
+    "note": "1911年に訪ね、仮面の表現に刺激を受けた"
+  },
+  {
+    "source": "ensor",
+    "target": "klee",
+    "type": "influence",
+    "note": "版画に親しみ、奇怪な人物に影響を受けた"
+  },
+  {
+    "source": "turner",
+    "target": "ensor",
+    "type": "influence",
+    "note": "光に溶ける風景に傾倒した"
+  },
+  {
+    "source": "bocklin",
+    "target": "chirico",
+    "type": "influence",
+    "note": "神話的で謎めいた風景に深く影響された"
+  },
+  {
+    "source": "bocklin",
+    "target": "rachmaninoff",
+    "type": "influence",
+    "note": "《死の島》をもとに交響詩を書いた"
+  },
+  {
+    "source": "bocklin",
+    "target": "ernst",
+    "type": "influence",
+    "note": "幻想的な風景の先達となった"
+  },
+  {
+    "source": "bocklin",
+    "target": "dali",
+    "type": "influence",
+    "note": "《死の島》を引用した作品を描いた"
+  },
+  {
+    "source": "vermeer",
+    "target": "hammershoi",
+    "type": "influence",
+    "note": "光の差す静かな室内画の先達となった"
+  },
+  {
+    "source": "whistler",
+    "target": "hammershoi",
+    "type": "influence",
+    "note": "《灰色と黒のアレンジメント》に応える母の肖像を描いた"
+  },
+  {
+    "source": "hokusai",
+    "target": "lalique",
+    "type": "influence",
+    "note": "宝飾に日本美術の植物や昆虫の意匠を取り入れた"
+  },
+  {
+    "source": "moreau",
+    "target": "rouault",
+    "type": "teacher",
+    "note": "国立美術学校の愛弟子で、のちに美術館の初代館長となった"
+  },
+  {
+    "source": "rouault",
+    "target": "matisse",
+    "type": "exchange",
+    "note": "モローの教室の同窓で、生涯の友人だった"
+  },
+  {
+    "source": "rouault",
+    "target": "umehara",
+    "type": "exchange",
+    "note": "フランス滞在を通じて親交があった"
+  },
+  {
+    "source": "rembrandt",
+    "target": "rouault",
+    "type": "influence",
+    "note": "光に満ちた宗教画に深く学んだ"
+  },
+  {
+    "source": "klimt",
+    "target": "kokoschka",
+    "type": "exchange",
+    "note": "1908年のクンストシャウで世に出る機会を与えた"
+  },
+  {
+    "source": "kokoschka",
+    "target": "schiele",
+    "type": "exchange",
+    "note": "ウィーンの表現主義を担う同世代の好敵手だった"
+  },
+  {
+    "source": "munch",
+    "target": "nolde",
+    "type": "influence",
+    "note": "色彩と版画の表現に影響した"
+  },
+  {
+    "source": "vangogh",
+    "target": "nolde",
+    "type": "influence",
+    "note": "激しい色彩と筆触に触発された"
+  },
+  {
+    "source": "nolde",
+    "target": "kirchner",
+    "type": "exchange",
+    "note": "1906年に「ブリュッケ」に加わった"
+  },
+  {
+    "source": "kandinsky",
+    "target": "marc",
+    "type": "exchange",
+    "note": "『青騎士』年刊誌をともに編集した"
+  },
+  {
+    "source": "vangogh",
+    "target": "marc",
+    "type": "influence",
+    "note": "色彩に精神的な意味を託す道を開いた"
+  },
+  {
+    "source": "delaunay",
+    "target": "marc",
+    "type": "influence",
+    "note": "1912年に訪ね、色彩の分割を取り入れた"
+  },
+  {
+    "source": "marc",
+    "target": "klee",
+    "type": "exchange",
+    "note": "親しい友人で、前線からも手紙を送った"
+  },
+  {
+    "source": "kandinsky",
+    "target": "munter",
+    "type": "teacher",
+    "note": "絵画学校で教え、長く生活をともにした"
+  },
+  {
+    "source": "munter",
+    "target": "klee",
+    "type": "exchange",
+    "note": "青騎士の友人で、肖像を描いた"
+  },
+  {
+    "source": "munch",
+    "target": "kollwitz",
+    "type": "influence",
+    "note": "版画による感情表現の先達となった"
+  },
+  {
+    "source": "rodin",
+    "target": "kollwitz",
+    "type": "exchange",
+    "note": "1904年のパリ滞在中に訪ねた"
+  },
+  {
+    "source": "kollwitz",
+    "target": "grosz",
+    "type": "exchange",
+    "note": "ベルリンで反戦の表現をともに担った"
+  },
+  {
+    "source": "picasso",
+    "target": "gris",
+    "type": "influence",
+    "note": "「洗濯船」の隣人として学び、肖像を描いた"
+  },
+  {
+    "source": "braque",
+    "target": "gris",
+    "type": "influence",
+    "note": "分析的キュビスムを受け継いだ"
+  },
+  {
+    "source": "gris",
+    "target": "rivera",
+    "type": "exchange",
+    "note": "パリのキュビスムの仲間"
+  },
+  {
+    "source": "cezanne",
+    "target": "leger",
+    "type": "influence",
+    "note": "1907年の回顧展に打たれ、画風を変えた"
+  },
+  {
+    "source": "rousseau",
+    "target": "leger",
+    "type": "influence",
+    "note": "明確な形と素朴な力を敬った"
+  },
+  {
+    "source": "leger",
+    "target": "corbusier",
+    "type": "exchange",
+    "note": "長年の友人で、建築と絵画をともに考えた"
+  },
+  {
+    "source": "leger",
+    "target": "calder",
+    "type": "exchange",
+    "note": "親友で、1931年の展覧会に序文を寄せた"
+  },
+  {
+    "source": "leger",
+    "target": "lichtenstein",
+    "type": "influence",
+    "note": "太い輪郭と平らな色面に学んだ"
+  },
+  {
+    "source": "delaunay",
+    "target": "soniadelaunay",
+    "type": "exchange",
+    "note": "1910年に結婚し、色彩の理論をともに深めた"
+  },
+  {
+    "source": "delaunay",
+    "target": "klee",
+    "type": "influence",
+    "note": "色彩論を翻訳し、抽象へ進む助けとした"
+  },
+  {
+    "source": "rousseau",
+    "target": "delaunay",
+    "type": "exchange",
+    "note": "友人で、晩年を支えた"
+  },
+  {
+    "source": "seurat",
+    "target": "delaunay",
+    "type": "influence",
+    "note": "色彩の同時対比を学んだ"
+  },
+  {
+    "source": "soniadelaunay",
+    "target": "chagall",
+    "type": "exchange",
+    "note": "パリのロシア出身者を含む交友圏で親しく交わった"
+  },
+  {
+    "source": "rembrandt",
+    "target": "soutine",
+    "type": "influence",
+    "note": "《皮を剥がれた牛》をもとに連作を描いた"
+  },
+  {
+    "source": "modigliani",
+    "target": "soutine",
+    "type": "exchange",
+    "note": "親友で、画商に紹介した"
+  },
+  {
+    "source": "soutine",
+    "target": "dekooning",
+    "type": "influence",
+    "note": "厚い絵具と肉体の描写を敬った"
+  },
+  {
+    "source": "chagall",
+    "target": "soutine",
+    "type": "exchange",
+    "note": "集合アトリエ「ラ・リューシュ」の住人どうし"
+  },
+  {
+    "source": "laurencin",
+    "target": "picasso",
+    "type": "exchange",
+    "note": "「洗濯船」に集う仲間だった"
+  },
+  {
+    "source": "laurencin",
+    "target": "braque",
+    "type": "exchange",
+    "note": "画塾の同窓で、前衛の仲間に紹介された"
+  },
+  {
+    "source": "laurencin",
+    "target": "rousseau",
+    "type": "exchange",
+    "note": "詩人アポリネールとともに肖像を描かれた"
+  },
+  {
+    "source": "picasso",
+    "target": "tatlin",
+    "type": "influence",
+    "note": "1914年にアトリエを訪ね、立体作品に衝撃を受けた"
+  },
+  {
+    "source": "tatlin",
+    "target": "malevich",
+    "type": "exchange",
+    "note": "ロシア前衛の主導権をめぐって激しく対立した"
+  },
+  {
+    "source": "tatlin",
+    "target": "rodchenko",
+    "type": "exchange",
+    "note": "展覧会に招き、構成主義をともに進めた"
+  },
+  {
+    "source": "rodchenko",
+    "target": "judd",
+    "type": "influence",
+    "note": "単色画と構成が戦後のミニマル・アートの先例とされる"
+  },
+  {
+    "source": "malevich",
+    "target": "rodchenko",
+    "type": "influence",
+    "note": "《白の上の白》に黒の連作で応えた"
+  },
+  {
+    "source": "arp",
+    "target": "ernst",
+    "type": "exchange",
+    "note": "1914年に出会った生涯の友人"
+  },
+  {
+    "source": "arp",
+    "target": "miro",
+    "type": "exchange",
+    "note": "パリのアトリエの隣人だった"
+  },
+  {
+    "source": "arp",
+    "target": "kandinsky",
+    "type": "exchange",
+    "note": "1912年に訪ね、青騎士の活動に加わった"
+  },
+  {
+    "source": "arp",
+    "target": "hepworth",
+    "type": "influence",
+    "note": "1933年にアトリエを訪ね、有機的な形に刺激を受けた"
+  },
+  {
+    "source": "arp",
+    "target": "schwitters",
+    "type": "exchange",
+    "note": "長年の友人で、コラージュを交換した"
+  },
+  {
+    "source": "arp",
+    "target": "calder",
+    "type": "exchange",
+    "note": "静止した彫刻を「スタビル」と名づけた"
+  },
+  {
+    "source": "schwitters",
+    "target": "hoch",
+    "type": "exchange",
+    "note": "親友で、《メルツバウ》にも協力した"
+  },
+  {
+    "source": "schwitters",
+    "target": "rauschenberg",
+    "type": "influence",
+    "note": "廃物を貼り合わせる方法の先達となった"
+  },
+  {
+    "source": "schwitters",
+    "target": "mondrian",
+    "type": "exchange",
+    "note": "抽象芸術の国際的な交友の中で交わった"
+  },
+  {
+    "source": "grosz",
+    "target": "hoch",
+    "type": "exchange",
+    "note": "ベルリン・ダダの仲間"
+  },
+  {
+    "source": "wright",
+    "target": "mies",
+    "type": "influence",
+    "note": "1910年にベルリンで紹介された作品に感銘を受けた"
+  },
+  {
+    "source": "mies",
+    "target": "gropius",
+    "type": "exchange",
+    "note": "ベーレンスの事務所の同僚で、のちにバウハウス校長を継いだ"
+  },
+  {
+    "source": "gropius",
+    "target": "aalto",
+    "type": "exchange",
+    "note": "近代建築国際会議を通じた友人"
+  },
+  {
+    "source": "aalto",
+    "target": "niemeyer",
+    "type": "exchange",
+    "note": "1939年のニューヨーク万博でそれぞれ自国館を手がけた"
+  },
+  {
+    "source": "aalto",
+    "target": "calder",
+    "type": "exchange",
+    "note": "友人で、家族ぐるみの交流があった"
+  },
+  {
+    "source": "corbusier",
+    "target": "niemeyer",
+    "type": "influence",
+    "note": "1936年のリオの庁舎計画で協働し、大きな影響を受けた"
+  },
+  {
+    "source": "gropius",
+    "target": "albers",
+    "type": "exchange",
+    "note": "バウハウスの教師に登用した"
+  },
+  {
+    "source": "albers",
+    "target": "rauschenberg",
+    "type": "teacher",
+    "note": "ブラック・マウンテン・カレッジで教えた"
+  },
+  {
+    "source": "albers",
+    "target": "cage",
+    "type": "exchange",
+    "note": "ブラック・マウンテン・カレッジに招いた"
+  },
+  {
+    "source": "albers",
+    "target": "klee",
+    "type": "exchange",
+    "note": "バウハウスの同僚だった"
+  },
+  {
+    "source": "albers",
+    "target": "bridgetriley",
+    "type": "influence",
+    "note": "色と形の知覚を探る先行者となった"
+  },
+  {
+    "source": "mondrian",
+    "target": "calder",
+    "type": "influence",
+    "note": "1930年にアトリエを訪ね、抽象へ転じた"
+  },
+  {
+    "source": "calder",
+    "target": "miro",
+    "type": "exchange",
+    "note": "1928年に出会った生涯の親友"
+  },
+  {
+    "source": "calder",
+    "target": "duchamp",
+    "type": "exchange",
+    "note": "動く彫刻を「モビール」と名づけた"
+  },
+  {
+    "source": "calder",
+    "target": "noguchi",
+    "type": "exchange",
+    "note": "パリ時代に《カルダーのサーカス》を手伝った友人"
+  },
+  {
+    "source": "moore",
+    "target": "hepworth",
+    "type": "exchange",
+    "note": "リーズの美術学校以来の友人で好敵手だった"
+  },
+  {
+    "source": "brancusi",
+    "target": "hepworth",
+    "type": "influence",
+    "note": "アトリエを訪ね、石を直接彫る方法に確信を得た"
+  },
+  {
+    "source": "mondrian",
+    "target": "hepworth",
+    "type": "exchange",
+    "note": "ロンドンへの亡命時に近所で支えた"
+  },
+  {
+    "source": "picasso",
+    "target": "hepworth",
+    "type": "exchange",
+    "note": "1930年代にパリで訪ねた"
+  },
+  {
+    "source": "chirico",
+    "target": "magritte",
+    "type": "influence",
+    "note": "《愛の歌》の図版に涙するほど衝撃を受けた"
+  },
+  {
+    "source": "chirico",
+    "target": "ernst",
+    "type": "influence",
+    "note": "作品の図版に触れ、シュルレアリスムへ進んだ"
+  },
+  {
+    "source": "chirico",
+    "target": "dali",
+    "type": "influence",
+    "note": "無人の広場と長い影を受け継いだ"
+  },
+  {
+    "source": "chirico",
+    "target": "warhol",
+    "type": "influence",
+    "note": "自作の反復に関心を寄せ、引用した連作を制作した"
+  },
+  {
+    "source": "manray",
+    "target": "oppenheim",
+    "type": "exchange",
+    "note": "印刷機の前に立つ有名な肖像を撮った"
+  },
+  {
+    "source": "giacometti",
+    "target": "oppenheim",
+    "type": "exchange",
+    "note": "1933年に展覧会に誘った"
+  },
+  {
+    "source": "picasso",
+    "target": "oppenheim",
+    "type": "exchange",
+    "note": "カフェでの会話から《毛皮の朝食》が生まれたと伝わる"
+  },
+  {
+    "source": "ernst",
+    "target": "oppenheim",
+    "type": "exchange",
+    "note": "一時期恋人どうしだった"
+  },
+  {
+    "source": "delacroix",
+    "target": "nadar",
+    "type": "exchange",
+    "note": "晩年の肖像を撮影した"
+  },
+  {
+    "source": "daguerre",
+    "target": "nadar",
+    "type": "influence",
+    "note": "写真術の公表が肖像写真の時代を開いた"
+  },
+  {
+    "source": "nadar",
+    "target": "daumier",
+    "type": "exchange",
+    "note": "気球に乗る姿を石版画に描かれた"
+  },
+  {
+    "source": "nadar",
+    "target": "monet",
+    "type": "exchange",
+    "note": "1874年、旧写真館が第1回印象派展の会場となった"
+  },
+  {
+    "source": "nadar",
+    "target": "manet",
+    "type": "exchange",
+    "note": "友人で、肖像を撮影した"
+  },
+  {
+    "source": "raphael",
+    "target": "cameron",
+    "type": "influence",
+    "note": "聖母子を思わせる構図を写真に取り入れた"
+  },
+  {
+    "source": "rossetti",
+    "target": "cameron",
+    "type": "exchange",
+    "note": "作品を贈り、交友があった"
+  },
+  {
+    "source": "cameron",
+    "target": "stieglitz",
+    "type": "influence",
+    "note": "芸術写真の先駆者として雑誌で紹介した"
+  },
+  {
+    "source": "muybridge",
+    "target": "degas",
+    "type": "influence",
+    "note": "馬の連続写真を研究し、描写に生かした"
+  },
+  {
+    "source": "muybridge",
+    "target": "bacon",
+    "type": "influence",
+    "note": "人体の連続写真を絵画の主要な源とした"
+  },
+  {
+    "source": "muybridge",
+    "target": "duchamp",
+    "type": "influence",
+    "note": "運動の連続写真が《階段を降りる裸体》の背景となった"
+  },
+  {
+    "source": "atget",
+    "target": "manray",
+    "type": "exchange",
+    "note": "近所に住み、写真を購入して雑誌に掲載した"
+  },
+  {
+    "source": "atget",
+    "target": "evans",
+    "type": "influence",
+    "note": "街路や店先を淡々と撮る方法に学んだ"
+  },
+  {
+    "source": "atget",
+    "target": "adams",
+    "type": "influence",
+    "note": "作品を高く評価し、紹介した"
+  },
+  {
+    "source": "stieglitz",
+    "target": "evans",
+    "type": "influence",
+    "note": "芸術写真のあり方に反発し、独自の記録の文体をつくった"
+  },
+  {
+    "source": "evans",
+    "target": "cartier",
+    "type": "exchange",
+    "note": "1935年にニューヨークで二人展を開いた"
+  },
+  {
+    "source": "capa",
+    "target": "cartier",
+    "type": "exchange",
+    "note": "1947年にマグナム・フォトをともに設立した"
+  },
+  {
+    "source": "capa",
+    "target": "picasso",
+    "type": "exchange",
+    "note": "家族とともに過ごす姿を撮影した"
+  },
+  {
+    "source": "evans",
+    "target": "arbus",
+    "type": "exchange",
+    "note": "助成金の申請を支援した"
+  },
+  {
+    "source": "warhol",
+    "target": "mapplethorpe",
+    "type": "influence",
+    "note": "憧れの存在で、のちに肖像を撮り合った"
+  },
+  {
+    "source": "mapplethorpe",
+    "target": "bourgeois",
+    "type": "exchange",
+    "note": "1982年に彫刻を抱えた肖像を撮影した"
+  },
+  {
+    "source": "warhol",
+    "target": "sherman",
+    "type": "influence",
+    "note": "大衆的な図像とイメージの複製を問う先達となった"
+  },
+  {
+    "source": "klee",
+    "target": "dubuffet",
+    "type": "influence",
+    "note": "子どもの絵のような表現への関心を共有した"
+  },
+  {
+    "source": "fontana",
+    "target": "klein",
+    "type": "exchange",
+    "note": "作品を購入して支援した"
+  },
+  {
+    "source": "fontana",
+    "target": "yoshihara",
+    "type": "exchange",
+    "note": "具体の活動と国際的に交流した"
+  },
+  {
+    "source": "fontana",
+    "target": "kusama",
+    "type": "exchange",
+    "note": "1966年のヴェネツィアでの展示を支援した"
+  },
+  {
+    "source": "bacon",
+    "target": "freud",
+    "type": "exchange",
+    "note": "長年の親友で、互いに肖像を描いた"
+  },
+  {
+    "source": "freud",
+    "target": "hockney",
+    "type": "exchange",
+    "note": "2002年に互いの肖像を描いた"
+  },
+  {
+    "source": "gaudi",
+    "target": "niki",
+    "type": "influence",
+    "note": "グエル公園に感銘を受け、彫刻庭園を構想した"
+  },
+  {
+    "source": "niki",
+    "target": "klein",
+    "type": "exchange",
+    "note": "ヌーヴォー・レアリスムの仲間"
+  },
+  {
+    "source": "niki",
+    "target": "rauschenberg",
+    "type": "exchange",
+    "note": "1960年代に射撃絵画の催しなどで交わった"
+  },
+  {
+    "source": "niki",
+    "target": "johns",
+    "type": "exchange",
+    "note": "射撃絵画を共作した"
+  },
+  {
+    "source": "newman",
+    "target": "rothko",
+    "type": "exchange",
+    "note": "抽象表現主義の友人"
+  },
+  {
+    "source": "newman",
+    "target": "pollock",
+    "type": "exchange",
+    "note": "親しい友人だった"
+  },
+  {
+    "source": "newman",
+    "target": "judd",
+    "type": "influence",
+    "note": "画面の全体性が次の世代の指針となった"
+  },
+  {
+    "source": "newman",
+    "target": "richter",
+    "type": "influence",
+    "note": "崇高な抽象の先達として強く意識した"
+  },
+  {
+    "source": "rauschenberg",
+    "target": "twombly",
+    "type": "exchange",
+    "note": "1951年に出会い、ともにイタリアと北アフリカを旅した"
+  },
+  {
+    "source": "johns",
+    "target": "twombly",
+    "type": "exchange",
+    "note": "1950年代のニューヨークで親しく交わった"
+  },
+  {
+    "source": "pollock",
+    "target": "twombly",
+    "type": "influence",
+    "note": "身振りの線を文字と記憶の表現へ変えた"
+  },
+  {
+    "source": "twombly",
+    "target": "basquiat",
+    "type": "influence",
+    "note": "文字と落書きの画面に影響を受けた"
+  },
+  {
+    "source": "klee",
+    "target": "vasarely",
+    "type": "influence",
+    "note": "幾何学的な色面の先達となった"
+  },
+  {
+    "source": "mondrian",
+    "target": "vasarely",
+    "type": "influence",
+    "note": "幾何学抽象の先達となった"
+  },
+  {
+    "source": "seurat",
+    "target": "bridgetriley",
+    "type": "influence",
+    "note": "《クールブヴォワの橋》を模写し、知覚の仕組みを学んだ"
+  },
+  {
+    "source": "vasarely",
+    "target": "bridgetriley",
+    "type": "exchange",
+    "note": "1965年の「応答する眼」展でともに紹介された"
+  },
+  {
+    "source": "rothko",
+    "target": "martin",
+    "type": "influence",
+    "note": "感情を託す抽象の先達として敬った"
+  },
+  {
+    "source": "newman",
+    "target": "martin",
+    "type": "exchange",
+    "note": "初期の個展の展示を手伝った友人"
+  },
+  {
+    "source": "turrell",
+    "target": "eliasson",
+    "type": "influence",
+    "note": "光と知覚を扱う表現の先達となった"
+  },
+  {
+    "source": "turrell",
+    "target": "ando",
+    "type": "exchange",
+    "note": "直島の「南寺」でともに制作した"
+  },
+  {
+    "source": "paik",
+    "target": "viola",
+    "type": "exchange",
+    "note": "若い頃に助手を務めた"
+  },
+  {
+    "source": "giotto",
+    "target": "viola",
+    "type": "influence",
+    "note": "スクロヴェーニ礼拝堂の壁画を映像作品の着想源とした"
+  },
+  {
+    "source": "pontormo",
+    "target": "viola",
+    "type": "influence",
+    "note": "《ご訪問》をもとに《グリーティング》を制作した"
+  },
+  {
+    "source": "brancusi",
+    "target": "kapoor",
+    "type": "influence",
+    "note": "単純で精神的な形の先達となった"
+  },
+  {
+    "source": "klein",
+    "target": "kapoor",
+    "type": "influence",
+    "note": "顔料と虚空への関心を受け継いだ"
+  },
+  {
+    "source": "kapoor",
+    "target": "isozaki",
+    "type": "exchange",
+    "note": "移動式ホール「アーク・ノヴァ」をともに設計した"
+  },
+  {
+    "source": "duchamp",
+    "target": "koons",
+    "type": "influence",
+    "note": "既製品を作品とする方法を受け継いだ"
+  },
+  {
+    "source": "warhol",
+    "target": "koons",
+    "type": "influence",
+    "note": "消費社会の図像と工房制作を受け継いだ"
+  },
+  {
+    "source": "dali",
+    "target": "koons",
+    "type": "exchange",
+    "note": "少年期に会い、大きな影響を受けたと語る"
+  },
+  {
+    "source": "duchamp",
+    "target": "aiweiwei",
+    "type": "influence",
+    "note": "ニューヨーク時代に作品に触れ、考え方に影響を受けた"
+  },
+  {
+    "source": "warhol",
+    "target": "aiweiwei",
+    "type": "influence",
+    "note": "著書を愛読し、発言と自己演出にも刺激を受けた"
+  },
+  {
+    "source": "cai",
+    "target": "miyake",
+    "type": "exchange",
+    "note": "衣服に火薬で龍を描く協働をした"
+  },
+  {
+    "source": "gehry",
+    "target": "zaha",
+    "type": "exchange",
+    "note": "脱構築主義建築の展覧会でともに紹介された"
+  },
+  {
+    "source": "aalto",
+    "target": "gehry",
+    "type": "influence",
+    "note": "若い頃に講演を聴き、敬った"
+  },
+  {
+    "source": "rauschenberg",
+    "target": "gehry",
+    "type": "exchange",
+    "note": "ロサンゼルス時代から親交があり、安価な素材の使い方に刺激を受けた"
+  },
+  {
+    "source": "malevich",
+    "target": "zaha",
+    "type": "influence",
+    "note": "卒業設計の出発点とし、建築に応用した"
+  },
+  {
+    "source": "niemeyer",
+    "target": "zaha",
+    "type": "influence",
+    "note": "流れるような曲線の先達となった"
+  },
+  {
+    "source": "isozaki",
+    "target": "zaha",
+    "type": "exchange",
+    "note": "1983年の香港の設計競技で当選に推した"
+  },
+  {
+    "source": "armstrong",
+    "target": "holiday",
+    "type": "influence",
+    "note": "歌い方の手本とした"
+  },
+  {
+    "source": "armstrong",
+    "target": "parker",
+    "type": "influence",
+    "note": "即興独奏の伝統を受け継いだ"
+  },
+  {
+    "source": "parker",
+    "target": "miles",
+    "type": "exchange",
+    "note": "若いマイルスを五重奏団に迎えた"
+  },
+  {
+    "source": "parker",
+    "target": "monk",
+    "type": "exchange",
+    "note": "ビバップを生んだ仲間"
+  },
+  {
+    "source": "parker",
+    "target": "coltrane",
+    "type": "influence",
+    "note": "少年期に演奏を聴き、決定的な衝撃を受けた"
+  },
+  {
+    "source": "stravinsky",
+    "target": "parker",
+    "type": "influence",
+    "note": "演奏中に作品を引用するほど愛した"
+  },
+  {
+    "source": "ellington",
+    "target": "monk",
+    "type": "influence",
+    "note": "ピアノと作曲に影響し、作品集も録音された"
+  },
+  {
+    "source": "monk",
+    "target": "coltrane",
+    "type": "exchange",
+    "note": "1957年に四重奏団で共演し、多くを教えた"
+  },
+  {
+    "source": "monk",
+    "target": "miles",
+    "type": "exchange",
+    "note": "1950年代に録音で共演した"
+  },
+  {
+    "source": "miles",
+    "target": "billevans",
+    "type": "exchange",
+    "note": "《カインド・オブ・ブルー》をともにつくった"
+  },
+  {
+    "source": "debussy",
+    "target": "billevans",
+    "type": "influence",
+    "note": "和声と響きに影響した"
+  },
+  {
+    "source": "ravel",
+    "target": "billevans",
+    "type": "influence",
+    "note": "和声と響きに影響した"
+  },
+  {
+    "source": "dylan",
+    "target": "hendrix",
+    "type": "influence",
+    "note": "憧れ、《見張塔からずっと》を演奏した"
+  },
+  {
+    "source": "hendrix",
+    "target": "miles",
+    "type": "exchange",
+    "note": "親交があり、共演も計画された"
+  },
+  {
+    "source": "hendrix",
+    "target": "mccartney",
+    "type": "exchange",
+    "note": "モンタレーの音楽祭への出演を推薦した"
+  },
+  {
+    "source": "lennon",
+    "target": "mccartney",
+    "type": "exchange",
+    "note": "ビートルズで多くの曲をともに作った"
+  },
+  {
+    "source": "stockhausen",
+    "target": "mccartney",
+    "type": "influence",
+    "note": "電子音楽への関心を録音に生かした"
+  },
+  {
+    "source": "bach",
+    "target": "mccartney",
+    "type": "influence",
+    "note": "《ブーレ》を下敷きに《ブラックバード》を作った"
+  },
+  {
+    "source": "shankar",
+    "target": "coltrane",
+    "type": "exchange",
+    "note": "インド音楽について学び、息子に名をもらった"
+  },
+  {
+    "source": "shankar",
+    "target": "glass",
+    "type": "exchange",
+    "note": "1965年に採譜を手伝い、のちに共作も発表した"
+  },
+  {
+    "source": "shankar",
+    "target": "lennon",
+    "type": "influence",
+    "note": "ビートルズを通じてシタールの響きが広まった"
+  },
+  {
+    "source": "bartok",
+    "target": "piazzolla",
+    "type": "influence",
+    "note": "リズムと民俗的素材の扱いに学んだ"
+  },
+  {
+    "source": "bach",
+    "target": "piazzolla",
+    "type": "influence",
+    "note": "少年期に魅了され、対位法をタンゴに取り入れた"
+  },
+  {
+    "source": "stravinsky",
+    "target": "piazzolla",
+    "type": "influence",
+    "note": "作品の研究からタンゴの刷新へ向かった"
+  },
+  {
+    "source": "mahler",
+    "target": "bernstein",
+    "type": "influence",
+    "note": "交響曲全集の録音で再評価を導いた"
+  },
+  {
+    "source": "gershwin",
+    "target": "bernstein",
+    "type": "influence",
+    "note": "ジャズと演奏会音楽を結ぶ先達となった"
+  },
+  {
+    "source": "bernstein",
+    "target": "takemitsu",
+    "type": "exchange",
+    "note": "《ノヴェンバー・ステップス》を委嘱した楽団の音楽監督だった"
+  },
+  {
+    "source": "bernstein",
+    "target": "stravinsky",
+    "type": "exchange",
+    "note": "作品を繰り返し指揮し、紹介した"
+  },
+  {
+    "source": "mitsunobu",
+    "target": "kanomotonobu",
+    "type": "exchange",
+    "note": "やまと絵と漢画の両派を代表し、婚姻関係も伝わる"
+  },
+  {
+    "source": "mitsunobu",
+    "target": "matabei",
+    "type": "influence",
+    "note": "土佐派のやまと絵を学び、風俗画に展開した"
+  },
+  {
+    "source": "sesshu",
+    "target": "sesson",
+    "type": "influence",
+    "note": "名の一字を受け継ぐほど私淑した"
+  },
+  {
+    "source": "sesson",
+    "target": "korin",
+    "type": "influence",
+    "note": "作品を収集し、模写した"
+  },
+  {
+    "source": "sesson",
+    "target": "hogai",
+    "type": "influence",
+    "note": "奔放な水墨を研究した"
+  },
+  {
+    "source": "kanoeitoku",
+    "target": "sanraku",
+    "type": "teacher",
+    "note": "門人となり、狩野姓を許された"
+  },
+  {
+    "source": "kanoeitoku",
+    "target": "yusho",
+    "type": "exchange",
+    "note": "狩野派に学んだ後、独自の画風で競った"
+  },
+  {
+    "source": "sanraku",
+    "target": "tanyu",
+    "type": "exchange",
+    "note": "京都と江戸に分かれた狩野派を代表した"
+  },
+  {
+    "source": "matabei",
+    "target": "moronobu",
+    "type": "influence",
+    "note": "風俗画の先駆者として「浮世絵の祖」に数えられることもある"
+  },
+  {
+    "source": "rikyu",
+    "target": "oribe",
+    "type": "teacher",
+    "note": "高弟として茶の湯を受け継いだ"
+  },
+  {
+    "source": "oribe",
+    "target": "enshu",
+    "type": "teacher",
+    "note": "茶の湯を伝えた"
+  },
+  {
+    "source": "oribe",
+    "target": "koetsu",
+    "type": "teacher",
+    "note": "茶の湯を学んだとされる"
+  },
+  {
+    "source": "enshu",
+    "target": "koetsu",
+    "type": "exchange",
+    "note": "寛永文化を担い、鷹峯に茶室を構想するなど交流があった"
+  },
+  {
+    "source": "enshu",
+    "target": "tanyu",
+    "type": "exchange",
+    "note": "遠州の仕事の場で若い探幽が障壁画を担った"
+  },
+  {
+    "source": "ninsei",
+    "target": "kenzan",
+    "type": "teacher",
+    "note": "陶法の伝書を授けた"
+  },
+  {
+    "source": "kenzan",
+    "target": "tomimoto",
+    "type": "influence",
+    "note": "リーチとともに乾山の陶法を伝授された"
+  },
+  {
+    "source": "mokujiki",
+    "target": "hamada",
+    "type": "influence",
+    "note": "柳宗悦の木喰仏調査が民藝運動の母体となった"
+  },
+  {
+    "source": "hakuin",
+    "target": "sengai",
+    "type": "influence",
+    "note": "書画で禅を説く道の先達となった"
+  },
+  {
+    "source": "hakuin",
+    "target": "taiga",
+    "type": "exchange",
+    "note": "若い大雅が参禅し、詩偈を捧げた"
+  },
+  {
+    "source": "hakuin",
+    "target": "shohaku",
+    "type": "influence",
+    "note": "誇張された人物表現への影響が指摘される"
+  },
+  {
+    "source": "hakuin",
+    "target": "jakuchu",
+    "type": "influence",
+    "note": "禅画の自由な水墨との関連が論じられる"
+  },
+  {
+    "source": "hakuin",
+    "target": "murakami",
+    "type": "influence",
+    "note": "達磨の連作の着想源とした"
+  },
+  {
+    "source": "taiga",
+    "target": "uragami",
+    "type": "influence",
+    "note": "南画の先達として仰がれた"
+  },
+  {
+    "source": "uragami",
+    "target": "chikuden",
+    "type": "exchange",
+    "note": "親しく交わり、画論でその人となりを伝えた"
+  },
+  {
+    "source": "buncho",
+    "target": "kazan",
+    "type": "teacher",
+    "note": "画塾で学んだ"
+  },
+  {
+    "source": "buncho",
+    "target": "chikuden",
+    "type": "teacher",
+    "note": "江戸で教えを受けた"
+  },
+  {
+    "source": "buncho",
+    "target": "hoitsu",
+    "type": "exchange",
+    "note": "「下谷の三幅対」と呼ばれた友人"
+  },
+  {
+    "source": "sesshu",
+    "target": "buncho",
+    "type": "influence",
+    "note": "各派を学ぶ中で研究した"
+  },
+  {
+    "source": "buson",
+    "target": "goshun",
+    "type": "teacher",
+    "note": "俳諧と絵を学んだ"
+  },
+  {
+    "source": "okyo",
+    "target": "goshun",
+    "type": "exchange",
+    "note": "弟子としてではなく友人として遇したと伝わる"
+  },
+  {
+    "source": "goshun",
+    "target": "seiho",
+    "type": "influence",
+    "note": "四条派の祖として近代の京都画壇へつながる"
+  },
+  {
+    "source": "harunobu",
+    "target": "kokan",
+    "type": "influence",
+    "note": "門人または後継者として「鈴木春重」を名乗った時期がある"
+  },
+  {
+    "source": "kokan",
+    "target": "denzen",
+    "type": "exchange",
+    "note": "江戸の洋風画と銅版画を競った"
+  },
+  {
+    "source": "kokan",
+    "target": "hokusai",
+    "type": "influence",
+    "note": "遠近法を用いた風景表現の先行者となった"
+  },
+  {
+    "source": "kokan",
+    "target": "takahashiyuichi",
+    "type": "influence",
+    "note": "日本の油彩による風景の先駆者として仰いだ"
+  },
+  {
+    "source": "harunobu",
+    "target": "kiyonaga",
+    "type": "influence",
+    "note": "錦絵の美人画を群像へ発展させた"
+  },
+  {
+    "source": "kiyonaga",
+    "target": "utamaro",
+    "type": "influence",
+    "note": "群像の美人画に学び、大首絵へ進んだ"
+  },
+  {
+    "source": "kiyonaga",
+    "target": "hokusai",
+    "type": "influence",
+    "note": "若い頃の美人画に影響がみられる"
+  },
+  {
+    "source": "kiyonaga",
+    "target": "toyokuni",
+    "type": "influence",
+    "note": "美人の体型と構成を取り入れた"
+  },
+  {
+    "source": "sharaku",
+    "target": "toyokuni",
+    "type": "exchange",
+    "note": "同時期に役者絵で競った"
+  },
+  {
+    "source": "toyokuni",
+    "target": "kunisada",
+    "type": "teacher",
+    "note": "歌川派の筆頭の門人となった"
+  },
+  {
+    "source": "toyokuni",
+    "target": "kuniyoshi",
+    "type": "teacher",
+    "note": "15歳ごろに入門した"
+  },
+  {
+    "source": "toyokuni",
+    "target": "hiroshige",
+    "type": "exchange",
+    "note": "入門を望んだが満員で断られたと伝わる"
+  },
+  {
+    "source": "kunisada",
+    "target": "hiroshige",
+    "type": "exchange",
+    "note": "《双筆五十三次》を合作した"
+  },
+  {
+    "source": "kunisada",
+    "target": "kuniyoshi",
+    "type": "exchange",
+    "note": "同門の兄弟弟子で好敵手だった"
+  },
+  {
+    "source": "kunisada",
+    "target": "vangogh",
+    "type": "influence",
+    "note": "役者絵を収集していた"
+  },
+  {
+    "source": "hokusai",
+    "target": "oi",
+    "type": "teacher",
+    "note": "父のもとで制作を手伝い、最期まで支えた"
+  },
+  {
+    "source": "kyosai",
+    "target": "kiyochika",
+    "type": "exchange",
+    "note": "ともに酒席で絵を描き、教えを受けたとも伝わる"
+  },
+  {
+    "source": "kiyochika",
+    "target": "hasui",
+    "type": "influence",
+    "note": "東京の夜景と光を描く版画の先達となった"
+  },
+  {
+    "source": "hiroshige",
+    "target": "kiyochika",
+    "type": "influence",
+    "note": "名所絵の伝統を近代の東京に移した"
+  },
+  {
+    "source": "goshun",
+    "target": "zeshin",
+    "type": "influence",
+    "note": "京都で四条派の画法を学んだ"
+  },
+  {
+    "source": "taiga",
+    "target": "tessai",
+    "type": "influence",
+    "note": "日本の文人画の先達として敬った"
+  },
+  {
+    "source": "tessai",
+    "target": "umehara",
+    "type": "influence",
+    "note": "自由な墨と色に魅せられ、高く評価した"
+  },
+  {
+    "source": "tessai",
+    "target": "munakata",
+    "type": "influence",
+    "note": "奔放な筆を敬った"
+  },
+  {
+    "source": "gaho",
+    "target": "gyokudo",
+    "type": "teacher",
+    "note": "《龍虎図》に感銘を受けて上京し、入門した"
+  },
+  {
+    "source": "gyokudo",
+    "target": "taikan",
+    "type": "exchange",
+    "note": "川端龍子を加えた三人展を開いた"
+  },
+  {
+    "source": "gyokudo",
+    "target": "ryushi",
+    "type": "exchange",
+    "note": "大観とともに三人展を開いた"
+  },
+  {
+    "source": "hogai",
+    "target": "kanzan",
+    "type": "teacher",
+    "note": "少年期に学んだ"
+  },
+  {
+    "source": "gaho",
+    "target": "kanzan",
+    "type": "teacher",
+    "note": "芳崖の紹介で門に入った"
+  },
+  {
+    "source": "taikan",
+    "target": "kanzan",
+    "type": "exchange",
+    "note": "東京美術学校の第一期生以来の盟友"
+  },
+  {
+    "source": "shunso",
+    "target": "kanzan",
+    "type": "exchange",
+    "note": "日本美術院で日本画の革新をともに進めた"
+  },
+  {
+    "source": "kanzan",
+    "target": "narashige",
+    "type": "teacher",
+    "note": "東京美術学校の日本画科時代に指導した"
+  },
+  {
+    "source": "taikan",
+    "target": "kokei",
+    "type": "exchange",
+    "note": "再興日本美術院でともに活動した"
+  },
+  {
+    "source": "taikan",
+    "target": "yukihiko",
+    "type": "exchange",
+    "note": "再興日本美術院でともに活動した"
+  },
+  {
+    "source": "kokei",
+    "target": "yukihiko",
+    "type": "exchange",
+    "note": "歴史画の研究会以来の盟友"
+  },
+  {
+    "source": "kokei",
+    "target": "seison",
+    "type": "exchange",
+    "note": "同じ師に学び、欧州へも同行した"
+  },
+  {
+    "source": "yukihiko",
+    "target": "seison",
+    "type": "exchange",
+    "note": "日本美術院の三羽烏と称された"
+  },
+  {
+    "source": "kokei",
+    "target": "gyoshu",
+    "type": "exchange",
+    "note": "再興日本美術院で刺激し合った"
+  },
+  {
+    "source": "yukihiko",
+    "target": "yuki",
+    "type": "teacher",
+    "note": "手紙で入門を願い、教えを受けた"
+  },
+  {
+    "source": "yukihiko",
+    "target": "tamako",
+    "type": "teacher",
+    "note": "歴史画の研究会で指導した"
+  },
+  {
+    "source": "seison",
+    "target": "hirayama",
+    "type": "teacher",
+    "note": "東京美術学校で教え、画業を導いた"
+  },
+  {
+    "source": "sotatsu",
+    "target": "seison",
+    "type": "influence",
+    "note": "たらし込みを研究し、作品に生かした"
+  },
+  {
+    "source": "kagaku",
+    "target": "bakusen",
+    "type": "exchange",
+    "note": "1918年に国画創作協会をともに設立した"
+  },
+  {
+    "source": "seiho",
+    "target": "bakusen",
+    "type": "teacher",
+    "note": "画塾で学んだ"
+  },
+  {
+    "source": "seiho",
+    "target": "kagaku",
+    "type": "teacher",
+    "note": "京都市立絵画専門学校で学んだ"
+  },
+  {
+    "source": "gauguin",
+    "target": "bakusen",
+    "type": "influence",
+    "note": "平坦な色面と南国的な主題に影響を受けた"
+  },
+  {
+    "source": "renoir",
+    "target": "bakusen",
+    "type": "influence",
+    "note": "渡欧して作品に学んだ"
+  },
+  {
+    "source": "botticelli",
+    "target": "kagaku",
+    "type": "influence",
+    "note": "線と女性像に影響が指摘される"
+  },
+  {
+    "source": "kiyokata",
+    "target": "shinsui",
+    "type": "teacher",
+    "note": "10代で入門した"
+  },
+  {
+    "source": "kiyokata",
+    "target": "hasui",
+    "type": "teacher",
+    "note": "27歳で入門し、版画の道へ進んだ"
+  },
+  {
+    "source": "yoshitoshi",
+    "target": "kiyokata",
+    "type": "influence",
+    "note": "師・水野年方を通じて歌川派の系譜に連なる"
+  },
+  {
+    "source": "shinsui",
+    "target": "hasui",
+    "type": "exchange",
+    "note": "《近江八景》を見て木版画を志した"
+  },
+  {
+    "source": "koetsu",
+    "target": "ryushi",
+    "type": "influence",
+    "note": "琳派の装飾性を大画面に生かした"
+  },
+  {
+    "source": "hokusai",
+    "target": "tamako",
+    "type": "influence",
+    "note": "富士と「面構」の主題として敬った"
+  },
+  {
+    "source": "korin",
+    "target": "kayama",
+    "type": "influence",
+    "note": "装飾的な構成を現代に再解釈した"
+  },
+  {
+    "source": "gyoshu",
+    "target": "kayama",
+    "type": "influence",
+    "note": "写実と装飾を結ぶ先達となった"
+  },
+  {
+    "source": "isson",
+    "target": "kaii",
+    "type": "exchange",
+    "note": "東京美術学校の同期だった"
+  },
+  {
+    "source": "aoki",
+    "target": "hanjiro",
+    "type": "exchange",
+    "note": "同郷の同級生で、生涯意識し合った"
+  },
+  {
+    "source": "kuroda",
+    "target": "hanjiro",
+    "type": "influence",
+    "note": "外光派を通過し、独自の色調へ進んだ"
+  },
+  {
+    "source": "rembrandt",
+    "target": "tsune",
+    "type": "influence",
+    "note": "画集がすり切れるほど学んだ"
+  },
+  {
+    "source": "renoir",
+    "target": "tsune",
+    "type": "influence",
+    "note": "1920年ごろの肖像に強い影響がみられる"
+  },
+  {
+    "source": "kotaro",
+    "target": "kaita",
+    "type": "exchange",
+    "note": "才能を惜しみ、追悼の詩を書いた"
+  },
+  {
+    "source": "narashige",
+    "target": "umehara",
+    "type": "exchange",
+    "note": "二科会などで活動した同時代の画家"
+  },
+  {
+    "source": "cezanne",
+    "target": "narashige",
+    "type": "influence",
+    "note": "渡欧後、堅固な構成を取り入れた"
+  },
+  {
+    "source": "toshiyuki",
+    "target": "aimitsu",
+    "type": "exchange",
+    "note": "東京の画家たちの集う地域で親しく交わった"
+  },
+  {
+    "source": "toshiyuki",
+    "target": "kumagai",
+    "type": "exchange",
+    "note": "二科展の審査で作品を推した"
+  },
+  {
+    "source": "ernst",
+    "target": "aimitsu",
+    "type": "influence",
+    "note": "幻想的な描写に影響が指摘される"
+  },
+  {
+    "source": "aimitsu",
+    "target": "shunsuke",
+    "type": "exchange",
+    "note": "1943年に新人画会をともに結成した"
+  },
+  {
+    "source": "modigliani",
+    "target": "shunsuke",
+    "type": "influence",
+    "note": "線と人物の表現に影響がみられる"
+  },
+  {
+    "source": "rouault",
+    "target": "shunsuke",
+    "type": "influence",
+    "note": "太い線の表現に影響がみられる"
+  },
+  {
+    "source": "grosz",
+    "target": "shunsuke",
+    "type": "influence",
+    "note": "都市を重ねる線描に影響がみられる"
+  },
+  {
+    "source": "klee",
+    "target": "koga",
+    "type": "influence",
+    "note": "一時期、詩的な記号の画面に傾倒した"
+  },
+  {
+    "source": "leger",
+    "target": "koga",
+    "type": "influence",
+    "note": "機械と人体の構成に影響が指摘される"
+  },
+  {
+    "source": "bonnard",
+    "target": "migishi",
+    "type": "influence",
+    "note": "室内と花の色彩に学んだ"
+  },
+  {
+    "source": "aoki",
+    "target": "kumagai",
+    "type": "exchange",
+    "note": "東京美術学校の同級生だった"
+  },
+  {
+    "source": "kuroda",
+    "target": "kumagai",
+    "type": "teacher",
+    "note": "東京美術学校で学んだ"
+  },
+  {
+    "source": "foujita",
+    "target": "kuniyoshiyasuo",
+    "type": "exchange",
+    "note": "米国で交流があったが、戦争をめぐって対立した"
+  },
+  {
+    "source": "koun",
+    "target": "denchu",
+    "type": "teacher",
+    "note": "上京して教えを受けた"
+  },
+  {
+    "source": "koun",
+    "target": "hazan",
+    "type": "teacher",
+    "note": "東京美術学校で木彫を学んだ"
+  },
+  {
+    "source": "kotaro",
+    "target": "asakura",
+    "type": "exchange",
+    "note": "写実とロダニズムという異なる立場で論じ合った"
+  },
+  {
+    "source": "rodin",
+    "target": "satochuryo",
+    "type": "influence",
+    "note": "近代彫刻を志す原点となった"
+  },
+  {
+    "source": "satochuryo",
+    "target": "funakoshi",
+    "type": "exchange",
+    "note": "父・舟越保武の親友だった"
+  },
+  {
+    "source": "unkei",
+    "target": "funakoshi",
+    "type": "influence",
+    "note": "木に玉眼を思わせる眼を入れる伝統を現代に生かした"
+  },
+  {
+    "source": "galle",
+    "target": "hazan",
+    "type": "influence",
+    "note": "アール・ヌーヴォーの曲線と釉薬を研究した"
+  },
+  {
+    "source": "hazan",
+    "target": "tomimoto",
+    "type": "exchange",
+    "note": "近代の磁器を個人作家の芸術に高めた"
+  },
+  {
+    "source": "morris",
+    "target": "tomimoto",
+    "type": "influence",
+    "note": "留学中に研究し、日本に紹介した"
+  },
+  {
+    "source": "tomimoto",
+    "target": "leach",
+    "type": "exchange",
+    "note": "親友で、ともに乾山の陶法を学んだ"
+  },
+  {
+    "source": "tomimoto",
+    "target": "kawai",
+    "type": "exchange",
+    "note": "民藝運動の初期をともに担った"
+  },
+  {
+    "source": "tomimoto",
+    "target": "hamada",
+    "type": "exchange",
+    "note": "民藝運動の初期をともに担った"
+  },
+  {
+    "source": "serizawa",
+    "target": "munakata",
+    "type": "exchange",
+    "note": "民藝運動の仲間"
+  },
+  {
+    "source": "serizawa",
+    "target": "kawai",
+    "type": "exchange",
+    "note": "民藝運動の仲間"
+  },
+  {
+    "source": "hamada",
+    "target": "serizawa",
+    "type": "exchange",
+    "note": "民藝運動の仲間"
+  },
+  {
+    "source": "picasso",
+    "target": "yagi",
+    "type": "influence",
+    "note": "自由な陶芸作品が戦後の若い陶芸家を刺激した"
+  },
+  {
+    "source": "noguchi",
+    "target": "yagi",
+    "type": "exchange",
+    "note": "京都での作陶を通じて前衛陶芸に刺激を与えた"
+  },
+  {
+    "source": "klee",
+    "target": "yagi",
+    "type": "influence",
+    "note": "線や記号の表現に親しんだ"
+  },
+  {
+    "source": "hiroshiyoshida",
+    "target": "hasui",
+    "type": "exchange",
+    "note": "新版画の風景をそれぞれの方法で極めた"
+  },
+  {
+    "source": "hiroshiyoshida",
+    "target": "kuroda",
+    "type": "exchange",
+    "note": "白馬会に対抗する太平洋画会を設立した"
+  },
+  {
+    "source": "hamaguchi",
+    "target": "masuo",
+    "type": "exchange",
+    "note": "国際展で評価された戦後銅版画の作家どうし"
+  },
+  {
+    "source": "dekooning",
+    "target": "masuo",
+    "type": "influence",
+    "note": "荒々しい線の人体に影響が指摘される"
+  },
+  {
+    "source": "corbusier",
+    "target": "maekawa",
+    "type": "teacher",
+    "note": "1928年から2年間パリの事務所で学んだ"
+  },
+  {
+    "source": "maekawa",
+    "target": "tange",
+    "type": "teacher",
+    "note": "事務所で実務を学んだ"
+  },
+  {
+    "source": "toyoito",
+    "target": "sejima",
+    "type": "teacher",
+    "note": "事務所で実務を積んだ"
+  },
+  {
+    "source": "corbusier",
+    "target": "toyoito",
+    "type": "influence",
+    "note": "自由な平面を流動する空間へ発展させた"
+  },
+  {
+    "source": "mies",
+    "target": "toyoito",
+    "type": "influence",
+    "note": "均質で透明な空間の先例となった"
+  },
+  {
+    "source": "tange",
+    "target": "kuma",
+    "type": "influence",
+    "note": "国立代々木競技場を見て建築家を志した"
+  },
+  {
+    "source": "murano",
+    "target": "kuma",
+    "type": "influence",
+    "note": "素材と細部を生かす建築の先達として論じた"
+  },
+  {
+    "source": "kuma",
+    "target": "toyoito",
+    "type": "exchange",
+    "note": "国立競技場の設計競技で競った"
+  },
+  {
+    "source": "corbusier",
+    "target": "yanagisori",
+    "type": "influence",
+    "note": "来日した協力者ペリアンを通じて近代デザインに触れた"
+  },
+  {
+    "source": "hamada",
+    "target": "yanagisori",
+    "type": "exchange",
+    "note": "民藝の作家として交流があった"
+  },
+  {
+    "source": "yanagisori",
+    "target": "kamekura",
+    "type": "exchange",
+    "note": "戦後の日本デザイン界をともに築いた"
+  },
+  {
+    "source": "korin",
+    "target": "ikko",
+    "type": "influence",
+    "note": "琳派の構成を現代のグラフィックに生かした"
+  },
+  {
+    "source": "kamekura",
+    "target": "ikko",
+    "type": "exchange",
+    "note": "日本デザインセンターの設立をともに担った"
+  },
+  {
+    "source": "ikko",
+    "target": "yokoo",
+    "type": "exchange",
+    "note": "同じ時代のグラフィックで刺激し合った"
+  },
+  {
+    "source": "ikko",
+    "target": "miyake",
+    "type": "exchange",
+    "note": "衣服と図像の協働をした"
+  },
+  {
+    "source": "miyake",
+    "target": "noguchi",
+    "type": "exchange",
+    "note": "親しい友人で、大きな影響を受けたと語った"
+  },
+  {
+    "source": "ando",
+    "target": "miyake",
+    "type": "exchange",
+    "note": "「21_21 DESIGN SIGHT」をともに実現した"
+  },
+  {
+    "source": "ishioka",
+    "target": "miyake",
+    "type": "exchange",
+    "note": "書籍や展示で協働した"
+  },
+  {
+    "source": "ishioka",
+    "target": "miles",
+    "type": "exchange",
+    "note": "アルバム『TUTU』の意匠でグラミー賞を受けた"
+  },
+  {
+    "source": "malevich",
+    "target": "saito",
+    "type": "influence",
+    "note": "ロシア構成主義に触れて造形を志した"
+  },
+  {
+    "source": "saito",
+    "target": "sekine",
+    "type": "teacher",
+    "note": "多摩美術大学の教室で学んだ"
+  },
+  {
+    "source": "saito",
+    "target": "suga",
+    "type": "teacher",
+    "note": "多摩美術大学の教室で学んだ"
+  },
+  {
+    "source": "takamatsu",
+    "target": "sekine",
+    "type": "exchange",
+    "note": "制作を手伝い、視覚の仕掛けから影響を受けた"
+  },
+  {
+    "source": "takamatsu",
+    "target": "akasegawa",
+    "type": "exchange",
+    "note": "ハイレッド・センターをともに結成した"
+  },
+  {
+    "source": "yoshihara",
+    "target": "motonaga",
+    "type": "teacher",
+    "note": "具体美術協会を率いて導いた"
+  },
+  {
+    "source": "yoshihara",
+    "target": "murakamisaburo",
+    "type": "teacher",
+    "note": "具体美術協会を率いて導いた"
+  },
+  {
+    "source": "shiraga",
+    "target": "murakamisaburo",
+    "type": "exchange",
+    "note": "「0会」以来の具体の仲間"
+  },
+  {
+    "source": "motonaga",
+    "target": "tanakaatsuko",
+    "type": "exchange",
+    "note": "具体美術協会の仲間"
+  },
+  {
+    "source": "shinohara",
+    "target": "akasegawa",
+    "type": "exchange",
+    "note": "「ネオ・ダダイズム・オルガナイザーズ」の仲間"
+  },
+  {
+    "source": "rauschenberg",
+    "target": "shinohara",
+    "type": "exchange",
+    "note": "1964年の来日時に模倣作品をめぐって対面した"
+  },
+  {
+    "source": "okamoto",
+    "target": "shinohara",
+    "type": "influence",
+    "note": "著書に刺激され、前衛へ進んだ"
+  },
+  {
+    "source": "duchamp",
+    "target": "arakawa",
+    "type": "exchange",
+    "note": "渡米直後に知り合い、支援を受けた"
+  },
+  {
+    "source": "arakawa",
+    "target": "akasegawa",
+    "type": "exchange",
+    "note": "「ネオ・ダダイズム・オルガナイザーズ」の仲間"
+  },
+  {
+    "source": "arakawa",
+    "target": "shinohara",
+    "type": "exchange",
+    "note": "「ネオ・ダダイズム・オルガナイザーズ」の仲間"
+  },
+  {
+    "source": "arakawa",
+    "target": "kawara",
+    "type": "exchange",
+    "note": "ニューヨークで活動した概念的な作家どうし"
+  },
+  {
+    "source": "vangogh",
+    "target": "morimura",
+    "type": "influence",
+    "note": "自画像に扮した作品で出発した"
+  },
+  {
+    "source": "kahlo",
+    "target": "morimura",
+    "type": "influence",
+    "note": "自画像に扮した連作を制作した"
+  },
+  {
+    "source": "velazquez",
+    "target": "morimura",
+    "type": "influence",
+    "note": "《ラス・メニーナス》を主題にした連作を制作した"
+  },
+  {
+    "source": "warhol",
+    "target": "morimura",
+    "type": "influence",
+    "note": "イメージの複製と有名人の像を引用した"
+  },
+  {
+    "source": "hockney",
+    "target": "otake",
+    "type": "exchange",
+    "note": "若い頃にロンドンで知り合い、励まされた"
+  },
+  {
+    "source": "yokoo",
+    "target": "otake",
+    "type": "influence",
+    "note": "印刷物と土俗的な図像の扱いで先行する"
+  },
+  {
+    "source": "aida",
+    "target": "yamaguchiakira",
+    "type": "exchange",
+    "note": "東京藝術大学以来の友人で、二人展も開いた"
+  },
+  {
+    "source": "matabei",
+    "target": "yamaguchiakira",
+    "type": "influence",
+    "note": "都市を俯瞰する風俗図の形式を現代に生かした"
+  },
+  {
+    "source": "hokusai",
+    "target": "tabaimo",
+    "type": "influence",
+    "note": "『北斎漫画』や浮世絵の色と線を参照した"
+  },
+  {
+    "source": "kimura",
+    "target": "domon",
+    "type": "exchange",
+    "note": "リアリズム写真をともに推進した好敵手"
+  },
+  {
+    "source": "cartier",
+    "target": "kimura",
+    "type": "exchange",
+    "note": "1954年にパリで会い、互いに撮影した"
+  },
+  {
+    "source": "ueda",
+    "target": "domon",
+    "type": "exchange",
+    "note": "砂丘で撮影をともにするなど交流があった"
+  },
+  {
+    "source": "manray",
+    "target": "ueda",
+    "type": "influence",
+    "note": "前衛写真に刺激を受けた"
+  },
+  {
+    "source": "hosoe",
+    "target": "tomatsu",
+    "type": "exchange",
+    "note": "写真家集団「VIVO」をともに結成した"
+  },
+  {
+    "source": "hosoe",
+    "target": "moriyama",
+    "type": "teacher",
+    "note": "助手として学んだ"
+  },
+  {
+    "source": "hosoe",
+    "target": "yokoo",
+    "type": "exchange",
+    "note": "写真集『薔薇刑』の新版で装幀を担った"
+  },
+  {
+    "source": "tomatsu",
+    "target": "ishiuchi",
+    "type": "exchange",
+    "note": "デビュー期に作品を評価した"
+  },
+  {
+    "source": "taki",
+    "target": "nakayama",
+    "type": "influence",
+    "note": "西洋音楽による日本の歌を大衆へ広げた"
+  },
+  {
+    "source": "nakayama",
+    "target": "yamada",
+    "type": "exchange",
+    "note": "大正の童謡と歌曲の時代をともに担った"
+  },
+  {
+    "source": "yamada",
+    "target": "koseki",
+    "type": "exchange",
+    "note": "作曲家としての出発を後押しした"
+  },
+  {
+    "source": "nakayama",
+    "target": "koseki",
+    "type": "influence",
+    "note": "大衆歌謡の先達となった"
+  },
+  {
+    "source": "hayasaka",
+    "target": "ifukube",
+    "type": "exchange",
+    "note": "札幌で新音楽の活動をともに始めた友人"
+  },
+  {
+    "source": "hayasaka",
+    "target": "takemitsu",
+    "type": "influence",
+    "note": "映画音楽を手伝い、《弦楽のためのレクイエム》にその死を重ねた"
+  },
+  {
+    "source": "satie",
+    "target": "hayasaka",
+    "type": "influence",
+    "note": "早くから演奏し、紹介した"
+  },
+  {
+    "source": "ifukube",
+    "target": "akutagawa",
+    "type": "teacher",
+    "note": "東京音楽学校で作曲を教えた"
+  },
+  {
+    "source": "akutagawa",
+    "target": "mayuzumi",
+    "type": "exchange",
+    "note": "團伊玖磨と「三人の会」を結成した"
+  },
+  {
+    "source": "shostakovich",
+    "target": "akutagawa",
+    "type": "exchange",
+    "note": "1954年にソ連を訪ねて会った"
+  },
+  {
+    "source": "prokofiev",
+    "target": "akutagawa",
+    "type": "influence",
+    "note": "明快なリズムに影響を受けた"
+  },
+  {
+    "source": "ravel",
+    "target": "miyoshi",
+    "type": "influence",
+    "note": "フランス近代音楽の緻密な響きに学んだ"
+  },
+  {
+    "source": "takemitsu",
+    "target": "hosokawa",
+    "type": "influence",
+    "note": "日本の感性を現代音楽に生かす先達として敬った"
+  },
+  {
+    "source": "webern",
+    "target": "hosokawa",
+    "type": "influence",
+    "note": "沈黙と凝縮した音の扱いに学んだ"
+  },
+  {
+    "source": "debussy",
+    "target": "tomita",
+    "type": "influence",
+    "note": "《月の光》をシンセサイザーで編曲し、世界に知られた"
+  },
+  {
+    "source": "stravinsky",
+    "target": "tomita",
+    "type": "influence",
+    "note": "《春の祭典》を聴いて作曲を志した"
+  },
+  {
+    "source": "tomita",
+    "target": "hosono",
+    "type": "influence",
+    "note": "日本の電子音楽の先駆者として影響を与えた"
+  },
+  {
+    "source": "tomita",
+    "target": "sakamoto",
+    "type": "influence",
+    "note": "日本の電子音楽の先駆者として影響を与えた"
+  },
+  {
+    "source": "ellington",
+    "target": "akiyoshi",
+    "type": "influence",
+    "note": "自らの文化をビッグバンドに生かす手本とした"
+  },
+  {
+    "source": "parker",
+    "target": "akiyoshi",
+    "type": "influence",
+    "note": "ビバップの演奏に学んだ"
+  },
+  {
+    "source": "hosono",
+    "target": "yuming",
+    "type": "exchange",
+    "note": "荒井由実時代のアルバムで演奏した"
+  },
+  {
+    "source": "sakamoto",
+    "target": "yamashita",
+    "type": "exchange",
+    "note": "若い頃に録音と演奏をともにした"
+  },
+  {
+    "source": "yuming",
+    "target": "yamashita",
+    "type": "exchange",
+    "note": "初期の録音でコーラスを担当した"
+  },
+  {
+    "source": "lautrec",
+    "target": "beardsley",
+    "type": "influence",
+    "note": "ポスターの大胆な線と平面に刺激を受けた"
+  },
+  {
+    "source": "johns",
+    "target": "martin",
+    "type": "influence",
+    "note": "近所で制作し、規則的な画面づくりに刺激を受けた"
+  },
+  {
+    "source": "courbet",
+    "target": "homer",
+    "type": "influence",
+    "note": "フランスの写実絵画に触れ、自然に向き合う姿勢を深めた"
+  },
+  {
+    "source": "matisse",
+    "target": "gris",
+    "type": "exchange",
+    "note": "1914年に南仏のコリウールで会い、絵画を論じ合った"
+  },
+  {
+    "source": "munch",
+    "target": "marc",
+    "type": "influence",
+    "note": "感情を託す色彩に刺激を受けた"
+  },
+  {
+    "source": "hopper",
+    "target": "dekooning",
+    "type": "influence",
+    "note": "室内と孤独の描写を敬い、しばしば称えた"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "disciplines": [
+    {
+      "id": "painting",
+      "name": "絵画",
+      "color": "#2A5FB0"
+    },
+    {
+      "id": "print",
+      "name": "版画・グラフィック",
+      "color": "#E0641F"
+    },
+    {
+      "id": "sculpture",
+      "name": "彫刻・立体",
+      "color": "#00917A"
+    },
+    {
+      "id": "architecture",
+      "name": "建築・工芸・デザイン",
+      "color": "#D69A00"
+    },
+    {
+      "id": "music",
+      "name": "音楽",
+      "color": "#D6477F"
+    },
+    {
+      "id": "photo",
+      "name": "写真",
+      "color": "#4E7D12"
+    },
+    {
+      "id": "media",
+      "name": "映像・パフォーマンス",
+      "color": "#7A4FCB"
+    }
+  ],
+  "relationTypes": [
+    {
+      "id": "influence",
+      "name": "影響",
+      "description": "矢印の先の人物が影響を受けた"
+    },
+    {
+      "id": "teacher",
+      "name": "師弟",
+      "description": "矢印の先の人物が教えを受けた"
+    },
+    {
+      "id": "exchange",
+      "name": "交流",
+      "description": "交友、協働、競合など"
+    }
+  ]
+}
