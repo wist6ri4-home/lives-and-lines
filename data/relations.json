@@ -8110,5 +8110,47 @@
     "target": "yanobe",
     "type": "influence",
     "note": "幼い頃に見た万博跡地と《太陽の塔》が制作の原点になった"
+  },
+  {
+    "source": "hirst",
+    "target": "mueck",
+    "type": "exchange",
+    "note": "1997年の「センセーション」展にともに出品し、ミュエクは「デッド・ダッド」で広く知られた。"
+  },
+  {
+    "source": "murakami",
+    "target": "teamlab",
+    "type": "exchange",
+    "note": "村上から海外で挑むよう勧められ、2011年に村上が台北に持つギャラリーで初の個展を開いた。"
+  },
+  {
+    "source": "aida",
+    "target": "chimpom",
+    "type": "teacher",
+    "note": "会田の講座の受講生やモデルを務めたメンバーが、会田を通じて知り合い結成した。"
+  },
+  {
+    "source": "okamoto",
+    "target": "chimpom",
+    "type": "influence",
+    "note": "2011年、渋谷駅の「明日の神話」に福島の原発事故を描いた絵を付け足した。2013年には岡本太郎記念館で個展を開いた。"
+  },
+  {
+    "source": "murakami",
+    "target": "chimpom",
+    "type": "influence",
+    "note": "渋谷で捕まえたネズミを使った「スーパー☆ラット」の題は、村上の「スーパーフラット」をもじったものとされる。"
+  },
+  {
+    "source": "aiweiwei",
+    "target": "chimpom",
+    "type": "exchange",
+    "note": "福島の帰還困難区域を会場とする展覧会「Don't Follow the Wind」に、艾未未もともに参加した。"
+  },
+  {
+    "source": "chimpom",
+    "target": "koizumimeiro",
+    "type": "exchange",
+    "note": "福島の帰還困難区域を会場とする展覧会「Don't Follow the Wind」にともに参加した。"
   }
 ]

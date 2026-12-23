@@ -36,6 +36,7 @@ export function checkData({ categories, movements, artists, relations }) {
     if (!['jp', 'intl'].includes(a.region)) err(`${n}: region は jp か intl にしてください`);
     if (!Number.isInteger(a.born)) err(`${n}: born は整数で書いてください（不詳なら推定の年と bornNote: "estimated"）`);
     if (a.died !== null && !(Number.isInteger(a.died) && a.died > a.born)) err(`${n}: died が不正です（存命なら null）`);
+    if (a.group !== undefined && a.group !== true) err(`${n}: group は、グループのときだけ true と書いてください`);
     for (const k of ['bornNote', 'diedNote']) if (a[k] !== undefined && !['circa', 'estimated'].includes(a[k])) err(`${n}: ${k} は circa か estimated にしてください`);
     for (const [k, set, label] of [['disciplines', D, 'ジャンル'], ['movements', M, '潮流']]) {
       if (!a[k]?.length) err(`${n}: ${k} が空です`);
@@ -70,7 +71,7 @@ export function checkData({ categories, movements, artists, relations }) {
 // ---- Wikipedia / Wikidata ----
 const api = async (host, params) => {
   const res = await fetch(`https://${host}/w/api.php?${new URLSearchParams({ format: 'json', formatversion: 2, origin: '*', ...params })}`,
-    { headers: { 'Api-User-Agent': 'art-viewer-add-artist/1.0' } });
+    { headers: { 'Api-User-Agent': 'lives-and-lines-add-artist/1.0' } });
   if (!res.ok) throw new Error(`${host} が HTTP ${res.status} を返しました`);
   return res.json();
 };
@@ -163,7 +164,7 @@ export async function lookup(name, data) {
 async function findImages(id, all) {
   const by = all ? `{ ?w wdt:P170 wd:${id} } UNION { ?w wdt:P84 wd:${id} }` : `?w wdt:P84 wd:${id}`;
   const query = `SELECT ?w (SAMPLE(?l) AS ?label) (MAX(?s) AS ?n) WHERE { ${by} ?w wdt:P18 ?img; wikibase:sitelinks ?s; rdfs:label ?l. FILTER(LANG(?l) IN ("ja","en")) } GROUP BY ?w ORDER BY DESC(?n) LIMIT 8`;
-  const res = await fetch(`https://query.wikidata.org/sparql?${new URLSearchParams({ format: 'json', query })}`, { headers: { 'Api-User-Agent': 'art-viewer-add-artist/1.0' } });
+  const res = await fetch(`https://query.wikidata.org/sparql?${new URLSearchParams({ format: 'json', query })}`, { headers: { 'Api-User-Agent': 'lives-and-lines-add-artist/1.0' } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return (await res.json()).results.bindings.map((b) => `${b.w.value.split('/').pop()}（${b.label.value}）`);
 }

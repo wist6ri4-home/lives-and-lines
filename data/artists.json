@@ -29001,5 +29001,282 @@
         "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B1%B1%E5%9F%8E%E7%9F%A5%E4%BD%B3%E5%AD%90"
       }
     ]
+  },
+  {
+    "id": "mueck",
+    "name": "ロン・ミュエク",
+    "nameEn": "Ron Mueck",
+    "region": "intl",
+    "country": "オーストラリア／イギリス",
+    "born": 1958,
+    "died": null,
+    "disciplines": [
+      "sculpture"
+    ],
+    "movements": [
+      "contemporary"
+    ],
+    "summary": "映画の造形から美術に転じた彫刻家。肌や毛まで写した人体を、極端に大きく、または小さくつくり、生の不安と孤独を際立たせる。",
+    "works": [
+      "デッド・ダッド",
+      "ボーイ",
+      "プレグナント・ウーマン",
+      "スタンディング・ウーマン",
+      "マス"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%9F%E3%83%A5%E3%82%A8%E3%82%AF"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Ron_Mueck"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Ron%20Mueck"
+      }
+    ]
+  },
+  {
+    "id": "ishidatetsuya",
+    "name": "石田徹也",
+    "nameEn": "Tetsuya Ishida",
+    "region": "jp",
+    "country": "日本",
+    "born": 1973,
+    "died": 2005,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "機械や建物、日用品と一体になったうつろな目の男を緻密に描き、1990年代以降の日本の働く人々の閉塞感を映した。",
+    "works": [
+      "飛べなくなった人",
+      "燃料補給のような食事",
+      "屋上へ逃げる人",
+      "使われなくなったビルの社員のイス",
+      "捜索"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%94%B0%E5%BE%B9%E4%B9%9F"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Tetsuya_Ishida"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Tetsuya%20Ishida"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E7%9F%B3%E7%94%B0%E5%BE%B9%E4%B9%9F"
+      }
+    ]
+  },
+  {
+    "id": "teamlab",
+    "name": "チームラボ",
+    "nameEn": "teamLab",
+    "group": true,
+    "region": "jp",
+    "country": "日本",
+    "born": 2001,
+    "died": null,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "jpcontemporary",
+      "mediaart"
+    ],
+    "summary": "技術者や建築家、絵師らによる集団。人の動きに反応する映像と光で空間を満たし、作品に入り込む鑑賞を広めた。",
+    "works": [
+      "花と人、コントロールできないけれども共に生きる",
+      "世界はこんなにもやさしく、うつくしい",
+      "チームラボボーダレス"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/TeamLab_(art_collective)"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=teamLab"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C"
+      }
+    ]
+  },
+  {
+    "id": "chimpom",
+    "name": "Chim↑Pom from Smappa!Group",
+    "nameEn": "Chim↑Pom from Smappa!Group",
+    "short": "Chim↑Pom",
+    "group": true,
+    "region": "jp",
+    "country": "日本",
+    "born": 2005,
+    "died": null,
+    "disciplines": [
+      "media",
+      "sculpture"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "六人組の集団。街頭での行動や悪ふざけに見える介入で、都市、原発事故、核、国境の問題に切り込む。",
+    "works": [
+      "スーパー☆ラット",
+      "ヒロシマの空をピカッとさせる",
+      "LEVEL 7 feat.『明日の神話』",
+      "LOVE IS OVER"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/Chim%E2%86%91Pom"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Chim-Pom"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Chim%E2%86%91Pom"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=Chim%E2%86%91Pom"
+      }
+    ]
+  },
+  {
+    "id": "koizumimeiro",
+    "name": "小泉明郎",
+    "nameEn": "Meiro Koizumi",
+    "region": "jp",
+    "country": "日本",
+    "born": 1976,
+    "died": null,
+    "disciplines": [
+      "media"
+    ],
+    "movements": [
+      "jpcontemporary",
+      "mediaart"
+    ],
+    "summary": "演技と本心の境を揺さぶる映像やVRで、戦争の記憶、国家と個人の関係に見る人を巻き込む。",
+    "works": [
+      "若き侍の肖像",
+      "空気",
+      "夢の儀礼─帝国は今日も歌う─",
+      "縛られたプロメテウス"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B3%89%E6%98%8E%E9%83%8E"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Meiro%20Koizumi"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B0%8F%E6%B3%89%E6%98%8E%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "shimabuku",
+    "name": "島袋道浩",
+    "nameEn": "Shimabuku",
+    "region": "jp",
+    "country": "日本",
+    "born": 1969,
+    "died": null,
+    "disciplines": [
+      "media",
+      "sculpture"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "旅先での出会いや生き物とのやりとりを、映像や言葉、行為に残し、日常をユーモアと詩情で見直す。",
+    "works": [
+      "そしてタコに東京観光を贈ることにした",
+      "人間性回復のチャンス",
+      "サルのための展覧会",
+      "起こす"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E8%A2%8B%E9%81%93%E6%B5%A9"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Shimabuku"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E5%B3%B6%E8%A2%8B%E9%81%93%E6%B5%A9"
+      }
+    ]
+  },
+  {
+    "id": "gokita",
+    "name": "五木田智央",
+    "nameEn": "Tomoo Gokita",
+    "region": "jp",
+    "country": "日本",
+    "born": 1969,
+    "died": null,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "jpcontemporary"
+    ],
+    "summary": "雑誌やプロレス、古い写真のイメージを素材に、顔を崩し覆った人物を白黒の濃淡で描く。近年は色彩にも広げる。",
+    "works": [
+      "Come Play with Me",
+      "ランジェリー・レスリング"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%9C%A8%E7%94%B0%E6%99%BA%E5%A4%AE"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Tomoo%20Gokita"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%BA%94%E6%9C%A8%E7%94%B0%E6%99%BA%E5%A4%AE"
+      }
+    ]
   }
 ]

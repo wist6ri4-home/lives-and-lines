@@ -40,6 +40,7 @@ export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.char
 
 const year = (y, note) => (note === 'circa' ? `${y}年頃` : `${y}年`);
 export function lifeText(a) {
+  if (a.group) return `${a.born}年結成${a.died == null ? '' : ` – ${a.died}年解散`}`;
   const b = a.bornNote === 'estimated' ? '生年不詳' : year(a.born, a.bornNote);
   const d = a.died == null ? '' : a.diedNote === 'estimated' ? '没年不詳' : year(a.died, a.diedNote);
   return a.died == null ? `${b}生まれ` : `${b} – ${d}`;
