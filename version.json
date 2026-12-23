@@ -1,5 +1,5 @@
 {
-  "version": "20261223-1e8eaadd",
+  "version": "20261223-f18d4914",
   "files": {
     "css/style.css": "ed23e397092f0d98",
     "data/artists.json": "9998f6b21e345255",
@@ -9,7 +9,7 @@
     "js/app.js": "09853149ed1fb93d",
     "js/data.js": "0e898f5f60bf02ec",
     "js/detail.js": "ce68e6585cca3514",
-    "js/graph.js": "c0059b3b54f2e6ef",
+    "js/graph.js": "93e5fcb5b4905fb8",
     "js/images.js": "195ad62625c9b3d2",
     "js/movements.js": "a7164a310c0edffc",
     "js/timeline.js": "7ddff092ff3b394b",

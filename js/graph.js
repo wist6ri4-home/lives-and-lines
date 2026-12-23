@@ -35,8 +35,8 @@ export function createGraph(db, { select }) {
     links = ls.map((r) => ({ s: nodeById.get(r.source), t: nodeById.get(r.target), type: r.type, note: r.note }));
     for (const n of nodes) n.deg = 0;
     for (const l of links) { l.s.deg++; l.t.deg++; }
-    // 関係が登録されていない人は図に出さない（選択中の人は除く）
-    vis = nodes.filter((n) => (only ? near.has(n.id) : allow.has(n.id)) && (n.deg || n.id === artist?.id));
+    // 関係が登録されていない人も、単独の点として出す
+    vis = nodes.filter((n) => (only ? near.has(n.id) : allow.has(n.id)));
   }
 
   function tick() {
