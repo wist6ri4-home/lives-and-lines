@@ -29278,5 +29278,48 @@
         "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E4%BA%94%E6%9C%A8%E7%94%B0%E6%99%BA%E5%A4%AE"
       }
     ]
+  },
+  {
+    "id": "togoseiji",
+    "name": "東郷青児",
+    "nameEn": "Seiji Togo",
+    "region": "jp",
+    "country": "日本",
+    "born": 1897,
+    "died": 1978,
+    "disciplines": [
+      "painting"
+    ],
+    "movements": [
+      "taishoshowa",
+      "futurism"
+    ],
+    "summary": "未来派風の前衛画から出発し、渡仏を経て、なめらかな曲線とぼかしで描く独自の女性像を確立した。二科会の中心人物。",
+    "works": [
+      "コントラバスを弾く",
+      "パラソルさせる女",
+      "超現実派の散歩",
+      "黒い手袋",
+      "望郷"
+    ],
+    "images": [],
+    "links": [
+      {
+        "label": "Wikipedia（日本語）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%83%B7%E9%9D%92%E5%85%90"
+      },
+      {
+        "label": "Wikipedia（英語）",
+        "url": "https://en.wikipedia.org/wiki/Seiji_T%C5%8Dg%C5%8D"
+      },
+      {
+        "label": "Google Arts & Culture で検索",
+        "url": "https://artsandculture.google.com/search?q=Seiji%20Togo"
+      },
+      {
+        "label": "ジャパンサーチで検索",
+        "url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&keyword=%E6%9D%B1%E9%83%B7%E9%9D%92%E5%85%90"
+      }
+    ]
   }
 ]
